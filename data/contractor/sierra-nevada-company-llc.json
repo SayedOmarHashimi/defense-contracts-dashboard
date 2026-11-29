@@ -2,32 +2,31 @@
   "name": "Sierra Nevada Company, LLC",
   "slug": "sierra-nevada-company-llc",
   "ueis": [
-    "DD2QET4D27T3",
     "N1PWVLN6F4U1"
   ],
-  "total_awarded": 10735752036.23,
-  "contract_count": 757,
+  "total_awarded": 6784577946.42,
+  "contract_count": 123,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 1481899717.43
+      "amount": 539494198.62
     },
     {
       "fiscal_year": 2023,
-      "amount": 1915523216.33
+      "amount": 671027541.3
     },
     {
       "fiscal_year": 2024,
-      "amount": 2022661855.72
+      "amount": 1260122194.85
     },
     {
       "fiscal_year": 2025,
-      "amount": 2761625117.55
+      "amount": 2222331086.83
     },
     {
       "fiscal_year": 2026,
-      "amount": 2554042129.2
+      "amount": 2091602924.82
     },
     {
       "fiscal_year": 2027,
@@ -37,54 +36,24 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 8890988112.32,
-      "share": 0.8282
+      "amount": 6370921763.73,
+      "share": 0.939
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 926150596.95,
-      "share": 0.0863
+      "amount": 397241109.69,
+      "share": 0.0586
     },
     {
       "agency": "Department of the Navy",
-      "amount": 483605857.38,
-      "share": 0.045
-    },
-    {
-      "agency": "Department of the Army",
-      "amount": 415713083.11,
-      "share": 0.0387
-    },
-    {
-      "agency": "Defense Logistics Agency",
-      "amount": 21409255.01,
-      "share": 0.002
-    },
-    {
-      "agency": "U.S. Cyber Command",
-      "amount": 4776588.9,
-      "share": 0.0004
-    },
-    {
-      "agency": "Defense Threat Reduction Agency",
-      "amount": 912633.65,
-      "share": 0.0001
-    },
-    {
-      "agency": "Missile Defense Agency",
-      "amount": 500.0,
-      "share": 0.0
-    },
-    {
-      "agency": "Defense Contract Management Agency",
-      "amount": -7804591.09,
-      "share": -0.0007
+      "amount": 16415073.0,
+      "share": 0.0024
     }
   ],
   "competition_mix": {
-    "competed_amount": 4195167131.38,
-    "not_competed_amount": 6540584904.85,
-    "competed_pct": 0.3908,
-    "not_competed_pct": 0.6092
+    "competed_amount": 3879539864.41,
+    "not_competed_amount": 2905038082.01,
+    "competed_pct": 0.5718,
+    "not_competed_pct": 0.4282
   }
 }
