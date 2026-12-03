@@ -4,8 +4,8 @@
   "ueis": [
     "HAWKSQF848W7"
   ],
-  "total_awarded": 25777962592.23,
-  "contract_count": 1550,
+  "total_awarded": 25777453583.23,
+  "contract_count": 1583,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3590124315.44
+      "amount": 3589615306.44
     },
     {
       "fiscal_year": 2027,
@@ -36,23 +36,23 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 25166341525.45,
+      "amount": 25165569417.64,
       "share": 0.9763
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 582851608.48,
+      "amount": 583071526.03,
       "share": 0.0226
     },
     {
       "agency": "Department of the Navy",
-      "amount": 28769458.3,
+      "amount": 28812639.56,
       "share": 0.0011
     }
   ],
   "competition_mix": {
-    "competed_amount": 4985258899.0,
-    "not_competed_amount": 20792703693.23,
+    "competed_amount": 4985278076.55,
+    "not_competed_amount": 20792175506.68,
     "competed_pct": 0.1934,
     "not_competed_pct": 0.8066
   }

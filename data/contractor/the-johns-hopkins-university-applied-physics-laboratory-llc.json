@@ -4,8 +4,8 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 7778027712.39,
-  "contract_count": 2725,
+  "total_awarded": 8025771553.87,
+  "contract_count": 2794,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1645779500.41
+      "amount": 1893523341.89
     },
     {
       "fiscal_year": 2027,
@@ -36,58 +36,58 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3655476158.81,
-      "share": 0.47
+      "amount": 3806127423.18,
+      "share": 0.4742
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1163914192.98,
-      "share": 0.1496
+      "amount": 1182084405.31,
+      "share": 0.1473
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 893747343.65,
-      "share": 0.1149
+      "amount": 898656094.69,
+      "share": 0.112
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 802070647.72,
-      "share": 0.1031
+      "amount": 814398743.57,
+      "share": 0.1015
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 746340303.34,
-      "share": 0.096
+      "amount": 764555166.27,
+      "share": 0.0953
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 165513198.2,
-      "share": 0.0213
+      "amount": 180566251.21,
+      "share": 0.0225
     },
     {
       "agency": "U.S. Cyber Command",
-      "amount": 133543743.16,
-      "share": 0.0172
+      "amount": 151515921.03,
+      "share": 0.0189
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
-      "amount": 88613220.24,
-      "share": 0.0114
+      "amount": 90399737.66,
+      "share": 0.0113
     },
     {
       "agency": "Department of the Army",
-      "amount": 82741608.91,
-      "share": 0.0106
+      "amount": 85635297.91,
+      "share": 0.0107
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 28508996.3,
-      "share": 0.0037
+      "amount": 34248791.68,
+      "share": 0.0043
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 26875610.46,
-      "share": 0.0035
+      "amount": 27145085.32,
+      "share": 0.0034
     },
     {
       "agency": "Defense Logistics Agency",
@@ -101,14 +101,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -9543790.29,
+      "amount": -9787842.87,
       "share": -0.0012
     }
   ],
   "competition_mix": {
-    "competed_amount": 151326865.52,
-    "not_competed_amount": 7626700846.87,
-    "competed_pct": 0.0195,
-    "not_competed_pct": 0.9805
+    "competed_amount": 154225747.15,
+    "not_competed_amount": 7871545806.72,
+    "competed_pct": 0.0192,
+    "not_competed_pct": 0.9808
   }
 }

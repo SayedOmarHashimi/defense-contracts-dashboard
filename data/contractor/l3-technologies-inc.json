@@ -1,0 +1,84 @@
+{
+  "name": "L3 Technologies, Inc.",
+  "slug": "l3-technologies-inc",
+  "ueis": [
+    "FRJQGQHDX4J3"
+  ],
+  "total_awarded": 2436183801.1,
+  "contract_count": 816,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 238050351.79
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 450954841.3
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 617157863.74
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 542992911.1
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 587027833.17
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 1095390197.05,
+      "share": 0.4496
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 698145668.45,
+      "share": 0.2866
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 572408904.95,
+      "share": 0.235
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 83079778.47,
+      "share": 0.0341
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 7369511.0,
+      "share": 0.003
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 711613.0,
+      "share": 0.0003
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -20922371.82,
+      "share": -0.0086
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 1138611430.73,
+    "not_competed_amount": 1297572370.37,
+    "competed_pct": 0.4674,
+    "not_competed_pct": 0.5326
+  }
+}

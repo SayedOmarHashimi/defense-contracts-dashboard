@@ -4,8 +4,8 @@
   "ueis": [
     "YA63J5PVEZE6"
   ],
-  "total_awarded": 3294403174.3,
-  "contract_count": 289,
+  "total_awarded": 3295933574.51,
+  "contract_count": 294,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 645817990.77
+      "amount": 647348390.98
     },
     {
       "fiscal_year": 2027,
@@ -36,13 +36,13 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 2521901165.58,
-      "share": 0.7655
+      "amount": 2519495986.28,
+      "share": 0.7644
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 747618038.75,
-      "share": 0.2269
+      "amount": 750060938.08,
+      "share": 0.2276
     },
     {
       "agency": "Missile Defense Agency",
@@ -51,12 +51,12 @@
     },
     {
       "agency": "Department of the Navy",
-      "amount": 9334200.29,
-      "share": 0.0028
+      "amount": 10826880.47,
+      "share": 0.0033
     }
   ],
   "competition_mix": {
-    "competed_amount": 3294403174.3,
+    "competed_amount": 3295933574.51,
     "not_competed_amount": 0.0,
     "competed_pct": 1.0,
     "not_competed_pct": 0.0

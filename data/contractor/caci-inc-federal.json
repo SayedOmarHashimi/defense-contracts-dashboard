@@ -4,8 +4,8 @@
   "ueis": [
     "N3PBJAVNKF61"
   ],
-  "total_awarded": 7019642025.02,
-  "contract_count": 469,
+  "total_awarded": 7346371620.78,
+  "contract_count": 476,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1700607656.83
+      "amount": 2027337252.59
     },
     {
       "fiscal_year": 2027,
@@ -36,67 +36,67 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 2768180375.07,
-      "share": 0.3943
+      "amount": 2876863370.48,
+      "share": 0.3916
     },
     {
       "agency": "Department of the Navy",
-      "amount": 2277260937.08,
-      "share": 0.3244
+      "amount": 2348677953.51,
+      "share": 0.3197
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
-      "amount": 765141544.17,
-      "share": 0.109
+      "amount": 861513190.44,
+      "share": 0.1173
     },
     {
       "agency": "Department of the Army",
-      "amount": 423010515.49,
-      "share": 0.0603
+      "amount": 448363193.11,
+      "share": 0.061
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 238276795.11,
-      "share": 0.0339
+      "amount": 258874614.97,
+      "share": 0.0352
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 182155760.6,
-      "share": 0.0259
+      "share": 0.0248
     },
     {
       "agency": "USTRANSCOM",
-      "amount": 152434752.83,
-      "share": 0.0217
+      "amount": 152926415.23,
+      "share": 0.0208
     },
     {
       "agency": "Defense Finance and Accounting Service",
       "amount": 71808497.5,
-      "share": 0.0102
+      "share": 0.0098
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 57765581.63,
-      "share": 0.0082
+      "amount": 61571359.4,
+      "share": 0.0084
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 55991047.21,
-      "share": 0.008
+      "share": 0.0076
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 15394685.0,
-      "share": 0.0022
+      "share": 0.0021
     },
     {
       "agency": "Defense Threat Reduction Agency",
       "amount": 14139725.15,
-      "share": 0.002
+      "share": 0.0019
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 2563833.54,
+      "amount": 2573833.54,
       "share": 0.0004
     },
     {
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6253702708.08,
-    "not_competed_amount": 765939316.94,
-    "competed_pct": 0.8909,
-    "not_competed_pct": 0.1091
+    "competed_amount": 6576085722.96,
+    "not_competed_amount": 770285897.82,
+    "competed_pct": 0.8951,
+    "not_competed_pct": 0.1049
   }
 }
