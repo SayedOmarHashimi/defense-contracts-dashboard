@@ -4,7 +4,7 @@
   "ueis": [
     "HAWKSQF848W7"
   ],
-  "total_awarded": 25777453583.23,
+  "total_awarded": 25777129847.46,
   "contract_count": 1583,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3589615306.44
+      "amount": 3589291570.67
     },
     {
       "fiscal_year": 2027,
@@ -36,7 +36,7 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 25165569417.64,
+      "amount": 25165245681.87,
       "share": 0.9763
     },
     {
@@ -51,7 +51,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 4985278076.55,
+    "competed_amount": 4984954340.78,
     "not_competed_amount": 20792175506.68,
     "competed_pct": 0.1934,
     "not_competed_pct": 0.8066

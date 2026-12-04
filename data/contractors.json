@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Lockheed Martin Corporation",
     "slug": "lockheed-martin-corporation",
-    "total_awarded": 270367860400.81,
+    "total_awarded": 270406581977.75,
     "contract_count": 16378,
     "top_agency": "Department of the Navy"
   },
@@ -11,7 +11,7 @@
     "id": 2,
     "name": "The Boeing Company",
     "slug": "the-boeing-company",
-    "total_awarded": 108911782106.67,
+    "total_awarded": 108911773603.57,
     "contract_count": 22579,
     "top_agency": "Department of the Air Force"
   },
@@ -67,7 +67,7 @@
     "id": 9,
     "name": "AmerisourceBergen Drug Corp",
     "slug": "amerisourcebergen-drug-corp",
-    "total_awarded": 27364816142.54,
+    "total_awarded": 27364816203.54,
     "contract_count": 2358167,
     "top_agency": "Defense Logistics Agency"
   },
@@ -75,7 +75,7 @@
     "id": 10,
     "name": "General Dynamics Land Systems Inc.",
     "slug": "general-dynamics-land-systems-inc",
-    "total_awarded": 25777453583.23,
+    "total_awarded": 25777129847.46,
     "contract_count": 1583,
     "top_agency": "Department of the Army"
   },
@@ -83,8 +83,8 @@
     "id": 11,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
-    "total_awarded": 24123598874.26,
-    "contract_count": 377479,
+    "total_awarded": 24123603318.49,
+    "contract_count": 377480,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -185,19 +185,19 @@
   },
   {
     "id": 24,
+    "name": "Oshkosh Defense LLC",
+    "slug": "oshkosh-defense-llc",
+    "total_awarded": 10538777852.72,
+    "contract_count": 52232,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 25,
     "name": "Science Applications International Corporation",
     "slug": "science-applications-international-corporation",
     "total_awarded": 10535667448.72,
     "contract_count": 3630,
     "top_agency": "Department of the Navy"
-  },
-  {
-    "id": 25,
-    "name": "Oshkosh Defense LLC",
-    "slug": "oshkosh-defense-llc",
-    "total_awarded": 10528159374.87,
-    "contract_count": 52232,
-    "top_agency": "Department of the Army"
   },
   {
     "id": 26,
@@ -323,7 +323,7 @@
     "id": 41,
     "name": "General Dynamics Information Technology, Inc.",
     "slug": "general-dynamics-information-technology-inc",
-    "total_awarded": 6726313450.95,
+    "total_awarded": 6726313384.15,
     "contract_count": 2264,
     "top_agency": "Department of the Navy"
   },
@@ -555,7 +555,7 @@
     "id": 70,
     "name": "DRS Network & Imaging Systems LLC",
     "slug": "drs-network-imaging-systems-llc",
-    "total_awarded": 3739643981.89,
+    "total_awarded": 3739695126.89,
     "contract_count": 1071,
     "top_agency": "Department of the Army"
   },
@@ -595,7 +595,7 @@
     "id": 75,
     "name": "ASRC Federal Facilities Logistics, LLC",
     "slug": "asrc-federal-facilities-logistics-llc",
-    "total_awarded": 3438402231.33,
+    "total_awarded": 3438401250.91,
     "contract_count": 1606476,
     "top_agency": "Defense Logistics Agency"
   },
@@ -657,19 +657,19 @@
   },
   {
     "id": 83,
+    "name": "SupplyCore LLC",
+    "slug": "supplycore-llc",
+    "total_awarded": 3049568180.24,
+    "contract_count": 124024,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 84,
     "name": "Kongsberg Defence & Aerospace As",
     "slug": "kongsberg-defence-aerospace-as",
     "total_awarded": 3035499110.32,
     "contract_count": 628,
     "top_agency": "Department of the Navy"
-  },
-  {
-    "id": 84,
-    "name": "SupplyCore LLC",
-    "slug": "supplycore-llc",
-    "total_awarded": 3032153502.74,
-    "contract_count": 124024,
-    "top_agency": "Defense Logistics Agency"
   },
   {
     "id": 85,
