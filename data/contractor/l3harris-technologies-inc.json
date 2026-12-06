@@ -4,29 +4,29 @@
   "ueis": [
     "LB5KVANFKPY7"
   ],
-  "total_awarded": 5642491320.79,
+  "total_awarded": 4227084440.92,
   "contract_count": 3188,
-  "top_agency": "Department of the Army",
+  "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 1321481089.38
+      "amount": 1001823461.22
     },
     {
       "fiscal_year": 2023,
-      "amount": 1391576707.72
+      "amount": 962456982.36
     },
     {
       "fiscal_year": 2024,
-      "amount": 1495741701.2
+      "amount": 1079329539.58
     },
     {
       "fiscal_year": 2025,
-      "amount": 982886139.14
+      "amount": 740390297.95
     },
     {
       "fiscal_year": 2026,
-      "amount": 450805683.35
+      "amount": 443084159.81
     },
     {
       "fiscal_year": 2027,
@@ -35,39 +35,39 @@
   ],
   "agency_breakdown": [
     {
-      "agency": "Department of the Army",
-      "amount": 2815239694.47,
-      "share": 0.4989
-    },
-    {
       "agency": "Department of the Navy",
       "amount": 2078258300.17,
-      "share": 0.3683
+      "share": 0.4917
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 1408327636.09,
+      "share": 0.3332
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 615829718.11,
-      "share": 0.1091
+      "share": 0.1457
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 83265600.07,
-      "share": 0.0148
+      "amount": 74691817.9,
+      "share": 0.0177
     },
     {
       "agency": "Department of the Air Force",
       "amount": 32163803.96,
-      "share": 0.0057
+      "share": 0.0076
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 16073336.08,
-      "share": 0.0028
+      "share": 0.0038
     },
     {
       "agency": "Defense Threat Reduction Agency",
       "amount": 1921848.0,
-      "share": 0.0003
+      "share": 0.0005
     },
     {
       "agency": "Missile Defense Agency",
@@ -76,14 +76,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -261480.07,
+      "amount": -182519.39,
       "share": -0.0
     }
   ],
   "competition_mix": {
-    "competed_amount": 3770075608.51,
-    "not_competed_amount": 1872415712.28,
-    "competed_pct": 0.6682,
-    "not_competed_pct": 0.3318
+    "competed_amount": 2364165472.64,
+    "not_competed_amount": 1862918968.28,
+    "competed_pct": 0.5593,
+    "not_competed_pct": 0.4407
   }
 }

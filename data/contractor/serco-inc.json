@@ -4,29 +4,29 @@
   "ueis": [
     "DKJ1R5ABCN48"
   ],
-  "total_awarded": 4227711048.45,
+  "total_awarded": 4062701173.09,
   "contract_count": 1216,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 521459764.91
+      "amount": 510546312.95
     },
     {
       "fiscal_year": 2023,
-      "amount": 696845279.22
+      "amount": 685491965.55
     },
     {
       "fiscal_year": 2024,
-      "amount": 1118938548.71
+      "amount": 1087917492.56
     },
     {
       "fiscal_year": 2025,
-      "amount": 1032581197.81
+      "amount": 927612192.35
     },
     {
       "fiscal_year": 2026,
-      "amount": 857886257.8
+      "amount": 851133209.68
     },
     {
       "fiscal_year": 2027,
@@ -37,27 +37,27 @@
     {
       "agency": "Department of the Navy",
       "amount": 3054460801.83,
-      "share": 0.7225
+      "share": 0.7518
     },
     {
       "agency": "Department of the Army",
-      "amount": 778427042.34,
-      "share": 0.1841
+      "amount": 613417166.98,
+      "share": 0.151
     },
     {
       "agency": "Department of the Air Force",
       "amount": 374341323.77,
-      "share": 0.0885
+      "share": 0.0921
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 13724427.27,
-      "share": 0.0032
+      "share": 0.0034
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 5158575.08,
-      "share": 0.0012
+      "share": 0.0013
     },
     {
       "agency": "Missile Defense Agency",
@@ -82,13 +82,13 @@
     {
       "agency": "Defense Contract Management Agency",
       "amount": -5272675.86,
-      "share": -0.0012
+      "share": -0.0013
     }
   ],
   "competition_mix": {
-    "competed_amount": 4153828101.07,
+    "competed_amount": 3988818225.71,
     "not_competed_amount": 73882947.38,
-    "competed_pct": 0.9825,
-    "not_competed_pct": 0.0175
+    "competed_pct": 0.9818,
+    "not_competed_pct": 0.0182
   }
 }

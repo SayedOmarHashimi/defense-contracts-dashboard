@@ -1,0 +1,54 @@
+{
+  "name": "Clark Construction Group LLC",
+  "slug": "clark-construction-group-llc",
+  "ueis": [
+    "QQBXQR679KM9"
+  ],
+  "total_awarded": 2343561526.0,
+  "contract_count": 18,
+  "top_agency": "Department of the Army",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 159818578.96
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 84778840.88
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1072268769.0
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 419460676.16
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 607234661.0
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Army",
+      "amount": 1890606367.85,
+      "share": 0.8067
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 452955158.15,
+      "share": 0.1933
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 2342561526.0,
+    "not_competed_amount": 1000000.0,
+    "competed_pct": 0.9996,
+    "not_competed_pct": 0.0004
+  }
+}

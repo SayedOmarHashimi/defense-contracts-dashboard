@@ -4,29 +4,29 @@
   "ueis": [
     "L3G5SBQ2PLK5"
   ],
-  "total_awarded": 3677452080.12,
+  "total_awarded": 2812969593.71,
   "contract_count": 520,
-  "top_agency": "Department of the Army",
+  "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 867975280.64
+      "amount": 651903982.35
     },
     {
       "fiscal_year": 2023,
-      "amount": 902774072.12
+      "amount": 674685014.61
     },
     {
       "fiscal_year": 2024,
-      "amount": 655415632.02
+      "amount": 512852999.27
     },
     {
       "fiscal_year": 2025,
-      "amount": 621910556.0
+      "amount": 474838384.92
     },
     {
       "fiscal_year": 2026,
-      "amount": 629376539.34
+      "amount": 498689212.56
     },
     {
       "fiscal_year": 2027,
@@ -35,55 +35,55 @@
   ],
   "agency_breakdown": [
     {
-      "agency": "Department of the Army",
-      "amount": 1770138693.35,
-      "share": 0.4813
-    },
-    {
       "agency": "Department of the Air Force",
       "amount": 1584356192.44,
-      "share": 0.4308
+      "share": 0.5632
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 905656206.94,
+      "share": 0.322
     },
     {
       "agency": "Department of the Navy",
       "amount": 135817628.51,
-      "share": 0.0369
+      "share": 0.0483
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 111767002.93,
-      "share": 0.0304
+      "share": 0.0397
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 57959755.79,
-      "share": 0.0158
+      "share": 0.0206
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 13085047.07,
-      "share": 0.0036
+      "share": 0.0047
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 2284546.0,
-      "share": 0.0006
+      "share": 0.0008
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 1875044.63,
-      "share": 0.0005
+      "share": 0.0007
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 168169.4,
-      "share": 0.0
+      "share": 0.0001
     }
   ],
   "competition_mix": {
     "competed_amount": 736085480.89,
-    "not_competed_amount": 2941366599.23,
-    "competed_pct": 0.2002,
-    "not_competed_pct": 0.7998
+    "not_competed_amount": 2076884112.82,
+    "competed_pct": 0.2617,
+    "not_competed_pct": 0.7383
   }
 }

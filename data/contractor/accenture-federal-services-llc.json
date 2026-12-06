@@ -4,29 +4,29 @@
   "ueis": [
     "C47BNA8GM833"
   ],
-  "total_awarded": 4715315466.02,
+  "total_awarded": 3545296448.2,
   "contract_count": 305,
-  "top_agency": "Department of the Army",
+  "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 745307476.17
+      "amount": 496125675.72
     },
     {
       "fiscal_year": 2023,
-      "amount": 764208390.57
+      "amount": 534473755.86
     },
     {
       "fiscal_year": 2024,
-      "amount": 1113025437.65
+      "amount": 817088082.77
     },
     {
       "fiscal_year": 2025,
-      "amount": 1270187748.52
+      "amount": 1004883430.2
     },
     {
       "fiscal_year": 2026,
-      "amount": 822586413.11
+      "amount": 692725503.65
     },
     {
       "fiscal_year": 2027,
@@ -35,49 +35,49 @@
   ],
   "agency_breakdown": [
     {
-      "agency": "Department of the Army",
-      "amount": 2394957314.39,
-      "share": 0.5079
-    },
-    {
       "agency": "Department of the Air Force",
       "amount": 1254755729.52,
-      "share": 0.2661
+      "share": 0.3539
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 1224938296.57,
+      "share": 0.3455
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 803634740.09,
-      "share": 0.1704
+      "share": 0.2267
     },
     {
       "agency": "Defense Health Agency",
       "amount": 127706296.95,
-      "share": 0.0271
+      "share": 0.036
     },
     {
       "agency": "Department of the Navy",
       "amount": 100349935.16,
-      "share": 0.0213
+      "share": 0.0283
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 15300636.56,
-      "share": 0.0032
+      "share": 0.0043
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 11634074.86,
-      "share": 0.0025
+      "share": 0.0033
     },
     {
       "agency": "U.S. Cyber Command",
       "amount": 3579202.36,
-      "share": 0.0008
+      "share": 0.001
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 3108957.5,
-      "share": 0.0007
+      "share": 0.0009
     },
     {
       "agency": "Defense Human Resources Activity",
@@ -96,9 +96,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 4394358258.05,
-    "not_competed_amount": 320957207.97,
-    "competed_pct": 0.9319,
-    "not_competed_pct": 0.0681
+    "competed_amount": 3233939836.26,
+    "not_competed_amount": 311356611.94,
+    "competed_pct": 0.9122,
+    "not_competed_pct": 0.0878
   }
 }

@@ -4,29 +4,29 @@
   "ueis": [
     "SMNWM6HN79X5"
   ],
-  "total_awarded": 6726313384.15,
+  "total_awarded": 6687671717.71,
   "contract_count": 2264,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 1312943233.13
+      "amount": 1307100584.03
     },
     {
       "fiscal_year": 2023,
-      "amount": 1248261542.35
+      "amount": 1241993210.89
     },
     {
       "fiscal_year": 2024,
-      "amount": 1281194485.22
+      "amount": 1271204324.31
     },
     {
       "fiscal_year": 2025,
-      "amount": 1334350323.47
+      "amount": 1329703831.08
     },
     {
       "fiscal_year": 2026,
-      "amount": 1549563799.98
+      "amount": 1537669767.4
     },
     {
       "fiscal_year": 2027,
@@ -37,37 +37,37 @@
     {
       "agency": "Department of the Navy",
       "amount": 1931908464.93,
-      "share": 0.2872
+      "share": 0.2889
     },
     {
       "agency": "Department of the Air Force",
       "amount": 1692225337.98,
-      "share": 0.2516
+      "share": 0.253
     },
     {
       "agency": "Department of the Army",
-      "amount": 1448536737.33,
-      "share": 0.2154
+      "amount": 1413420270.51,
+      "share": 0.2113
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 1037255065.7,
-      "share": 0.1542
+      "share": 0.1551
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 320780945.08,
-      "share": 0.0477
+      "amount": 317255745.46,
+      "share": 0.0474
     },
     {
       "agency": "Defense Threat Reduction Agency",
       "amount": 93005968.92,
-      "share": 0.0138
+      "share": 0.0139
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 90687511.87,
-      "share": 0.0135
+      "share": 0.0136
     },
     {
       "agency": "USTRANSCOM",
@@ -82,7 +82,7 @@
     {
       "agency": "U.S. Special Operations Command",
       "amount": 32488585.99,
-      "share": 0.0048
+      "share": 0.0049
     },
     {
       "agency": "Defense Finance and Accounting Service",
@@ -101,9 +101,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6237775730.45,
-    "not_competed_amount": 488537653.7,
-    "competed_pct": 0.9274,
-    "not_competed_pct": 0.0726
+    "competed_amount": 6199134064.02,
+    "not_competed_amount": 488537653.69,
+    "competed_pct": 0.9269,
+    "not_competed_pct": 0.0731
   }
 }
