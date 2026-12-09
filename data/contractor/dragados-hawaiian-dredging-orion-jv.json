@@ -1,32 +1,32 @@
 {
-  "name": "Walsh Federal LLC",
-  "slug": "walsh-federal-llc",
+  "name": "Dragados/Hawaiian Dredging/Orion JV",
+  "slug": "dragados-hawaiian-dredging-orion-jv",
   "ueis": [
-    "DMFWBVTL9324"
+    "E8AXVANBZBD4"
   ],
-  "total_awarded": 2157147485.3,
-  "contract_count": 40,
+  "total_awarded": 3257950628.15,
+  "contract_count": 4,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 261909798.19
+      "amount": 2450000.0
     },
     {
       "fiscal_year": 2023,
-      "amount": 695095447.42
+      "amount": 463600000.0
     },
     {
       "fiscal_year": 2024,
-      "amount": 208441361.02
+      "amount": 790689582.0
     },
     {
       "fiscal_year": 2025,
-      "amount": 186427619.47
+      "amount": 1467673186.15
     },
     {
       "fiscal_year": 2026,
-      "amount": 805273259.2
+      "amount": 533537860.0
     },
     {
       "fiscal_year": 2027,
@@ -36,17 +36,12 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 1361413316.3,
-      "share": 0.6311
-    },
-    {
-      "agency": "Department of the Army",
-      "amount": 795734169.0,
-      "share": 0.3689
+      "amount": 3257950628.15,
+      "share": 1.0
     }
   ],
   "competition_mix": {
-    "competed_amount": 2157147485.3,
+    "competed_amount": 3257950628.15,
     "not_competed_amount": 0.0,
     "competed_pct": 1.0,
     "not_competed_pct": 0.0

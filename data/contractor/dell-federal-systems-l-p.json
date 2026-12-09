@@ -4,7 +4,7 @@
   "ueis": [
     "N1C5QLNPJLS4"
   ],
-  "total_awarded": 2641522782.93,
+  "total_awarded": 2641625706.93,
   "contract_count": 3844,
   "top_agency": "Defense Information Systems Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1180102668.34
+      "amount": 1180205592.34
     },
     {
       "fiscal_year": 2027,
@@ -46,7 +46,7 @@
     },
     {
       "agency": "Department of the Army",
-      "amount": 639755721.48,
+      "amount": 639858645.48,
       "share": 0.2422
     },
     {
@@ -121,7 +121,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2493585308.37,
+    "competed_amount": 2493688232.37,
     "not_competed_amount": 147937474.56,
     "competed_pct": 0.944,
     "not_competed_pct": 0.056

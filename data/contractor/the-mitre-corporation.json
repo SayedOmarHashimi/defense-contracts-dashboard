@@ -2,31 +2,32 @@
   "name": "The MITRE Corporation",
   "slug": "the-mitre-corporation",
   "ueis": [
-    "DMHDNDCPWUD1"
+    "DMHDNDCPWUD1",
+    "GAVABYGCURL7"
   ],
-  "total_awarded": 3607266854.51,
-  "contract_count": 123,
+  "total_awarded": 8010646805.11,
+  "contract_count": 217,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 659965317.14
+      "amount": 1734927858.88
     },
     {
       "fiscal_year": 2023,
-      "amount": 698156118.1
+      "amount": 1905554781.0
     },
     {
       "fiscal_year": 2024,
-      "amount": 755273768.33
+      "amount": 1829446238.59
     },
     {
       "fiscal_year": 2025,
-      "amount": 763345566.58
+      "amount": 1320551114.61
     },
     {
       "fiscal_year": 2026,
-      "amount": 730526084.36
+      "amount": 1220166812.03
     },
     {
       "fiscal_year": 2027,
@@ -36,39 +37,39 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 3516217600.14,
-      "share": 0.9748
-    },
-    {
-      "agency": "Washington Headquarters Services",
-      "amount": 41452549.27,
-      "share": 0.0115
-    },
-    {
-      "agency": "Defense Health Agency",
-      "amount": 37622499.8,
-      "share": 0.0104
+      "amount": 5438616820.66,
+      "share": 0.6789
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 6273127.25,
-      "share": 0.0017
+      "amount": 2437532709.81,
+      "share": 0.3043
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 64894452.48,
+      "share": 0.0081
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 61387891.11,
+      "share": 0.0077
     },
     {
       "agency": "Department of the Navy",
-      "amount": 5946412.66,
-      "share": 0.0016
+      "amount": 8460265.66,
+      "share": 0.0011
     },
     {
       "agency": "Defense Human Resources Activity",
       "amount": -245334.61,
-      "share": -0.0001
+      "share": -0.0
     }
   ],
   "competition_mix": {
-    "competed_amount": 89139890.01,
-    "not_competed_amount": 3518126964.5,
-    "competed_pct": 0.0247,
-    "not_competed_pct": 0.9753
+    "competed_amount": 139118251.14,
+    "not_competed_amount": 7871528553.97,
+    "competed_pct": 0.0174,
+    "not_competed_pct": 0.9826
   }
 }

@@ -1,0 +1,99 @@
+{
+  "name": "Parsons Government Services Inc.",
+  "slug": "parsons-government-services-inc",
+  "ueis": [
+    "NMBCAG1JBKL7"
+  ],
+  "total_awarded": 2978056606.49,
+  "contract_count": 303,
+  "top_agency": "Missile Defense Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 493742201.28
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 547372790.31
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 685040448.31
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 694210850.51
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 557240316.08
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 450000.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 1268296386.76,
+      "share": 0.4259
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 691069188.02,
+      "share": 0.2321
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 612022194.48,
+      "share": 0.2055
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 149500917.07,
+      "share": 0.0502
+    },
+    {
+      "agency": "U.S. Cyber Command",
+      "amount": 131282442.17,
+      "share": 0.0441
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 83711665.67,
+      "share": 0.0281
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 18908870.2,
+      "share": 0.0063
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 18404196.85,
+      "share": 0.0062
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 4917253.23,
+      "share": 0.0017
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 323671.74,
+      "share": 0.0001
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -380179.7,
+      "share": -0.0001
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 2765957520.57,
+    "not_competed_amount": 212099085.92,
+    "competed_pct": 0.9288,
+    "not_competed_pct": 0.0712
+  }
+}

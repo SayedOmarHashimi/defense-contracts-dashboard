@@ -1,0 +1,64 @@
+{
+  "name": "Torch Technologies Inc",
+  "slug": "torch-technologies-inc",
+  "ueis": [
+    "YA63J5PVEZE6"
+  ],
+  "total_awarded": 3185205028.9,
+  "contract_count": 294,
+  "top_agency": "Department of the Army",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 580314208.9
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 667471682.17
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 625788632.57
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 683021693.52
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 628608811.74
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Army",
+      "amount": 2408767440.67,
+      "share": 0.7562
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 750060938.08,
+      "share": 0.2355
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 15549769.68,
+      "share": 0.0049
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 10826880.47,
+      "share": 0.0034
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 3185205028.9,
+    "not_competed_amount": 0.0,
+    "competed_pct": 1.0,
+    "not_competed_pct": 0.0
+  }
+}
