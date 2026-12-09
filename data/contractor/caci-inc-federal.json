@@ -4,25 +4,25 @@
   "ueis": [
     "N3PBJAVNKF61"
   ],
-  "total_awarded": 7173405146.99,
+  "total_awarded": 7156667151.91,
   "contract_count": 476,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 613038917.59
+      "amount": 610450049.71
     },
     {
       "fiscal_year": 2023,
-      "amount": 1059560817.25
+      "amount": 1056649638.81
     },
     {
       "fiscal_year": 2024,
-      "amount": 1461506940.31
+      "amount": 1455710881.39
     },
     {
       "fiscal_year": 2025,
-      "amount": 2057993091.8
+      "amount": 2052551201.96
     },
     {
       "fiscal_year": 2026,
@@ -37,37 +37,37 @@
     {
       "agency": "Department of the Air Force",
       "amount": 2876863370.48,
-      "share": 0.401
+      "share": 0.402
     },
     {
       "agency": "Department of the Navy",
       "amount": 2348677953.51,
-      "share": 0.3274
+      "share": 0.3282
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 861513190.44,
-      "share": 0.1201
+      "share": 0.1204
     },
     {
       "agency": "Department of the Army",
       "amount": 275396719.32,
-      "share": 0.0384
+      "share": 0.0385
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 258874614.97,
-      "share": 0.0361
+      "share": 0.0362
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 182155760.6,
-      "share": 0.0254
+      "share": 0.0255
     },
     {
       "agency": "USTRANSCOM",
-      "amount": 152926415.23,
-      "share": 0.0213
+      "amount": 136188420.15,
+      "share": 0.019
     },
     {
       "agency": "Defense Finance and Accounting Service",
@@ -87,7 +87,7 @@
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 15394685.0,
-      "share": 0.0021
+      "share": 0.0022
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6498932853.43,
+    "competed_amount": 6482194858.35,
     "not_competed_amount": 674472293.56,
-    "competed_pct": 0.906,
-    "not_competed_pct": 0.094
+    "competed_pct": 0.9058,
+    "not_competed_pct": 0.0942
   }
 }
