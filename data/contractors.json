@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Lockheed Martin Corporation",
     "slug": "lockheed-martin-corporation",
-    "total_awarded": 260987591409.29,
+    "total_awarded": 260989392424.59,
     "contract_count": 16377,
     "top_agency": "Department of the Navy"
   },
@@ -75,8 +75,8 @@
     "id": 10,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
-    "total_awarded": 23993952518.72,
-    "contract_count": 377493,
+    "total_awarded": 23994164268.72,
+    "contract_count": 377494,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -659,8 +659,8 @@
     "id": 83,
     "name": "Honeywell International Inc.",
     "slug": "honeywell-international-inc",
-    "total_awarded": 2755261598.89,
-    "contract_count": 1884,
+    "total_awarded": 2755292316.65,
+    "contract_count": 1885,
     "top_agency": "Department of the Army"
   },
   {
