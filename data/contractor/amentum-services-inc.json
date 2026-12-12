@@ -4,8 +4,8 @@
   "ueis": [
     "QEMLRQA7PLG4"
   ],
-  "total_awarded": 13074880104.41,
-  "contract_count": 1048,
+  "total_awarded": 13048432777.66,
+  "contract_count": 1049,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -14,19 +14,19 @@
     },
     {
       "fiscal_year": 2023,
-      "amount": 2684765907.8
+      "amount": 2676187243.12
     },
     {
       "fiscal_year": 2024,
-      "amount": 3591548661.84
+      "amount": 3585389903.0
     },
     {
       "fiscal_year": 2025,
-      "amount": 3070670716.66
+      "amount": 3065023146.66
     },
     {
       "fiscal_year": 2026,
-      "amount": 2317045558.28
+      "amount": 2310983225.05
     },
     {
       "fiscal_year": 2027,
@@ -37,27 +37,27 @@
     {
       "agency": "Department of the Army",
       "amount": 4937220722.29,
-      "share": 0.3776
+      "share": 0.3784
     },
     {
       "agency": "Department of the Air Force",
       "amount": 3570840733.55,
-      "share": 0.2731
+      "share": 0.2737
     },
     {
       "agency": "Department of the Navy",
-      "amount": 3307582089.77,
-      "share": 0.253
+      "amount": 3281134763.02,
+      "share": 0.2515
     },
     {
       "agency": "Defense Contract Management Agency",
       "amount": 713146226.33,
-      "share": 0.0545
+      "share": 0.0547
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 309181710.61,
-      "share": 0.0236
+      "share": 0.0237
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -67,7 +67,7 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 39831172.45,
-      "share": 0.003
+      "share": 0.0031
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -81,7 +81,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 12668900429.78,
+    "competed_amount": 12642453103.03,
     "not_competed_amount": 405979674.63,
     "competed_pct": 0.9689,
     "not_competed_pct": 0.0311
