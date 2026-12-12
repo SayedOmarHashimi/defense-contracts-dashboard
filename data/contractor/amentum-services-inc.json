@@ -4,7 +4,7 @@
   "ueis": [
     "QEMLRQA7PLG4"
   ],
-  "total_awarded": 13048432777.66,
+  "total_awarded": 13068712919.43,
   "contract_count": 1049,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -14,19 +14,19 @@
     },
     {
       "fiscal_year": 2023,
-      "amount": 2676187243.12
+      "amount": 2684765907.8
     },
     {
       "fiscal_year": 2024,
-      "amount": 3585389903.0
+      "amount": 3590418070.51
     },
     {
       "fiscal_year": 2025,
-      "amount": 3065023146.66
+      "amount": 3065634123.01
     },
     {
       "fiscal_year": 2026,
-      "amount": 2310983225.05
+      "amount": 2317045558.28
     },
     {
       "fiscal_year": 2027,
@@ -37,22 +37,22 @@
     {
       "agency": "Department of the Army",
       "amount": 4937220722.29,
-      "share": 0.3784
+      "share": 0.3778
     },
     {
       "agency": "Department of the Air Force",
       "amount": 3570840733.55,
-      "share": 0.2737
+      "share": 0.2732
     },
     {
       "agency": "Department of the Navy",
-      "amount": 3281134763.02,
-      "share": 0.2515
+      "amount": 3301414904.79,
+      "share": 0.2526
     },
     {
       "agency": "Defense Contract Management Agency",
       "amount": 713146226.33,
-      "share": 0.0547
+      "share": 0.0546
     },
     {
       "agency": "Defense Logistics Agency",
@@ -67,7 +67,7 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 39831172.45,
-      "share": 0.0031
+      "share": 0.003
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -81,7 +81,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 12642453103.03,
+    "competed_amount": 12662733244.8,
     "not_competed_amount": 405979674.63,
     "competed_pct": 0.9689,
     "not_competed_pct": 0.0311
