@@ -67,16 +67,16 @@
     "id": 9,
     "name": "AmerisourceBergen Drug Corp",
     "slug": "amerisourcebergen-drug-corp",
-    "total_awarded": 27364962737.48,
-    "contract_count": 2358178,
+    "total_awarded": 27365009030.35,
+    "contract_count": 2358181,
     "top_agency": "Defense Logistics Agency"
   },
   {
     "id": 10,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
-    "total_awarded": 23994223580.64,
-    "contract_count": 377496,
+    "total_awarded": 23994225395.06,
+    "contract_count": 377499,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -427,8 +427,8 @@
     "id": 54,
     "name": "Carahsoft Technology Corp",
     "slug": "carahsoft-technology-corp",
-    "total_awarded": 4444893924.95,
-    "contract_count": 5642,
+    "total_awarded": 4445003419.22,
+    "contract_count": 5643,
     "top_agency": "Department of the Air Force"
   },
   {
@@ -531,8 +531,8 @@
     "id": 67,
     "name": "ASRC Federal Facilities Logistics, LLC",
     "slug": "asrc-federal-facilities-logistics-llc",
-    "total_awarded": 3434685744.78,
-    "contract_count": 1606515,
+    "total_awarded": 3434699986.25,
+    "contract_count": 1606519,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -691,8 +691,8 @@
     "id": 87,
     "name": "Dell Federal Systems L.P",
     "slug": "dell-federal-systems-l-p",
-    "total_awarded": 2641799138.13,
-    "contract_count": 3845,
+    "total_awarded": 2641799424.0,
+    "contract_count": 3846,
     "top_agency": "Defense Information Systems Agency"
   },
   {
