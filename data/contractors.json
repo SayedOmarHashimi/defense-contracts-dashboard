@@ -11,8 +11,8 @@
     "id": 2,
     "name": "The Boeing Company",
     "slug": "the-boeing-company",
-    "total_awarded": 99304258048.33,
-    "contract_count": 20823,
+    "total_awarded": 99304270700.89,
+    "contract_count": 20824,
     "top_agency": "Department of the Air Force"
   },
   {
@@ -75,7 +75,7 @@
     "id": 10,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
-    "total_awarded": 23994225395.06,
+    "total_awarded": 23994226820.66,
     "contract_count": 377500,
     "top_agency": "Defense Logistics Agency"
   },
@@ -259,7 +259,7 @@
     "id": 33,
     "name": "Oshkosh Defense LLC",
     "slug": "oshkosh-defense-llc",
-    "total_awarded": 7274268317.07,
+    "total_awarded": 7274284570.4,
     "contract_count": 52239,
     "top_agency": "Department of the Army"
   },
@@ -427,8 +427,8 @@
     "id": 54,
     "name": "Carahsoft Technology Corp",
     "slug": "carahsoft-technology-corp",
-    "total_awarded": 4445003419.22,
-    "contract_count": 5643,
+    "total_awarded": 4445043868.79,
+    "contract_count": 5644,
     "top_agency": "Department of the Air Force"
   },
   {
@@ -531,8 +531,8 @@
     "id": 67,
     "name": "ASRC Federal Facilities Logistics, LLC",
     "slug": "asrc-federal-facilities-logistics-llc",
-    "total_awarded": 3434699986.25,
-    "contract_count": 1606642,
+    "total_awarded": 3435199162.58,
+    "contract_count": 1606643,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -691,8 +691,8 @@
     "id": 87,
     "name": "Dell Federal Systems L.P",
     "slug": "dell-federal-systems-l-p",
-    "total_awarded": 2641799424.0,
-    "contract_count": 3846,
+    "total_awarded": 2641976800.96,
+    "contract_count": 3850,
     "top_agency": "Defense Information Systems Agency"
   },
   {
