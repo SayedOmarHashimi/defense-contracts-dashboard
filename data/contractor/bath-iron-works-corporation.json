@@ -4,7 +4,7 @@
   "ueis": [
     "FREEMCLKFXE3"
   ],
-  "total_awarded": 10274230054.42,
+  "total_awarded": 10279448356.42,
   "contract_count": 69,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2444383716.27
+      "amount": 2449602018.27
     },
     {
       "fiscal_year": 2027,
@@ -36,7 +36,7 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 10273858678.08,
+      "amount": 10279076980.08,
       "share": 1.0
     },
     {
@@ -52,8 +52,8 @@
   ],
   "competition_mix": {
     "competed_amount": 8896852703.03,
-    "not_competed_amount": 1377377351.39,
-    "competed_pct": 0.8659,
-    "not_competed_pct": 0.1341
+    "not_competed_amount": 1382595653.39,
+    "competed_pct": 0.8655,
+    "not_competed_pct": 0.1345
   }
 }

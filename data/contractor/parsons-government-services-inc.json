@@ -4,7 +4,7 @@
   "ueis": [
     "NMBCAG1JBKL7"
   ],
-  "total_awarded": 2978056606.49,
+  "total_awarded": 2979146933.97,
   "contract_count": 303,
   "top_agency": "Missile Defense Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 557240316.08
+      "amount": 558330643.56
     },
     {
       "fiscal_year": 2027,
@@ -37,17 +37,17 @@
     {
       "agency": "Missile Defense Agency",
       "amount": 1268296386.76,
-      "share": 0.4259
+      "share": 0.4257
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 691069188.02,
-      "share": 0.2321
+      "amount": 691119188.02,
+      "share": 0.232
     },
     {
       "agency": "Department of the Army",
-      "amount": 612022194.48,
-      "share": 0.2055
+      "amount": 613002194.48,
+      "share": 0.2058
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -61,7 +61,7 @@
     },
     {
       "agency": "Department of the Navy",
-      "amount": 83711665.67,
+      "amount": 83771993.15,
       "share": 0.0281
     },
     {
@@ -91,7 +91,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2765957520.57,
+    "competed_amount": 2767047848.05,
     "not_competed_amount": 212099085.92,
     "competed_pct": 0.9288,
     "not_competed_pct": 0.0712

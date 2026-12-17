@@ -5,7 +5,7 @@
     "KTMAJCY6JXM3",
     "UE9QJD4KK1L6"
   ],
-  "total_awarded": 14865904305.7,
+  "total_awarded": 14901564901.59,
   "contract_count": 13040,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2717362926.08
+      "amount": 2753023521.97
     },
     {
       "fiscal_year": 2027,
@@ -37,33 +37,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 5618185978.82,
-      "share": 0.3779
+      "amount": 5622265981.49,
+      "share": 0.3773
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 2912062936.99,
-      "share": 0.1959
+      "amount": 2918224942.12,
+      "share": 0.1958
     },
     {
       "agency": "Department of the Army",
-      "amount": 2224651033.83,
-      "share": 0.1496
+      "amount": 2225523006.83,
+      "share": 0.1493
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1865924535.79,
-      "share": 0.1255
+      "amount": 1890992377.06,
+      "share": 0.1269
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 1835965251.71,
-      "share": 0.1235
+      "amount": 1835451639.95,
+      "share": 0.1232
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 297049538.15,
-      "share": 0.02
+      "amount": 297142487.15,
+      "share": 0.0199
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -97,14 +97,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -14425663.82,
+      "amount": -14526227.24,
       "share": -0.001
     }
   ],
   "competition_mix": {
-    "competed_amount": 14394998312.38,
-    "not_competed_amount": 470905993.32,
-    "competed_pct": 0.9683,
-    "not_competed_pct": 0.0317
+    "competed_amount": 14430759471.69,
+    "not_competed_amount": 470805429.9,
+    "competed_pct": 0.9684,
+    "not_competed_pct": 0.0316
   }
 }

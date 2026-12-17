@@ -4,7 +4,7 @@
   "ueis": [
     "NVC1EFKKYB93"
   ],
-  "total_awarded": 5902645331.93,
+  "total_awarded": 5934995703.93,
   "contract_count": 549,
   "top_agency": "Defense Contract Management Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1529095530.13
+      "amount": 1561445902.13
     },
     {
       "fiscal_year": 2027,
@@ -36,23 +36,23 @@
   "agency_breakdown": [
     {
       "agency": "Defense Contract Management Agency",
-      "amount": 2309042381.25,
-      "share": 0.3912
+      "amount": 2311884541.21,
+      "share": 0.3895
     },
     {
       "agency": "Department of the Navy",
-      "amount": 2172461423.29,
-      "share": 0.368
+      "amount": 2192170817.23,
+      "share": 0.3694
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1205589266.22,
-      "share": 0.2042
+      "amount": 1215388084.32,
+      "share": 0.2048
     },
     {
       "agency": "Department of the Army",
       "amount": 204114255.41,
-      "share": 0.0346
+      "share": 0.0344
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -76,9 +76,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 5704296335.48,
+    "competed_amount": 5736646707.48,
     "not_competed_amount": 198348996.45,
-    "competed_pct": 0.9664,
-    "not_competed_pct": 0.0336
+    "competed_pct": 0.9666,
+    "not_competed_pct": 0.0334
   }
 }

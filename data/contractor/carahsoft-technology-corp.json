@@ -4,7 +4,7 @@
   "ueis": [
     "DT8KJHZXVJH5"
   ],
-  "total_awarded": 4445124767.92,
+  "total_awarded": 4455497589.61,
   "contract_count": 5663,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1235516572.72
+      "amount": 1245889394.41
     },
     {
       "fiscal_year": 2027,
@@ -36,33 +36,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1064085616.03,
-      "share": 0.2394
+      "amount": 1068397379.72,
+      "share": 0.2398
     },
     {
       "agency": "Department of the Army",
-      "amount": 1029596744.86,
-      "share": 0.2316
+      "amount": 1029592757.01,
+      "share": 0.2311
     },
     {
       "agency": "Department of the Navy",
-      "amount": 821929215.28,
-      "share": 0.1849
+      "amount": 827606602.85,
+      "share": 0.1857
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 740562153.98,
-      "share": 0.1666
+      "amount": 740567397.06,
+      "share": 0.1662
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 293920642.93,
-      "share": 0.0661
+      "share": 0.066
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 175755039.19,
-      "share": 0.0395
+      "share": 0.0394
     },
     {
       "agency": "Defense Health Agency",
@@ -71,12 +71,12 @@
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 52764306.47,
+      "amount": 53079929.03,
       "share": 0.0119
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 37885606.94,
+      "amount": 37952399.58,
       "share": 0.0085
     },
     {
@@ -141,9 +141,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3804411409.87,
+    "competed_amount": 3814784231.56,
     "not_competed_amount": 640713358.05,
-    "competed_pct": 0.8559,
-    "not_competed_pct": 0.1441
+    "competed_pct": 0.8562,
+    "not_competed_pct": 0.1438
   }
 }

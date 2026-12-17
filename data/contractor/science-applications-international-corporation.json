@@ -4,7 +4,7 @@
   "ueis": [
     "MMLKPW9JLX64"
   ],
-  "total_awarded": 10385094559.82,
+  "total_awarded": 10405666743.29,
   "contract_count": 3634,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1847734139.76
+      "amount": 1868306323.23
     },
     {
       "fiscal_year": 2027,
@@ -36,18 +36,18 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 4229871045.23,
-      "share": 0.4073
+      "amount": 4230746484.39,
+      "share": 0.4066
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 3260293412.69,
+      "amount": 3266753079.27,
       "share": 0.3139
     },
     {
       "agency": "Department of the Army",
-      "amount": 2158722270.61,
-      "share": 0.2079
+      "amount": 2170775440.34,
+      "share": 0.2086
     },
     {
       "agency": "Defense Information Systems Agency",
@@ -56,8 +56,8 @@
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 203377941.6,
-      "share": 0.0196
+      "amount": 204561849.6,
+      "share": 0.0197
     },
     {
       "agency": "USTRANSCOM",
@@ -106,9 +106,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 10046635174.74,
+    "competed_amount": 10067207358.21,
     "not_competed_amount": 338459385.08,
-    "competed_pct": 0.9674,
-    "not_competed_pct": 0.0326
+    "competed_pct": 0.9675,
+    "not_competed_pct": 0.0325
   }
 }

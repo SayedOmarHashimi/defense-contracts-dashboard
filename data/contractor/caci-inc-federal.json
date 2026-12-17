@@ -4,7 +4,7 @@
   "ueis": [
     "N3PBJAVNKF61"
   ],
-  "total_awarded": 7204311696.4,
+  "total_awarded": 7247044086.3,
   "contract_count": 476,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1981305380.04
+      "amount": 2024037769.94
     },
     {
       "fiscal_year": 2027,
@@ -36,43 +36,43 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 2876863370.48,
-      "share": 0.3993
+      "amount": 2904852690.94,
+      "share": 0.4008
     },
     {
       "agency": "Department of the Navy",
-      "amount": 2348677953.51,
+      "amount": 2362220904.95,
       "share": 0.326
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 861513190.44,
-      "share": 0.1196
+      "share": 0.1189
     },
     {
       "agency": "Department of the Army",
       "amount": 275396719.32,
-      "share": 0.0382
+      "share": 0.038
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 258874614.97,
-      "share": 0.0359
+      "share": 0.0357
     },
     {
       "agency": "USTRANSCOM",
       "amount": 183832964.64,
-      "share": 0.0255
+      "share": 0.0254
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 182155760.6,
+      "amount": 183355878.6,
       "share": 0.0253
     },
     {
       "agency": "Defense Finance and Accounting Service",
       "amount": 71808497.5,
-      "share": 0.01
+      "share": 0.0099
     },
     {
       "agency": "Washington Headquarters Services",
@@ -82,7 +82,7 @@
     {
       "agency": "Defense Logistics Agency",
       "amount": 55991047.21,
-      "share": 0.0078
+      "share": 0.0077
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6529839402.84,
+    "competed_amount": 6572571792.74,
     "not_competed_amount": 674472293.56,
-    "competed_pct": 0.9064,
-    "not_competed_pct": 0.0936
+    "competed_pct": 0.9069,
+    "not_competed_pct": 0.0931
   }
 }

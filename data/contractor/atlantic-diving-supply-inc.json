@@ -4,7 +4,7 @@
   "ueis": [
     "GJMSFBCNMSK3"
   ],
-  "total_awarded": 23994226820.66,
+  "total_awarded": 24172299465.98,
   "contract_count": 378841,
   "top_agency": "Defense Logistics Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 6038390168.07
+      "amount": 6216462813.39
     },
     {
       "fiscal_year": 2027,
@@ -36,27 +36,27 @@
   "agency_breakdown": [
     {
       "agency": "Defense Logistics Agency",
-      "amount": 23455101057.97,
+      "amount": 23627250504.21,
       "share": 0.9775
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 307422969.59,
-      "share": 0.0128
+      "amount": 311024889.72,
+      "share": 0.0129
     },
     {
       "agency": "Department of the Army",
-      "amount": 147528029.86,
+      "amount": 147737959.56,
       "share": 0.0061
     },
     {
       "agency": "Department of the Navy",
-      "amount": 74539765.95,
-      "share": 0.0031
+      "amount": 76202427.38,
+      "share": 0.0032
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 8598654.4,
+      "amount": 9047342.22,
       "share": 0.0004
     },
     {
@@ -86,8 +86,8 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 23847888312.06,
-    "not_competed_amount": 146338508.6,
+    "competed_amount": 24025791005.56,
+    "not_competed_amount": 146508460.42,
     "competed_pct": 0.9939,
     "not_competed_pct": 0.0061
   }
