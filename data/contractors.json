@@ -785,18 +785,18 @@
   },
   {
     "id": 99,
-    "name": "World Wide Technology LLC",
-    "slug": "world-wide-technology-llc",
-    "total_awarded": 2276246533.49,
-    "contract_count": 2385,
-    "top_agency": "Defense Information Systems Agency"
-  },
-  {
-    "id": 100,
     "name": "L3 Technologies, Inc.",
     "slug": "l3-technologies-inc",
     "total_awarded": 2240400604.04,
     "contract_count": 817,
     "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 100,
+    "name": "Microsoft Corporation",
+    "slug": "microsoft-corporation",
+    "total_awarded": 2147733881.77,
+    "contract_count": 424,
+    "top_agency": "Defense Information Systems Agency"
   }
 ]
