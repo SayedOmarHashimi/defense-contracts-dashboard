@@ -4,8 +4,8 @@
   "ueis": [
     "CKV2L9GZKJK3"
   ],
-  "total_awarded": 2901580093.16,
-  "contract_count": 370,
+  "total_awarded": 2950728134.38,
+  "contract_count": 372,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 606008425.69
+      "amount": 655156466.91
     },
     {
       "fiscal_year": 2027,
@@ -36,53 +36,53 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1022972370.94,
-      "share": 0.3526
+      "amount": 1056116873.3,
+      "share": 0.3579
     },
     {
       "agency": "Department of the Navy",
-      "amount": 725361410.7,
-      "share": 0.25
+      "amount": 732119170.88,
+      "share": 0.2481
     },
     {
       "agency": "Department of the Army",
-      "amount": 513502304.75,
-      "share": 0.177
+      "amount": 514525486.95,
+      "share": 0.1744
     },
     {
       "agency": "Defense Health Agency",
       "amount": 340406782.71,
-      "share": 0.1173
+      "share": 0.1154
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 183046095.8,
-      "share": 0.0631
+      "amount": 182999870.04,
+      "share": 0.062
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 92355209.25,
-      "share": 0.0318
+      "amount": 96880463.89,
+      "share": 0.0328
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 13894826.76,
-      "share": 0.0048
+      "amount": 14436080.46,
+      "share": 0.0049
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
-      "amount": 8725585.6,
-      "share": 0.003
-    },
-    {
-      "agency": "Defense Finance and Accounting Service",
-      "amount": 2671049.12,
-      "share": 0.0009
+      "amount": 12392217.88,
+      "share": 0.0042
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 2497451.67,
-      "share": 0.0009
+      "share": 0.0008
+    },
+    {
+      "agency": "Defense Finance and Accounting Service",
+      "amount": 2206730.74,
+      "share": 0.0007
     },
     {
       "agency": "Defense Commissary Agency",
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2647417084.08,
-    "not_competed_amount": 254163009.08,
-    "competed_pct": 0.9124,
-    "not_competed_pct": 0.0876
+    "competed_amount": 2696162797.14,
+    "not_competed_amount": 254565337.24,
+    "competed_pct": 0.9137,
+    "not_competed_pct": 0.0863
   }
 }

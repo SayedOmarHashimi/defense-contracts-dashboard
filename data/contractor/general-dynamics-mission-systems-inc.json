@@ -5,13 +5,13 @@
     "LKMMNBMPUNH7",
     "MWDRZJ2ZVPV7"
   ],
-  "total_awarded": 4966541020.93,
-  "contract_count": 1192,
+  "total_awarded": 4958315068.53,
+  "contract_count": 1186,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 717797107.08
+      "amount": 715874323.6
     },
     {
       "fiscal_year": 2023,
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1436520487.93
+      "amount": 1430217319.01
     },
     {
       "fiscal_year": 2027,
@@ -37,18 +37,18 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 2511280887.46,
-      "share": 0.5056
+      "amount": 2503762060.42,
+      "share": 0.505
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 2107993482.08,
-      "share": 0.4244
+      "amount": 2109211446.29,
+      "share": 0.4254
     },
     {
       "agency": "Department of the Army",
-      "amount": 174983309.5,
-      "share": 0.0352
+      "amount": 173044424.61,
+      "share": 0.0349
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
@@ -57,7 +57,7 @@
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 26211823.13,
+      "amount": 26193878.13,
       "share": 0.0053
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": 17793583.87,
+      "amount": 17794686.75,
       "share": 0.0036
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 3454328.98,
+      "amount": 3484966.42,
       "share": 0.0007
     },
     {
@@ -102,9 +102,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 1923342132.02,
-    "not_competed_amount": 3043198888.91,
-    "competed_pct": 0.3873,
-    "not_competed_pct": 0.6127
+    "competed_amount": 1924174132.02,
+    "not_competed_amount": 3034140936.51,
+    "competed_pct": 0.3881,
+    "not_competed_pct": 0.6119
   }
 }

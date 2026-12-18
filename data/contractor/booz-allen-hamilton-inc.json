@@ -4,13 +4,13 @@
   "ueis": [
     "JCBMLGPE6Z71"
   ],
-  "total_awarded": 13077708678.35,
-  "contract_count": 1440,
+  "total_awarded": 13103249984.39,
+  "contract_count": 1443,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 2383962644.67
+      "amount": 2380892683.35
     },
     {
       "fiscal_year": 2023,
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2370237558.01
+      "amount": 2398848825.37
     },
     {
       "fiscal_year": 2027,
@@ -36,32 +36,32 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 5210459528.99,
-      "share": 0.3984
+      "amount": 5214663844.54,
+      "share": 0.398
     },
     {
       "agency": "Department of the Navy",
-      "amount": 4619793530.61,
-      "share": 0.3533
+      "amount": 4635892061.89,
+      "share": 0.3538
     },
     {
       "agency": "Department of the Army",
-      "amount": 1253923666.2,
-      "share": 0.0959
+      "amount": 1259675019.76,
+      "share": 0.0961
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 562603518.62,
-      "share": 0.043
+      "amount": 565136895.24,
+      "share": 0.0431
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 482972359.19,
+      "amount": 483044031.91,
       "share": 0.0369
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 359764933.77,
+      "amount": 360140178.74,
       "share": 0.0275
     },
     {
@@ -86,13 +86,13 @@
     },
     {
       "agency": "Defense Human Resources Activity",
-      "amount": 60349078.63,
+      "amount": 60323753.99,
       "share": 0.0046
     },
     {
       "agency": "USTRANSCOM",
-      "amount": 28056492.33,
-      "share": 0.0021
+      "amount": 24986531.01,
+      "share": 0.0019
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -101,7 +101,7 @@
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 977438.47,
+      "amount": 950173.73,
       "share": 0.0001
     },
     {
@@ -116,14 +116,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -29726516.01,
+      "amount": -30097153.97,
       "share": -0.0023
     }
   ],
   "competition_mix": {
-    "competed_amount": 12495939917.04,
-    "not_competed_amount": 581768761.31,
-    "competed_pct": 0.9555,
-    "not_competed_pct": 0.0445
+    "competed_amount": 12527424695.92,
+    "not_competed_amount": 575825288.47,
+    "competed_pct": 0.9561,
+    "not_competed_pct": 0.0439
   }
 }

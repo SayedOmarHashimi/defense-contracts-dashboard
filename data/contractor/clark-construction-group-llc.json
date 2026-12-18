@@ -4,8 +4,8 @@
   "ueis": [
     "QQBXQR679KM9"
   ],
-  "total_awarded": 2344184643.0,
-  "contract_count": 18,
+  "total_awarded": 2462125061.0,
+  "contract_count": 19,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 607857778.0
+      "amount": 725798196.0
     },
     {
       "fiscal_year": 2027,
@@ -36,17 +36,17 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 1890606367.85,
-      "share": 0.8065
+      "amount": 2008546785.85,
+      "share": 0.8158
     },
     {
       "agency": "Department of the Navy",
       "amount": 453578275.15,
-      "share": 0.1935
+      "share": 0.1842
     }
   ],
   "competition_mix": {
-    "competed_amount": 2343184643.0,
+    "competed_amount": 2461125061.0,
     "not_competed_amount": 1000000.0,
     "competed_pct": 0.9996,
     "not_competed_pct": 0.0004

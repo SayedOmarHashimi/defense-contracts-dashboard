@@ -4,8 +4,8 @@
   "ueis": [
     "DT8KJHZXVJH5"
   ],
-  "total_awarded": 4455497589.61,
-  "contract_count": 5663,
+  "total_awarded": 4522779586.3,
+  "contract_count": 5751,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -14,11 +14,11 @@
     },
     {
       "fiscal_year": 2023,
-      "amount": 679772650.49
+      "amount": 679319449.27
     },
     {
       "fiscal_year": 2024,
-      "amount": 923721611.72
+      "amount": 923069297.99
     },
     {
       "fiscal_year": 2025,
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1245889394.41
+      "amount": 1314276906.05
     },
     {
       "fiscal_year": 2027,
@@ -36,68 +36,68 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1068397379.72,
-      "share": 0.2398
+      "amount": 1106849866.69,
+      "share": 0.2447
     },
     {
       "agency": "Department of the Army",
-      "amount": 1029592757.01,
-      "share": 0.2311
+      "amount": 1031454342.0,
+      "share": 0.2281
     },
     {
       "agency": "Department of the Navy",
-      "amount": 827606602.85,
-      "share": 0.1857
+      "amount": 842327879.54,
+      "share": 0.1862
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 740567397.06,
-      "share": 0.1662
+      "amount": 752075397.82,
+      "share": 0.1663
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 293920642.93,
-      "share": 0.066
+      "amount": 294697898.77,
+      "share": 0.0652
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
-      "amount": 175755039.19,
-      "share": 0.0394
+      "amount": 175570735.19,
+      "share": 0.0388
     },
     {
       "agency": "Defense Health Agency",
       "amount": 69318127.69,
-      "share": 0.0156
+      "share": 0.0153
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 53079929.03,
-      "share": 0.0119
+      "amount": 50900068.32,
+      "share": 0.0113
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 37952399.58,
-      "share": 0.0085
+      "amount": 38102633.34,
+      "share": 0.0084
     },
     {
       "agency": "USTRANSCOM",
       "amount": 33805649.02,
-      "share": 0.0076
+      "share": 0.0075
     },
     {
       "agency": "Department of Defense Education Activity",
-      "amount": 33336426.99,
-      "share": 0.0075
+      "amount": 33592236.7,
+      "share": 0.0074
     },
     {
       "agency": "Defense Finance and Accounting Service",
       "amount": 23608362.37,
-      "share": 0.0053
+      "share": 0.0052
     },
     {
       "agency": "Defense Threat Reduction Agency",
       "amount": 19404973.26,
-      "share": 0.0044
+      "share": 0.0043
     },
     {
       "agency": "Defense Microelectronics Activity",
@@ -107,7 +107,7 @@
     {
       "agency": "Defense Human Resources Activity",
       "amount": 14571576.09,
-      "share": 0.0033
+      "share": 0.0032
     },
     {
       "agency": "Defense Media Activity",
@@ -116,18 +116,18 @@
     },
     {
       "agency": "Uniformed Services University of the Health Sciences",
-      "amount": 4410211.96,
-      "share": 0.001
+      "amount": 5795365.48,
+      "share": 0.0013
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 3361049.98,
-      "share": 0.0008
+      "share": 0.0007
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": 1951546.78,
-      "share": 0.0004
+      "amount": 2485905.94,
+      "share": 0.0005
     },
     {
       "agency": "U.S. Cyber Command",
@@ -141,9 +141,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3814784231.56,
-    "not_competed_amount": 640713358.05,
-    "competed_pct": 0.8562,
-    "not_competed_pct": 0.1438
+    "competed_amount": 3875479297.78,
+    "not_competed_amount": 647300288.52,
+    "competed_pct": 0.8569,
+    "not_competed_pct": 0.1431
   }
 }

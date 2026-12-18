@@ -4,8 +4,8 @@
   "ueis": [
     "L168LBGMAA13"
   ],
-  "total_awarded": 2343557506.02,
-  "contract_count": 58,
+  "total_awarded": 2344012644.52,
+  "contract_count": 59,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": -15384506.84
+      "amount": -14929368.34
     },
     {
       "fiscal_year": 2027,
@@ -37,12 +37,12 @@
     {
       "agency": "Department of the Army",
       "amount": 2341568758.83,
-      "share": 0.9992
+      "share": 0.999
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 1640928.87,
-      "share": 0.0007
+      "amount": 2096067.37,
+      "share": 0.0009
     },
     {
       "agency": "Department of the Air Force",
@@ -56,9 +56,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2224854447.96,
+    "competed_amount": 2225309586.46,
     "not_competed_amount": 118703058.06,
-    "competed_pct": 0.9493,
-    "not_competed_pct": 0.0507
+    "competed_pct": 0.9494,
+    "not_competed_pct": 0.0506
   }
 }
