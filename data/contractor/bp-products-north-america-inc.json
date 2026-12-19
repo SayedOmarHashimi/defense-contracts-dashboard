@@ -1,0 +1,49 @@
+{
+  "name": "BP Products North America Inc.",
+  "slug": "bp-products-north-america-inc",
+  "ueis": [
+    "RDHYLFA8JAB4"
+  ],
+  "total_awarded": 5083862171.47,
+  "contract_count": 534,
+  "top_agency": "Defense Logistics Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 1557286078.01
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 1170706966.34
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 966696261.38
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 61998147.81
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1327174717.93
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 5083862171.47,
+      "share": 1.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 4535763118.84,
+    "not_competed_amount": 548099052.63,
+    "competed_pct": 0.8922,
+    "not_competed_pct": 0.1078
+  }
+}

@@ -3,12 +3,28 @@
     "id": 1,
     "name": "Lockheed Martin Corporation",
     "slug": "lockheed-martin-corporation",
-    "total_awarded": 219173777529.36,
-    "contract_count": 4780,
+    "total_awarded": 265358080411.5,
+    "contract_count": 16501,
     "top_agency": "Department of the Navy"
   },
   {
     "id": 2,
+    "name": "The Boeing Company",
+    "slug": "the-boeing-company",
+    "total_awarded": 100234827211.91,
+    "contract_count": 20997,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 3,
+    "name": "Raytheon Company",
+    "slug": "raytheon-company",
+    "total_awarded": 91399927585.29,
+    "contract_count": 4344,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 4,
     "name": "Electric Boat Corporation",
     "slug": "electric-boat-corporation",
     "total_awarded": 73970079833.06,
@@ -16,23 +32,15 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 3,
-    "name": "The Boeing Company",
-    "slug": "the-boeing-company",
-    "total_awarded": 68371176901.29,
-    "contract_count": 3491,
+    "id": 5,
+    "name": "Northrop Grumman Systems Corp",
+    "slug": "northrop-grumman-systems-corp",
+    "total_awarded": 53093715588.45,
+    "contract_count": 3459,
     "top_agency": "Department of the Air Force"
   },
   {
-    "id": 4,
-    "name": "Raytheon Company",
-    "slug": "raytheon-company",
-    "total_awarded": 61659379107.18,
-    "contract_count": 2345,
-    "top_agency": "Department of the Navy"
-  },
-  {
-    "id": 5,
+    "id": 6,
     "name": "RTX Corporation",
     "slug": "rtx-corporation",
     "total_awarded": 38866706337.76,
@@ -40,7 +48,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 6,
+    "id": 7,
     "name": "Huntington Ingalls Incorporated",
     "slug": "huntington-ingalls-incorporated",
     "total_awarded": 38663483666.4,
@@ -48,7 +56,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 7,
+    "id": 8,
     "name": "Humana Government Business Inc",
     "slug": "humana-government-business-inc",
     "total_awarded": 36520348686.48,
@@ -56,7 +64,7 @@
     "top_agency": "Defense Health Agency"
   },
   {
-    "id": 8,
+    "id": 9,
     "name": "AmerisourceBergen Drug Corp",
     "slug": "amerisourcebergen-drug-corp",
     "total_awarded": 27879107134.03,
@@ -64,7 +72,7 @@
     "top_agency": "Defense Logistics Agency"
   },
   {
-    "id": 9,
+    "id": 10,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
     "total_awarded": 24870172943.39,
@@ -72,7 +80,7 @@
     "top_agency": "Defense Logistics Agency"
   },
   {
-    "id": 10,
+    "id": 11,
     "name": "Sikorsky Aircraft Corporation",
     "slug": "sikorsky-aircraft-corporation",
     "total_awarded": 21574679752.25,
@@ -80,7 +88,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 11,
+    "id": 12,
     "name": "Pfizer Inc",
     "slug": "pfizer-inc",
     "total_awarded": 18534775896.58,
@@ -88,7 +96,23 @@
     "top_agency": "Department of the Army"
   },
   {
-    "id": 12,
+    "id": 13,
+    "name": "Leidos, Inc.",
+    "slug": "leidos-inc",
+    "total_awarded": 15186344998.49,
+    "contract_count": 13276,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 14,
+    "name": "General Electric Company",
+    "slug": "general-electric-company",
+    "total_awarded": 14762102150.69,
+    "contract_count": 6614,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 15,
     "name": "General Dynamics Land Systems Inc.",
     "slug": "general-dynamics-land-systems-inc",
     "total_awarded": 13545799232.69,
@@ -96,7 +120,7 @@
     "top_agency": "Department of the Army"
   },
   {
-    "id": 13,
+    "id": 16,
     "name": "Amentum Services, Inc.",
     "slug": "amentum-services-inc",
     "total_awarded": 13194694801.96,
@@ -104,15 +128,7 @@
     "top_agency": "Department of the Army"
   },
   {
-    "id": 14,
-    "name": "Northrop Grumman Systems Corp",
-    "slug": "northrop-grumman-systems-corp",
-    "total_awarded": 13181534920.36,
-    "contract_count": 2,
-    "top_agency": "Department of the Air Force"
-  },
-  {
-    "id": 15,
+    "id": 17,
     "name": "Booz Allen Hamilton Inc",
     "slug": "booz-allen-hamilton-inc",
     "total_awarded": 13117354980.91,
@@ -120,7 +136,7 @@
     "top_agency": "Department of the Air Force"
   },
   {
-    "id": 16,
+    "id": 18,
     "name": "Health Net Federal Services, LLC",
     "slug": "health-net-federal-services-llc",
     "total_awarded": 12096328975.23,
@@ -128,15 +144,15 @@
     "top_agency": "Defense Health Agency"
   },
   {
-    "id": 17,
-    "name": "Leidos, Inc.",
-    "slug": "leidos-inc",
-    "total_awarded": 11627097080.32,
-    "contract_count": 12548,
-    "top_agency": "Department of the Navy"
+    "id": 19,
+    "name": "Sierra Nevada Company, LLC",
+    "slug": "sierra-nevada-company-llc",
+    "total_awarded": 11037293105.76,
+    "contract_count": 766,
+    "top_agency": "Department of the Air Force"
   },
   {
-    "id": 18,
+    "id": 20,
     "name": "Science Applications International Corporation",
     "slug": "science-applications-international-corporation",
     "total_awarded": 10566670393.73,
@@ -144,7 +160,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 19,
+    "id": 21,
     "name": "Bath Iron Works Corporation",
     "slug": "bath-iron-works-corporation",
     "total_awarded": 10423603532.05,
@@ -152,7 +168,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 20,
+    "id": 22,
     "name": "Bechtel Plant Machinery, Inc.",
     "slug": "bechtel-plant-machinery-inc",
     "total_awarded": 10041303862.0,
@@ -160,7 +176,7 @@
     "top_agency": "Department of the Navy"
   },
   {
-    "id": 21,
+    "id": 23,
     "name": "Triwest Healthcare Alliance Corp",
     "slug": "triwest-healthcare-alliance-corp",
     "total_awarded": 9823717357.9,
@@ -168,11 +184,619 @@
     "top_agency": "Defense Health Agency"
   },
   {
-    "id": 22,
+    "id": 24,
     "name": "Space Exploration Technologies Corp.",
     "slug": "space-exploration-technologies-corp",
     "total_awarded": 9298407008.29,
     "contract_count": 172,
     "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 25,
+    "name": "General Atomics Aeronautical Systems, Inc.",
+    "slug": "general-atomics-aeronautical-systems-inc",
+    "total_awarded": 9128934558.07,
+    "contract_count": 511,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 26,
+    "name": "BAE Systems Land & Armaments L.P.",
+    "slug": "bae-systems-land-armaments-l-p",
+    "total_awarded": 9122821637.82,
+    "contract_count": 71,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 27,
+    "name": "Fluor Marine Propulsion, LLC",
+    "slug": "fluor-marine-propulsion-llc",
+    "total_awarded": 9066216984.79,
+    "contract_count": 1,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 28,
+    "name": "National Steel and Shipbuilding Company",
+    "slug": "national-steel-and-shipbuilding-company",
+    "total_awarded": 8500085267.67,
+    "contract_count": 43,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 29,
+    "name": "The Johns Hopkins University Applied Physics Laboratory LLC",
+    "slug": "the-johns-hopkins-university-applied-physics-laboratory-llc",
+    "total_awarded": 8184138047.84,
+    "contract_count": 2821,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 30,
+    "name": "The MITRE Corporation",
+    "slug": "the-mitre-corporation",
+    "total_awarded": 8053164981.86,
+    "contract_count": 218,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 31,
+    "name": "L3Harris Technologies Integrated Systems L.P.",
+    "slug": "l3harris-technologies-integrated-systems-l-p",
+    "total_awarded": 7694485465.7,
+    "contract_count": 547,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 32,
+    "name": "V2X Systems LLC",
+    "slug": "v2x-systems-llc",
+    "total_awarded": 7660418923.19,
+    "contract_count": 1814,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 33,
+    "name": "CACI, Inc. - Federal",
+    "slug": "caci-inc-federal",
+    "total_awarded": 7367210426.58,
+    "contract_count": 483,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 34,
+    "name": "Oshkosh Defense LLC",
+    "slug": "oshkosh-defense-llc",
+    "total_awarded": 7300005146.43,
+    "contract_count": 53005,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 35,
+    "name": "Okinawa Idemitsu K.K.",
+    "slug": "okinawa-idemitsu-k-k",
+    "total_awarded": 7171483611.08,
+    "contract_count": 1066,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 36,
+    "name": "W S Darley & Co",
+    "slug": "w-s-darley-co",
+    "total_awarded": 7117045023.17,
+    "contract_count": 19690,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 37,
+    "name": "Massachusetts Institute of Technology",
+    "slug": "massachusetts-institute-of-technology",
+    "total_awarded": 7104924099.64,
+    "contract_count": 28,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 38,
+    "name": "General Dynamics Information Technology, Inc.",
+    "slug": "general-dynamics-information-technology-inc",
+    "total_awarded": 6721932665.98,
+    "contract_count": 2280,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 39,
+    "name": "Bell Boeing Joint Project Office",
+    "slug": "bell-boeing-joint-project-office",
+    "total_awarded": 6533971935.75,
+    "contract_count": 8659,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 40,
+    "name": "Dell Marketing L.P.",
+    "slug": "dell-marketing-l-p",
+    "total_awarded": 6239189285.82,
+    "contract_count": 2235,
+    "top_agency": "Defense Information Systems Agency"
+  },
+  {
+    "id": 41,
+    "name": "KBR Services, LLC",
+    "slug": "kbr-services-llc",
+    "total_awarded": 6210397733.37,
+    "contract_count": 634,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 42,
+    "name": "Bell Textron Inc",
+    "slug": "bell-textron-inc",
+    "total_awarded": 6156998135.08,
+    "contract_count": 5586,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 43,
+    "name": "V2X Aerospace LLC",
+    "slug": "v2x-aerospace-llc",
+    "total_awarded": 5994434150.22,
+    "contract_count": 551,
+    "top_agency": "Defense Contract Management Agency"
+  },
+  {
+    "id": 44,
+    "name": "Valero Marketing and Supply Co",
+    "slug": "valero-marketing-and-supply-co",
+    "total_awarded": 5749902882.39,
+    "contract_count": 809,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 45,
+    "name": "The Aerospace Corporation",
+    "slug": "the-aerospace-corporation",
+    "total_awarded": 5473393286.4,
+    "contract_count": 2,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 46,
+    "name": "Rolls-Royce Corporation",
+    "slug": "rolls-royce-corporation",
+    "total_awarded": 5273755981.36,
+    "contract_count": 2787,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 47,
+    "name": "BAE Systems Technology Solutions & Services Inc.",
+    "slug": "bae-systems-technology-solutions-services-inc",
+    "total_awarded": 5269805078.96,
+    "contract_count": 837,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 48,
+    "name": "BP Products North America Inc.",
+    "slug": "bp-products-north-america-inc",
+    "total_awarded": 5083862171.47,
+    "contract_count": 534,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 49,
+    "name": "Raytheon/Lockheed Martin Javelin JV",
+    "slug": "raytheon-lockheed-martin-javelin-jv",
+    "total_awarded": 5023199976.21,
+    "contract_count": 39,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 50,
+    "name": "Canadian Commercial Corporation",
+    "slug": "canadian-commercial-corporation",
+    "total_awarded": 5011098854.26,
+    "contract_count": 6369,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 51,
+    "name": "General Dynamics Mission Systems, Inc.",
+    "slug": "general-dynamics-mission-systems-inc",
+    "total_awarded": 4995122918.25,
+    "contract_count": 1188,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 52,
+    "name": "United Launch Services, LLC",
+    "slug": "united-launch-services-llc",
+    "total_awarded": 4952714688.49,
+    "contract_count": 93,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 53,
+    "name": "Carahsoft Technology Corp",
+    "slug": "carahsoft-technology-corp",
+    "total_awarded": 4534776343.69,
+    "contract_count": 5771,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 54,
+    "name": "M1 Support Services, L.P.",
+    "slug": "m1-support-services-l-p",
+    "total_awarded": 4465336842.09,
+    "contract_count": 27,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 55,
+    "name": "BAE Systems Information and Electronic Systems Integration Inc.",
+    "slug": "bae-systems-information-and-electronic-systems-integration-inc",
+    "total_awarded": 4440175120.89,
+    "contract_count": 629,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 56,
+    "name": "L3Harris Technologies, Inc.",
+    "slug": "l3harris-technologies-inc",
+    "total_awarded": 4253359044.61,
+    "contract_count": 3234,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 57,
+    "name": "Rockwell Collins, Inc.",
+    "slug": "rockwell-collins-inc",
+    "total_awarded": 4240190967.37,
+    "contract_count": 2719,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 58,
+    "name": "Noble Supply & Logistics, LLC",
+    "slug": "noble-supply-logistics-llc",
+    "total_awarded": 4195750575.36,
+    "contract_count": 298043,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 59,
+    "name": "Serco Inc",
+    "slug": "serco-inc",
+    "total_awarded": 4114772364.09,
+    "contract_count": 1227,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 60,
+    "name": "AM General LLC",
+    "slug": "am-general-llc",
+    "total_awarded": 4066593672.27,
+    "contract_count": 1258,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 61,
+    "name": "KBR Wyle Services, LLC",
+    "slug": "kbr-wyle-services-llc",
+    "total_awarded": 3806970406.18,
+    "contract_count": 251,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 62,
+    "name": "L3Harris Global Communications, Inc.",
+    "slug": "l3harris-global-communications-inc",
+    "total_awarded": 3697724967.68,
+    "contract_count": 695,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 63,
+    "name": "BL Harbert International LLC",
+    "slug": "bl-harbert-international-llc",
+    "total_awarded": 3617424112.24,
+    "contract_count": 55,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 64,
+    "name": "Accenture Federal Services LLC",
+    "slug": "accenture-federal-services-llc",
+    "total_awarded": 3585536349.26,
+    "contract_count": 312,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 65,
+    "name": "BAE Systems Land and Armaments L.P.",
+    "slug": "bae-systems-land-and-armaments-l-p",
+    "total_awarded": 3580916526.4,
+    "contract_count": 56,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 66,
+    "name": "Ministry of Defense",
+    "slug": "ministry-of-defense",
+    "total_awarded": 3555013192.98,
+    "contract_count": 54,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 67,
+    "name": "McKesson Corporation",
+    "slug": "mckesson-corporation",
+    "total_awarded": 3505747250.79,
+    "contract_count": 56165,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 68,
+    "name": "ASRC Federal Facilities Logistics, LLC",
+    "slug": "asrc-federal-facilities-logistics-llc",
+    "total_awarded": 3496159796.26,
+    "contract_count": 1625549,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 69,
+    "name": "Olin Winchester LLC",
+    "slug": "olin-winchester-llc",
+    "total_awarded": 3368179117.39,
+    "contract_count": 20,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 70,
+    "name": "Dragados/Hawaiian Dredging/Orion JV",
+    "slug": "dragados-hawaiian-dredging-orion-jv",
+    "total_awarded": 3257950628.15,
+    "contract_count": 4,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 71,
+    "name": "Palantir Usg Inc",
+    "slug": "palantir-usg-inc",
+    "total_awarded": 3223750666.13,
+    "contract_count": 108,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 72,
+    "name": "Torch Technologies Inc",
+    "slug": "torch-technologies-inc",
+    "total_awarded": 3206460499.82,
+    "contract_count": 296,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 73,
+    "name": "SupplyCore LLC",
+    "slug": "supplycore-llc",
+    "total_awarded": 3190347580.22,
+    "contract_count": 126277,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 74,
+    "name": "Parsons Government Services Inc.",
+    "slug": "parsons-government-services-inc",
+    "total_awarded": 3005530148.41,
+    "contract_count": 305,
+    "top_agency": "Missile Defense Agency"
+  },
+  {
+    "id": 75,
+    "name": "Motor Oil (Hellas) Corinth Refineries S.A.",
+    "slug": "motor-oil-hellas-corinth-refineries-s-a",
+    "total_awarded": 2996805040.39,
+    "contract_count": 283,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 76,
+    "name": "HII Mission Technologies Corp",
+    "slug": "hii-mission-technologies-corp",
+    "total_awarded": 2991813292.41,
+    "contract_count": 170,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 77,
+    "name": "S-Oil Corporation",
+    "slug": "s-oil-corporation",
+    "total_awarded": 2990903126.27,
+    "contract_count": 127,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 78,
+    "name": "Deloitte Consulting LLP",
+    "slug": "deloitte-consulting-llp",
+    "total_awarded": 2948377436.01,
+    "contract_count": 372,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 79,
+    "name": "Georgia Tech Applied Research Corp",
+    "slug": "georgia-tech-applied-research-corp",
+    "total_awarded": 2871056595.77,
+    "contract_count": 521,
+    "top_agency": "Department of the Air Force"
+  },
+  {
+    "id": 80,
+    "name": "Thalle Construction Co Inc",
+    "slug": "thalle-construction-co-inc",
+    "total_awarded": 2839618613.54,
+    "contract_count": 8,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 81,
+    "name": "General Dynamics OTS (Wilkes Barre), LLC",
+    "slug": "general-dynamics-ots-wilkes-barre-llc",
+    "total_awarded": 2837235642.02,
+    "contract_count": 84,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 82,
+    "name": "The Charles Stark Draper Laboratory, Inc.",
+    "slug": "the-charles-stark-draper-laboratory-inc",
+    "total_awarded": 2833539438.94,
+    "contract_count": 183,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 83,
+    "name": "Honeywell International Inc.",
+    "slug": "honeywell-international-inc",
+    "total_awarded": 2759373302.83,
+    "contract_count": 1900,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 84,
+    "name": "Eli Lilly and Company",
+    "slug": "eli-lilly-and-company",
+    "total_awarded": 2752650000.0,
+    "contract_count": 2,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 85,
+    "name": "Phillips 66 Company",
+    "slug": "phillips-66-company",
+    "total_awarded": 2710728075.84,
+    "contract_count": 3913,
+    "top_agency": "Defense Logistics Agency"
+  },
+  {
+    "id": 86,
+    "name": "Dell Federal Systems L.P",
+    "slug": "dell-federal-systems-l-p",
+    "total_awarded": 2681604312.91,
+    "contract_count": 3907,
+    "top_agency": "Defense Information Systems Agency"
+  },
+  {
+    "id": 87,
+    "name": "Patriot Team",
+    "slug": "patriot-team",
+    "total_awarded": 2671661161.52,
+    "contract_count": 1926,
+    "top_agency": "USTRANSCOM"
+  },
+  {
+    "id": 88,
+    "name": "Defense Systems and Solutions",
+    "slug": "defense-systems-and-solutions",
+    "total_awarded": 2659443218.76,
+    "contract_count": 371,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 89,
+    "name": "Kongsberg Defence & Aerospace As",
+    "slug": "kongsberg-defence-aerospace-as",
+    "total_awarded": 2611526288.33,
+    "contract_count": 633,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 90,
+    "name": "DRS Network & Imaging Systems LLC",
+    "slug": "drs-network-imaging-systems-llc",
+    "total_awarded": 2604892864.46,
+    "contract_count": 1081,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 91,
+    "name": "Austal USA, LLC",
+    "slug": "austal-usa-llc",
+    "total_awarded": 2596732030.56,
+    "contract_count": 455,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 92,
+    "name": "Tote Services, LLC",
+    "slug": "tote-services-llc",
+    "total_awarded": 2551403951.04,
+    "contract_count": 10,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 93,
+    "name": "Express Scripts Inc",
+    "slug": "express-scripts-inc",
+    "total_awarded": 2490745751.22,
+    "contract_count": 14,
+    "top_agency": "Defense Health Agency"
+  },
+  {
+    "id": 94,
+    "name": "Clark Construction Group LLC",
+    "slug": "clark-construction-group-llc",
+    "total_awarded": 2462125061.0,
+    "contract_count": 19,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 95,
+    "name": "The Johns Hopkins Medical Services Corporation",
+    "slug": "the-johns-hopkins-medical-services-corporation",
+    "total_awarded": 2445926008.93,
+    "contract_count": 2,
+    "top_agency": "Defense Health Agency"
+  },
+  {
+    "id": 96,
+    "name": "Walsh Federal LLC",
+    "slug": "walsh-federal-llc",
+    "total_awarded": 2444916888.35,
+    "contract_count": 42,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 97,
+    "name": "Ecc Constructors LLC",
+    "slug": "ecc-constructors-llc",
+    "total_awarded": 2405724685.42,
+    "contract_count": 36,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 98,
+    "name": "Vigor Marine LLC",
+    "slug": "vigor-marine-llc",
+    "total_awarded": 2352143325.41,
+    "contract_count": 66,
+    "top_agency": "Department of the Navy"
+  },
+  {
+    "id": 99,
+    "name": "Global Military Products Inc",
+    "slug": "global-military-products-inc",
+    "total_awarded": 2344014644.52,
+    "contract_count": 60,
+    "top_agency": "Department of the Army"
+  },
+  {
+    "id": 100,
+    "name": "World Wide Technology LLC",
+    "slug": "world-wide-technology-llc",
+    "total_awarded": 2293483027.74,
+    "contract_count": 2420,
+    "top_agency": "Defense Information Systems Agency"
   }
 ]

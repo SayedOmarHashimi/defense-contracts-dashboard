@@ -1,0 +1,85 @@
+{
+  "name": "General Electric Company",
+  "slug": "general-electric-company",
+  "ueis": [
+    "E3HYKKLT5ZT1",
+    "J1T1FEN3PWX6"
+  ],
+  "total_awarded": 14762102150.69,
+  "contract_count": 6614,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 2369269159.61
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 3852744475.82
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 2557369430.22
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 2911404727.34
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 3071314357.7
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 5342166297.15,
+      "share": 0.3619
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 3807219872.7,
+      "share": 0.2579
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 3411764968.76,
+      "share": 0.2311
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 2100471009.91,
+      "share": 0.1423
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 128228192.7,
+      "share": 0.0087
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 3254056.0,
+      "share": 0.0002
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 136704.06,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -31138950.59,
+      "share": -0.0021
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 3262780705.77,
+    "not_competed_amount": 11499321444.92,
+    "competed_pct": 0.221,
+    "not_competed_pct": 0.779
+  }
+}

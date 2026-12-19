@@ -1,0 +1,79 @@
+{
+  "name": "BAE Systems Information and Electronic Systems Integration Inc.",
+  "slug": "bae-systems-information-and-electronic-systems-integration-inc",
+  "ueis": [
+    "F9AVUZ8YBGQ6"
+  ],
+  "total_awarded": 4440175120.89,
+  "contract_count": 629,
+  "top_agency": "Department of the Air Force",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 689165911.82
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 644483791.23
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1099465235.82
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 877595028.36
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1129465153.66
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Air Force",
+      "amount": 2448790451.59,
+      "share": 0.5515
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 1165463466.78,
+      "share": 0.2625
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 588244367.59,
+      "share": 0.1325
+    },
+    {
+      "agency": "Defense Microelectronics Activity",
+      "amount": 227243407.77,
+      "share": 0.0512
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 18669990.56,
+      "share": 0.0042
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 2985734.0,
+      "share": 0.0007
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -11222297.4,
+      "share": -0.0025
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 533108335.12,
+    "not_competed_amount": 3907066785.77,
+    "competed_pct": 0.1201,
+    "not_competed_pct": 0.8799
+  }
+}

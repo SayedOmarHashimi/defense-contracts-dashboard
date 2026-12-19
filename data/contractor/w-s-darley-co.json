@@ -1,0 +1,74 @@
+{
+  "name": "W S Darley & Co",
+  "slug": "w-s-darley-co",
+  "ueis": [
+    "TENRPZGMAGJ6"
+  ],
+  "total_awarded": 7117045023.17,
+  "contract_count": 19690,
+  "top_agency": "Defense Logistics Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 606773823.44
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 955127635.22
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1213997891.49
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 1471453620.47
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 2869692052.55
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 7053874788.12,
+      "share": 0.9911
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 28515776.16,
+      "share": 0.004
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 17896819.75,
+      "share": 0.0025
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 13402755.7,
+      "share": 0.0019
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 3322830.2,
+      "share": 0.0005
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 32053.24,
+      "share": 0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 7082324097.35,
+    "not_competed_amount": 34720925.82,
+    "competed_pct": 0.9951,
+    "not_competed_pct": 0.0049
+  }
+}
