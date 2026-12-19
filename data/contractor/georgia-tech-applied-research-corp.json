@@ -1,0 +1,89 @@
+{
+  "name": "Georgia Tech Applied Research Corp",
+  "slug": "georgia-tech-applied-research-corp",
+  "ueis": [
+    "L3G5SBQ2PLK5"
+  ],
+  "total_awarded": 2867874165.51,
+  "contract_count": 521,
+  "top_agency": "Department of the Air Force",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 651903982.35
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 674685014.61
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 512852999.27
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 474338384.92
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 554093784.36
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Air Force",
+      "amount": 1599250282.77,
+      "share": 0.5576
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 944154156.29,
+      "share": 0.3292
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 135993812.84,
+      "share": 0.0474
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 112886350.72,
+      "share": 0.0394
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 57959755.79,
+      "share": 0.0202
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 13085047.07,
+      "share": 0.0046
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 2284546.0,
+      "share": 0.0008
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 2092044.63,
+      "share": 0.0007
+    },
+    {
+      "agency": "Defense Counterintelligence and Security Agency",
+      "amount": 168169.4,
+      "share": 0.0001
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 749783009.55,
+    "not_competed_amount": 2118091155.96,
+    "competed_pct": 0.2614,
+    "not_competed_pct": 0.7386
+  }
+}

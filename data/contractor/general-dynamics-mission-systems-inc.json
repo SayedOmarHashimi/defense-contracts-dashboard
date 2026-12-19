@@ -2,31 +2,32 @@
   "name": "General Dynamics Mission Systems, Inc.",
   "slug": "general-dynamics-mission-systems-inc",
   "ueis": [
+    "LKMMNBMPUNH7",
     "MWDRZJ2ZVPV7"
   ],
-  "total_awarded": 2685194489.09,
-  "contract_count": 964,
-  "top_agency": "Department of the Air Force",
+  "total_awarded": 4958315068.53,
+  "contract_count": 1186,
+  "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 380276289.21
+      "amount": 715874323.6
     },
     {
       "fiscal_year": 2023,
-      "amount": 438600621.04
+      "amount": 795987096.94
     },
     {
       "fiscal_year": 2024,
-      "amount": 616954902.54
+      "amount": 1047341856.12
     },
     {
       "fiscal_year": 2025,
-      "amount": 617986916.33
+      "amount": 968894472.86
     },
     {
       "fiscal_year": 2026,
-      "amount": 631375759.97
+      "amount": 1430217319.01
     },
     {
       "fiscal_year": 2027,
@@ -35,44 +36,49 @@
   ],
   "agency_breakdown": [
     {
-      "agency": "Department of the Air Force",
-      "amount": 2109211446.29,
-      "share": 0.7855
+      "agency": "Department of the Navy",
+      "amount": 2503762060.42,
+      "share": 0.505
     },
     {
-      "agency": "Department of the Navy",
-      "amount": 254027914.2,
-      "share": 0.0946
+      "agency": "Department of the Air Force",
+      "amount": 2109211446.29,
+      "share": 0.4254
     },
     {
       "agency": "Department of the Army",
       "amount": 173044424.61,
-      "share": 0.0644
+      "share": 0.0349
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
       "amount": 92791324.02,
-      "share": 0.0346
+      "share": 0.0187
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 26193878.13,
-      "share": 0.0098
+      "share": 0.0053
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 17820572.02,
-      "share": 0.0066
+      "share": 0.0036
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": 17794686.75,
+      "share": 0.0036
     },
     {
       "agency": "USTRANSCOM",
       "amount": 13744371.87,
-      "share": 0.0051
+      "share": 0.0028
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 2605882.02,
-      "share": 0.001
+      "amount": 3484966.42,
+      "share": 0.0007
     },
     {
       "agency": "U.S. Cyber Command",
@@ -93,17 +99,12 @@
       "agency": "Defense Finance and Accounting Service",
       "amount": 31192.0,
       "share": 0.0
-    },
-    {
-      "agency": "Defense Contract Management Agency",
-      "amount": -4712662.07,
-      "share": -0.0018
     }
   ],
   "competition_mix": {
-    "competed_amount": 1893443078.31,
-    "not_competed_amount": 791751410.78,
-    "competed_pct": 0.7051,
-    "not_competed_pct": 0.2949
+    "competed_amount": 1924174132.02,
+    "not_competed_amount": 3034140936.51,
+    "competed_pct": 0.3881,
+    "not_competed_pct": 0.6119
   }
 }
