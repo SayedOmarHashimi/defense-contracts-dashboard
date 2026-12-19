@@ -2,44 +2,36 @@
   "name": "Lockheed Martin Corporation",
   "slug": "lockheed-martin-corporation",
   "ueis": [
-    "CQWLW9XRQTH5",
     "CWM4UN76ZQW8",
     "FYHNA5WC8XD7",
     "G4KDGE4JFFK7",
-    "H11HD5VHGHN3",
     "H7PNSVNN5827",
-    "HJP4JZG1FUL9",
-    "JKVWEPKJRR65",
-    "KDT2YLB34NT6",
-    "KMEVRAKJVBD3",
-    "NGBVY5X32XZ5",
-    "NMHFLDYJJ4C5",
     "SJDEB3MKJEW5",
     "XFJMYSYFJEK4"
   ],
-  "total_awarded": 264264880516.42,
-  "contract_count": 16476,
+  "total_awarded": 219173777529.36,
+  "contract_count": 4780,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 40104507091.36
+      "amount": 32009206092.79
     },
     {
       "fiscal_year": 2023,
-      "amount": 61082417118.32
+      "amount": 51592266441.25
     },
     {
       "fiscal_year": 2024,
-      "amount": 42557114719.14
+      "amount": 32291707389.19
     },
     {
       "fiscal_year": 2025,
-      "amount": 67183432823.23
+      "amount": 58138798787.57
     },
     {
       "fiscal_year": 2026,
-      "amount": 53337408764.37
+      "amount": 45141798818.56
     },
     {
       "fiscal_year": 2027,
@@ -49,59 +41,54 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 135182307611.08,
-      "share": 0.5115
+      "amount": 113142128251.9,
+      "share": 0.5162
     },
     {
       "agency": "Department of the Army",
-      "amount": 52479704506.68,
-      "share": 0.1986
+      "amount": 49192267355.95,
+      "share": 0.2244
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 51601073741.62,
-      "share": 0.1953
+      "amount": 44097633183.82,
+      "share": 0.2012
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 19544048576.86,
-      "share": 0.074
-    },
-    {
-      "agency": "U.S. Special Operations Command",
-      "amount": 4088807985.4,
-      "share": 0.0155
+      "amount": 12208670326.23,
+      "share": 0.0557
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 670434045.07,
-      "share": 0.0025
+      "amount": 199145594.11,
+      "share": 0.0009
     },
     {
-      "agency": "Defense Microelectronics Activity",
-      "amount": 557481222.47,
-      "share": 0.0021
+      "agency": "U.S. Special Operations Command",
+      "amount": 154329186.7,
+      "share": 0.0007
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
       "amount": 131897498.0,
-      "share": 0.0005
+      "share": 0.0006
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 88002167.18,
+      "amount": 57178469.5,
       "share": 0.0003
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -78876837.94,
-      "share": -0.0003
+      "amount": -11322005.43,
+      "share": -0.0001
     }
   ],
   "competition_mix": {
-    "competed_amount": 27311204615.41,
-    "not_competed_amount": 236953675901.01,
-    "competed_pct": 0.1033,
-    "not_competed_pct": 0.8967
+    "competed_amount": 9024333677.58,
+    "not_competed_amount": 210149443851.78,
+    "competed_pct": 0.0412,
+    "not_competed_pct": 0.9588
   }
 }
