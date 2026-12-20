@@ -11,7 +11,7 @@
     "XSV6AZJ6SDJ7",
     "YD6LTFVUZNG1"
   ],
-  "total_awarded": 91399927585.29,
+  "total_awarded": 91398613145.81,
   "contract_count": 4344,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -33,7 +33,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 25138191447.71
+      "amount": 25136877008.23
     },
     {
       "fiscal_year": 2027,
@@ -63,7 +63,7 @@
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 4384873352.25,
+      "amount": 4383558912.77,
       "share": 0.048
     },
     {
@@ -94,7 +94,7 @@
   ],
   "competition_mix": {
     "competed_amount": 15181322300.12,
-    "not_competed_amount": 76218605285.17,
+    "not_competed_amount": 76217290845.69,
     "competed_pct": 0.1661,
     "not_competed_pct": 0.8339
   }

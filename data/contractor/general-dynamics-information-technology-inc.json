@@ -4,13 +4,13 @@
   "ueis": [
     "SMNWM6HN79X5"
   ],
-  "total_awarded": 6721932665.98,
+  "total_awarded": 6721932664.92,
   "contract_count": 2280,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 1307100574.17
+      "amount": 1307100573.11
     },
     {
       "fiscal_year": 2023,
@@ -51,7 +51,7 @@
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 1038078054.01,
+      "amount": 1038078052.95,
       "share": 0.1544
     },
     {
@@ -101,7 +101,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6226076218.68,
+    "competed_amount": 6226076217.62,
     "not_competed_amount": 495856447.3,
     "competed_pct": 0.9262,
     "not_competed_pct": 0.0738

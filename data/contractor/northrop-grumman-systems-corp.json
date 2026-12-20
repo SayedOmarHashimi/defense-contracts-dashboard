@@ -14,8 +14,8 @@
     "ULU9F3WMEH66",
     "VSBAFMDKTWL4"
   ],
-  "total_awarded": 53093715588.45,
-  "contract_count": 3459,
+  "total_awarded": 53311044669.42,
+  "contract_count": 3460,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -24,11 +24,11 @@
     },
     {
       "fiscal_year": 2023,
-      "amount": 11366500868.79
+      "amount": 11433018302.49
     },
     {
       "fiscal_year": 2024,
-      "amount": 12400375669.97
+      "amount": 12551187317.24
     },
     {
       "fiscal_year": 2025,
@@ -47,27 +47,27 @@
     {
       "agency": "Department of the Air Force",
       "amount": 27369119613.89,
-      "share": 0.5155
+      "share": 0.5134
     },
     {
       "agency": "Department of the Navy",
-      "amount": 14276366069.54,
-      "share": 0.2689
+      "amount": 14493695150.51,
+      "share": 0.2719
     },
     {
       "agency": "Department of the Army",
       "amount": 7136803790.87,
-      "share": 0.1344
+      "share": 0.1339
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 3018843611.31,
-      "share": 0.0569
+      "share": 0.0566
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 913061642.8,
-      "share": 0.0172
+      "share": 0.0171
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -107,8 +107,8 @@
   ],
   "competition_mix": {
     "competed_amount": 12970294676.37,
-    "not_competed_amount": 40123420912.08,
-    "competed_pct": 0.2443,
-    "not_competed_pct": 0.7557
+    "not_competed_amount": 40340749993.05,
+    "competed_pct": 0.2433,
+    "not_competed_pct": 0.7567
   }
 }
