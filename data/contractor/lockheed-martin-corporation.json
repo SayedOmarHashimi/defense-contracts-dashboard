@@ -6,31 +6,32 @@
     "FYHNA5WC8XD7",
     "G4KDGE4JFFK7",
     "H7PNSVNN5827",
+    "SJDEB3MKJEW5",
     "XFJMYSYFJEK4"
   ],
-  "total_awarded": 210039676644.68,
-  "contract_count": 3752,
+  "total_awarded": 219173777529.36,
+  "contract_count": 4780,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 30579860101.19
+      "amount": 32009206092.79
     },
     {
       "fiscal_year": 2023,
-      "amount": 49147933887.29
+      "amount": 51592266441.25
     },
     {
       "fiscal_year": 2024,
-      "amount": 30576133386.82
+      "amount": 32291707389.19
     },
     {
       "fiscal_year": 2025,
-      "amount": 55557820325.35
+      "amount": 58138798787.57
     },
     {
       "fiscal_year": 2026,
-      "amount": 44177928944.03
+      "amount": 45141798818.56
     },
     {
       "fiscal_year": 2027,
@@ -40,28 +41,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 113032379345.53,
-      "share": 0.5381
+      "amount": 113142128251.9,
+      "share": 0.5162
     },
     {
       "agency": "Department of the Army",
-      "amount": 49193919560.15,
-      "share": 0.2342
+      "amount": 49192267355.95,
+      "share": 0.2244
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 35185379066.95,
-      "share": 0.1675
+      "amount": 44099482852.4,
+      "share": 0.2012
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 12208670326.23,
-      "share": 0.0581
+      "share": 0.0557
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 179692216.07,
+      "amount": 199145594.11,
       "share": 0.0009
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 154329186.7,
+      "share": 0.0007
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
@@ -75,19 +81,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": 49551390.02,
-      "share": 0.0002
-    },
-    {
-      "agency": "U.S. Special Operations Command",
-      "amount": 1008772.23,
-      "share": 0.0
+      "amount": -11322005.43,
+      "share": -0.0001
     }
   ],
   "competition_mix": {
-    "competed_amount": 8979720733.32,
-    "not_competed_amount": 201059955911.36,
-    "competed_pct": 0.0428,
-    "not_competed_pct": 0.9572
+    "competed_amount": 9024333677.58,
+    "not_competed_amount": 210149443851.78,
+    "competed_pct": 0.0412,
+    "not_competed_pct": 0.9588
   }
 }

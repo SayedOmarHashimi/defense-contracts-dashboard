@@ -3,32 +3,32 @@
   "slug": "the-boeing-company",
   "ueis": [
     "JJM4FRDZJDX1",
-    "M6BRZ1FHEZQ1",
+    "UEGFHX6R6KJ1",
     "WZWRLY4G3PL8"
   ],
-  "total_awarded": 61752173664.46,
-  "contract_count": 3416,
+  "total_awarded": 68371176901.29,
+  "contract_count": 3491,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 7414289067.92
+      "amount": 8589284457.72
     },
     {
       "fiscal_year": 2023,
-      "amount": 11457584421.33
+      "amount": 12864322337.58
     },
     {
       "fiscal_year": 2024,
-      "amount": 14285812001.1
+      "amount": 15356252172.14
     },
     {
       "fiscal_year": 2025,
-      "amount": 11250603064.68
+      "amount": 12916883612.66
     },
     {
       "fiscal_year": 2026,
-      "amount": 17343885109.43
+      "amount": 18644434321.19
     },
     {
       "fiscal_year": 2027,
@@ -38,18 +38,18 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 44864064206.77,
-      "share": 0.7265
+      "amount": 51502115728.13,
+      "share": 0.7533
     },
     {
       "agency": "Department of the Navy",
-      "amount": 17016126862.87,
-      "share": 0.2756
+      "amount": 17012647621.87,
+      "share": 0.2488
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 16845492.91,
-      "share": 0.0003
+      "share": 0.0002
     },
     {
       "agency": "Department of the Army",
@@ -58,14 +58,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -146336686.23,
+      "amount": -161905729.76,
       "share": -0.0024
     }
   ],
   "competition_mix": {
-    "competed_amount": 15023140606.74,
-    "not_competed_amount": 46729033057.72,
-    "competed_pct": 0.2433,
-    "not_competed_pct": 0.7567
+    "competed_amount": 13460069734.67,
+    "not_competed_amount": 54911107166.62,
+    "competed_pct": 0.1969,
+    "not_competed_pct": 0.8031
   }
 }

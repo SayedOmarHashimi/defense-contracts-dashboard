@@ -3,8 +3,8 @@
     "id": 1,
     "name": "Lockheed Martin Corporation",
     "slug": "lockheed-martin-corporation",
-    "total_awarded": 210039676644.68,
-    "contract_count": 3752,
+    "total_awarded": 219173777529.36,
+    "contract_count": 4780,
     "top_agency": "Department of the Navy"
   },
   {
@@ -19,8 +19,8 @@
     "id": 3,
     "name": "The Boeing Company",
     "slug": "the-boeing-company",
-    "total_awarded": 61752173664.46,
-    "contract_count": 3416,
+    "total_awarded": 68371176901.29,
+    "contract_count": 3491,
     "top_agency": "Department of the Air Force"
   },
   {
@@ -177,106 +177,10 @@
   },
   {
     "id": 23,
-    "name": "General Dynamics OTS (Wilkes Barre), LLC",
-    "slug": "general-dynamics-ots-wilkes-barre-llc",
-    "total_awarded": 2837235642.02,
-    "contract_count": 84,
-    "top_agency": "Department of the Army"
-  },
-  {
-    "id": 24,
-    "name": "Eli Lilly and Company",
-    "slug": "eli-lilly-and-company",
-    "total_awarded": 2752650000.0,
-    "contract_count": 2,
-    "top_agency": "Department of the Army"
-  },
-  {
-    "id": 25,
-    "name": "General Dynamics Mission Systems, Inc.",
-    "slug": "general-dynamics-mission-systems-inc",
-    "total_awarded": 2722002338.81,
-    "contract_count": 966,
-    "top_agency": "Department of the Air Force"
-  },
-  {
-    "id": 26,
-    "name": "Phillips 66 Company",
-    "slug": "phillips-66-company",
-    "total_awarded": 2710728075.84,
-    "contract_count": 3913,
-    "top_agency": "Defense Logistics Agency"
-  },
-  {
-    "id": 27,
-    "name": "Dell Federal Systems L.P",
-    "slug": "dell-federal-systems-l-p",
-    "total_awarded": 2681604312.91,
-    "contract_count": 3907,
-    "top_agency": "Defense Information Systems Agency"
-  },
-  {
-    "id": 28,
-    "name": "Patriot Team",
-    "slug": "patriot-team",
-    "total_awarded": 2671661161.52,
-    "contract_count": 1926,
-    "top_agency": "USTRANSCOM"
-  },
-  {
-    "id": 29,
-    "name": "Defense Systems and Solutions",
-    "slug": "defense-systems-and-solutions",
-    "total_awarded": 2659443218.76,
-    "contract_count": 371,
-    "top_agency": "Department of the Army"
-  },
-  {
-    "id": 30,
-    "name": "Kongsberg Defence & Aerospace As",
-    "slug": "kongsberg-defence-aerospace-as",
-    "total_awarded": 2611526288.33,
-    "contract_count": 633,
-    "top_agency": "Department of the Navy"
-  },
-  {
-    "id": 31,
-    "name": "Microsoft Corporation",
-    "slug": "microsoft-corporation",
-    "total_awarded": 2216706998.75,
-    "contract_count": 432,
-    "top_agency": "Defense Information Systems Agency"
-  },
-  {
-    "id": 32,
-    "name": "Dynetics, Inc.",
-    "slug": "dynetics-inc",
-    "total_awarded": 2168933251.85,
-    "contract_count": 108,
-    "top_agency": "Department of the Army"
-  },
-  {
-    "id": 33,
-    "name": "Cardinal Health 200, LLC",
-    "slug": "cardinal-health-200-llc",
-    "total_awarded": 2162838662.85,
-    "contract_count": 1430198,
-    "top_agency": "Defense Logistics Agency"
-  },
-  {
-    "id": 34,
-    "name": "Federal Express Corporation",
-    "slug": "federal-express-corporation",
-    "total_awarded": 2159113936.84,
-    "contract_count": 1368,
-    "top_agency": "USTRANSCOM"
-  },
-  {
-    "id": 35,
-    "name": "Petromax Refining Company LLC",
-    "slug": "petromax-refining-company-llc",
-    "total_awarded": 2156887232.14,
-    "contract_count": 267,
+    "name": "Okinawa Idemitsu K.K.",
+    "slug": "okinawa-idemitsu-k-k",
+    "total_awarded": 7171443783.27,
+    "contract_count": 1066,
     "top_agency": "Defense Logistics Agency"
   }
 ]
