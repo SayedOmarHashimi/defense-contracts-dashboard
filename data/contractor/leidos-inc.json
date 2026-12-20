@@ -2,32 +2,31 @@
   "name": "Leidos, Inc.",
   "slug": "leidos-inc",
   "ueis": [
-    "KTMAJCY6JXM3",
     "UE9QJD4KK1L6"
   ],
-  "total_awarded": 15191801007.4,
-  "contract_count": 13447,
+  "total_awarded": 11632553089.23,
+  "contract_count": 12719,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 2921695370.64
+      "amount": 2243513752.86
     },
     {
       "fiscal_year": 2023,
-      "amount": 2830507358.32
+      "amount": 2107150724.38
     },
     {
       "fiscal_year": 2024,
-      "amount": 3152515271.64
+      "amount": 2455159827.2
     },
     {
       "fiscal_year": 2025,
-      "amount": 3223927407.98
+      "amount": 2529218145.27
     },
     {
       "fiscal_year": 2026,
-      "amount": 3063155598.82
+      "amount": 2297510639.52
     },
     {
       "fiscal_year": 2027,
@@ -37,48 +36,38 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 5724635913.78,
-      "share": 0.3768
+      "amount": 5132620915.72,
+      "share": 0.4412
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 2928007662.08,
-      "share": 0.1927
-    },
-    {
-      "agency": "Department of the Army",
-      "amount": 2413562090.48,
-      "share": 0.1589
-    },
-    {
-      "agency": "Department of the Air Force",
-      "amount": 1886046673.65,
-      "share": 0.1241
+      "amount": 2909967918.46,
+      "share": 0.2502
     },
     {
       "agency": "Defense Health Agency",
       "amount": 1834436717.77,
-      "share": 0.1208
+      "share": 0.1577
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 1139319275.86,
+      "share": 0.0979
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 318250197.96,
+      "share": 0.0274
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 293249638.15,
-      "share": 0.0193
+      "amount": 272690812.98,
+      "share": 0.0234
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 68906675.77,
-      "share": 0.0045
-    },
-    {
-      "agency": "Defense Advanced Research Projects Agency",
-      "amount": 51767237.15,
-      "share": 0.0034
-    },
-    {
-      "agency": "Defense Microelectronics Activity",
-      "amount": 5798416.0,
-      "share": 0.0004
+      "amount": 29468003.22,
+      "share": 0.0025
     },
     {
       "agency": "Washington Headquarters Services",
@@ -86,25 +75,15 @@
       "share": 0.0
     },
     {
-      "agency": "Missile Defense Agency",
-      "amount": 500.0,
-      "share": 0.0
-    },
-    {
-      "agency": "Defense Counterintelligence and Security Agency",
-      "amount": -3548.0,
-      "share": -0.0
-    },
-    {
       "agency": "Defense Contract Management Agency",
-      "amount": -14628382.74,
-      "share": -0.001
+      "amount": -4222166.05,
+      "share": -0.0004
     }
   ],
   "competition_mix": {
-    "competed_amount": 14732601665.57,
-    "not_competed_amount": 459199341.83,
-    "competed_pct": 0.9698,
-    "not_competed_pct": 0.0302
+    "competed_amount": 11484278479.3,
+    "not_competed_amount": 148274609.93,
+    "competed_pct": 0.9873,
+    "not_competed_pct": 0.0127
   }
 }

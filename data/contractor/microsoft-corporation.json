@@ -1,0 +1,129 @@
+{
+  "name": "Microsoft Corporation",
+  "slug": "microsoft-corporation",
+  "ueis": [
+    "FMVPEWNJGLM1"
+  ],
+  "total_awarded": 2216706998.75,
+  "contract_count": 432,
+  "top_agency": "Defense Information Systems Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 404435391.63
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 414079963.18
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 442146751.23
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 414438654.87
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 541606237.84
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 1712389821.22,
+      "share": 0.7725
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 153958821.37,
+      "share": 0.0695
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 137844255.72,
+      "share": 0.0622
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 109297050.47,
+      "share": 0.0493
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 40168972.6,
+      "share": 0.0181
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 24777496.73,
+      "share": 0.0112
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 15807366.0,
+      "share": 0.0071
+    },
+    {
+      "agency": "Department of Defense Education Activity",
+      "amount": 15291659.0,
+      "share": 0.0069
+    },
+    {
+      "agency": "U.S. Cyber Command",
+      "amount": 5177868.14,
+      "share": 0.0023
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 767394.0,
+      "share": 0.0003
+    },
+    {
+      "agency": "Defense Counterintelligence and Security Agency",
+      "amount": 736415.52,
+      "share": 0.0003
+    },
+    {
+      "agency": "Defense Human Resources Activity",
+      "amount": 472720.0,
+      "share": 0.0002
+    },
+    {
+      "agency": "Uniformed Services University of the Health Sciences",
+      "amount": 314758.42,
+      "share": 0.0001
+    },
+    {
+      "agency": "USTRANSCOM",
+      "amount": 177600.0,
+      "share": 0.0001
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 27300.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": -503000.44,
+      "share": -0.0002
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 359600999.72,
+    "not_competed_amount": 1857105999.03,
+    "competed_pct": 0.1622,
+    "not_competed_pct": 0.8378
+  }
+}
