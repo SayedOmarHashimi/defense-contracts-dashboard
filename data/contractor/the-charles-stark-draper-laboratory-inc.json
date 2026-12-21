@@ -1,0 +1,89 @@
+{
+  "name": "The Charles Stark Draper Laboratory, Inc.",
+  "slug": "the-charles-stark-draper-laboratory-inc",
+  "ueis": [
+    "GTJHZE4M7YK1"
+  ],
+  "total_awarded": 2833539438.94,
+  "contract_count": 183,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 381091810.09
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 487848363.61
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 755947229.1
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 494213465.01
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 714438571.13
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 2598840018.92,
+      "share": 0.9172
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 115648611.05,
+      "share": 0.0408
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 43007456.5,
+      "share": 0.0152
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 34789551.32,
+      "share": 0.0123
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 30922046.48,
+      "share": 0.0109
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 10395590.6,
+      "share": 0.0037
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 6212006.65,
+      "share": 0.0022
+    },
+    {
+      "agency": "Defense Microelectronics Activity",
+      "amount": 5000.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -6280842.58,
+      "share": -0.0022
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 200998894.75,
+    "not_competed_amount": 2632540544.19,
+    "competed_pct": 0.0709,
+    "not_competed_pct": 0.9291
+  }
+}

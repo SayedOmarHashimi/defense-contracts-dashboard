@@ -1,0 +1,74 @@
+{
+  "name": "SupplyCore LLC",
+  "slug": "supplycore-llc",
+  "ueis": [
+    "HTYJC5P9ZMH5"
+  ],
+  "total_awarded": 3191523783.28,
+  "contract_count": 126521,
+  "top_agency": "Defense Logistics Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 342099981.21
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 509051360.56
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 576047401.62
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 796671207.39
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 967653832.5
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 3186182780.63,
+      "share": 0.9983
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 4565776.73,
+      "share": 0.0014
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 391430.06,
+      "share": 0.0001
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 383550.79,
+      "share": 0.0001
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -254.93,
+      "share": -0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 2760556818.36,
+    "not_competed_amount": 430966964.92,
+    "competed_pct": 0.865,
+    "not_competed_pct": 0.135
+  }
+}

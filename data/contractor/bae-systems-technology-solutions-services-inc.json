@@ -1,0 +1,79 @@
+{
+  "name": "BAE Systems Technology Solutions & Services Inc.",
+  "slug": "bae-systems-technology-solutions-services-inc",
+  "ueis": [
+    "LX3BSV6NNW58"
+  ],
+  "total_awarded": 5269805078.96,
+  "contract_count": 837,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 768990002.51
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 1039380865.0
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1197016561.41
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 1238626542.86
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1025791107.18
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 2622892523.77,
+      "share": 0.4977
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 2104591416.54,
+      "share": 0.3994
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 434734739.18,
+      "share": 0.0825
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 116288919.83,
+      "share": 0.0221
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": -1999374.43,
+      "share": -0.0004
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -6703645.93,
+      "share": -0.0013
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 4442375618.19,
+    "not_competed_amount": 827429460.77,
+    "competed_pct": 0.843,
+    "not_competed_pct": 0.157
+  }
+}

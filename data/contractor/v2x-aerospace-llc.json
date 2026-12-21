@@ -1,0 +1,84 @@
+{
+  "name": "V2X Aerospace LLC",
+  "slug": "v2x-aerospace-llc",
+  "ueis": [
+    "NVC1EFKKYB93"
+  ],
+  "total_awarded": 5994434150.22,
+  "contract_count": 551,
+  "top_agency": "Defense Contract Management Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 1011475024.02
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 976650079.83
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1171305611.7
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 1212332797.59
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1622670637.08
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": 2362613240.98,
+      "share": 0.3941
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 2196317161.04,
+      "share": 0.3664
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 1221768825.11,
+      "share": 0.2038
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 202296917.33,
+      "share": 0.0337
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 11359516.13,
+      "share": 0.0019
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 72989.63,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Microelectronics Activity",
+      "amount": 5000.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 5798794160.79,
+    "not_competed_amount": 195639989.43,
+    "competed_pct": 0.9674,
+    "not_competed_pct": 0.0326
+  }
+}

@@ -1,7 +1,7 @@
 {
   "source": "USASpending.gov API v2",
   "source_url": "https://api.usaspending.gov",
-  "generated_at": "2026-12-20T21:14:16+00:00",
+  "generated_at": "2026-12-21T04:40:10+00:00",
   "fiscal_years": {
     "start": 2022,
     "end": 2027
@@ -14,6 +14,6 @@
     "C",
     "D"
   ],
-  "contractor_count": 23,
-  "merged_uei_registrations": 33
+  "contractor_count": 59,
+  "merged_uei_registrations": 82
 }
