@@ -1,0 +1,75 @@
+{
+  "name": "The MITRE Corporation",
+  "slug": "the-mitre-corporation",
+  "ueis": [
+    "DMHDNDCPWUD1",
+    "GAVABYGCURL7"
+  ],
+  "total_awarded": 8056637892.98,
+  "contract_count": 218,
+  "top_agency": "Department of the Army",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 1734927858.88
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 1905554781.0
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1829446238.59
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 1320551114.61
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1266157899.9
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Army",
+      "amount": 5476884555.17,
+      "share": 0.6798
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 2445137966.1,
+      "share": 0.3035
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 64936075.12,
+      "share": 0.0081
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 61467891.11,
+      "share": 0.0076
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 8456740.09,
+      "share": 0.001
+    },
+    {
+      "agency": "Defense Human Resources Activity",
+      "amount": -245334.61,
+      "share": -0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 139194725.57,
+    "not_competed_amount": 7917443167.41,
+    "competed_pct": 0.0173,
+    "not_competed_pct": 0.9827
+  }
+}

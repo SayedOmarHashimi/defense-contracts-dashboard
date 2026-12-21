@@ -4,7 +4,7 @@
   "ueis": [
     "UTJWTSLMFNG4"
   ],
-  "total_awarded": 21574680445.56,
+  "total_awarded": 21580347861.19,
   "contract_count": 116701,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3458881568.72
+      "amount": 3464548984.35
     },
     {
       "fiscal_year": 2027,
@@ -36,22 +36,22 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 11615229751.74,
-      "share": 0.5384
+      "amount": 11615442947.91,
+      "share": 0.5382
     },
     {
       "agency": "Department of the Army",
       "amount": 5628798147.82,
-      "share": 0.2609
+      "share": 0.2608
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 2682509371.37,
-      "share": 0.1243
+      "amount": 2687464713.37,
+      "share": 0.1245
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 1659165954.75,
+      "amount": 1659664832.21,
       "share": 0.0769
     },
     {
@@ -66,9 +66,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2808102102.92,
-    "not_competed_amount": 18766578342.64,
-    "competed_pct": 0.1302,
-    "not_competed_pct": 0.8698
+    "competed_amount": 2813094123.04,
+    "not_competed_amount": 18767253738.15,
+    "competed_pct": 0.1304,
+    "not_competed_pct": 0.8696
   }
 }

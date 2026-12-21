@@ -1,0 +1,94 @@
+{
+  "name": "Serco Inc",
+  "slug": "serco-inc",
+  "ueis": [
+    "DKJ1R5ABCN48"
+  ],
+  "total_awarded": 4129852278.31,
+  "contract_count": 1229,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 510097831.52
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 685491965.55
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1087917492.56
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 927612192.35
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 918732796.33
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 3117819679.06,
+      "share": 0.7549
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 618834242.63,
+      "share": 0.1498
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 373433088.87,
+      "share": 0.0904
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 13724427.27,
+      "share": 0.0033
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 5446196.34,
+      "share": 0.0013
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 4558889.4,
+      "share": 0.0011
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 3184801.0,
+      "share": 0.0008
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 273350.32,
+      "share": 0.0001
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": -1145486.7,
+      "share": -0.0003
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -6276909.88,
+      "share": -0.0015
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 4045739440.98,
+    "not_competed_amount": 84112837.33,
+    "competed_pct": 0.9796,
+    "not_competed_pct": 0.0204
+  }
+}

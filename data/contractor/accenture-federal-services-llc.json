@@ -1,0 +1,104 @@
+{
+  "name": "Accenture Federal Services LLC",
+  "slug": "accenture-federal-services-llc",
+  "ueis": [
+    "C47BNA8GM833"
+  ],
+  "total_awarded": 3596145658.06,
+  "contract_count": 313,
+  "top_agency": "Department of the Air Force",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 496125675.72
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 534473755.86
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 817088082.77
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 1004883430.2
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 743574713.51
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Air Force",
+      "amount": 1257734567.02,
+      "share": 0.3497
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 1238338569.32,
+      "share": 0.3444
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 838094839.7,
+      "share": 0.2331
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 127716296.95,
+      "share": 0.0355
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 100349935.16,
+      "share": 0.0279
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 15300636.56,
+      "share": 0.0043
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 11634074.86,
+      "share": 0.0032
+    },
+    {
+      "agency": "U.S. Cyber Command",
+      "amount": 3579202.36,
+      "share": 0.001
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 3108957.5,
+      "share": 0.0009
+    },
+    {
+      "agency": "Defense Human Resources Activity",
+      "amount": 784496.86,
+      "share": 0.0002
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -496418.23,
+      "share": -0.0001
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 3284704832.12,
+    "not_competed_amount": 311440825.94,
+    "competed_pct": 0.9134,
+    "not_competed_pct": 0.0866
+  }
+}

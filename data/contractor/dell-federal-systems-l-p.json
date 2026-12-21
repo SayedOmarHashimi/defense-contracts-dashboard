@@ -1,0 +1,129 @@
+{
+  "name": "Dell Federal Systems L.P",
+  "slug": "dell-federal-systems-l-p",
+  "ueis": [
+    "N1C5QLNPJLS4"
+  ],
+  "total_awarded": 2682258917.91,
+  "contract_count": 3912,
+  "top_agency": "Defense Information Systems Agency",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 669319810.47
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 269597235.09
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 312366880.86
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 209856366.51
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 1221118624.98
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 722599447.9,
+      "share": 0.2694
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 689064668.36,
+      "share": 0.2569
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 647976350.68,
+      "share": 0.2416
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 413927980.37,
+      "share": 0.1543
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 152587926.51,
+      "share": 0.0569
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 26297217.78,
+      "share": 0.0098
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 22735092.21,
+      "share": 0.0085
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 2632340.51,
+      "share": 0.001
+    },
+    {
+      "agency": "Defense Human Resources Activity",
+      "amount": 1418988.57,
+      "share": 0.0005
+    },
+    {
+      "agency": "Defense Media Activity",
+      "amount": 1215603.2,
+      "share": 0.0005
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 815217.28,
+      "share": 0.0003
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": 432505.03,
+      "share": 0.0002
+    },
+    {
+      "agency": "Defense Microelectronics Activity",
+      "amount": 399132.56,
+      "share": 0.0001
+    },
+    {
+      "agency": "Defense Commissary Agency",
+      "amount": 106651.2,
+      "share": 0.0
+    },
+    {
+      "agency": "U.S. Cyber Command",
+      "amount": 58142.59,
+      "share": 0.0
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 500.0,
+      "share": 0.0
+    },
+    {
+      "agency": "USTRANSCOM",
+      "amount": -8846.84,
+      "share": -0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 2534321443.35,
+    "not_competed_amount": 147937474.56,
+    "competed_pct": 0.9448,
+    "not_competed_pct": 0.0552
+  }
+}

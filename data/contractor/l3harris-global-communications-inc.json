@@ -1,0 +1,74 @@
+{
+  "name": "L3Harris Global Communications, Inc.",
+  "slug": "l3harris-global-communications-inc",
+  "ueis": [
+    "LJNAJVPB3MW1"
+  ],
+  "total_awarded": 3697724967.68,
+  "contract_count": 695,
+  "top_agency": "Department of the Army",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 616276267.41
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 616017806.4
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1032401357.19
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 803685586.58
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 629343950.1
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Army",
+      "amount": 3678781140.49,
+      "share": 0.9949
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 15505005.16,
+      "share": 0.0042
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 3260188.28,
+      "share": 0.0009
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": 157851.0,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 15983.75,
+      "share": 0.0
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 4799.0,
+      "share": 0.0
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 155052970.78,
+    "not_competed_amount": 3542671996.9,
+    "competed_pct": 0.0419,
+    "not_competed_pct": 0.9581
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "name": "CACI, Inc. - Federal",
+  "slug": "caci-inc-federal",
+  "ueis": [
+    "N3PBJAVNKF61"
+  ],
+  "total_awarded": 7373101598.31,
+  "contract_count": 483,
+  "top_agency": "Department of the Air Force",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 613038917.59
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 1058849924.08
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1461526940.31
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 2089590534.38
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 2150095281.95
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Air Force",
+      "amount": 2995724428.73,
+      "share": 0.4063
+    },
+    {
+      "agency": "Department of the Navy",
+      "amount": 2397688825.48,
+      "share": 0.3252
+    },
+    {
+      "agency": "Defense Counterintelligence and Security Agency",
+      "amount": 861513190.44,
+      "share": 0.1168
+    },
+    {
+      "agency": "Department of the Army",
+      "amount": 276328922.94,
+      "share": 0.0375
+    },
+    {
+      "agency": "Defense Information Systems Agency",
+      "amount": 259303549.85,
+      "share": 0.0352
+    },
+    {
+      "agency": "USTRANSCOM",
+      "amount": 183983103.09,
+      "share": 0.025
+    },
+    {
+      "agency": "U.S. Special Operations Command",
+      "amount": 183355878.6,
+      "share": 0.0249
+    },
+    {
+      "agency": "Defense Finance and Accounting Service",
+      "amount": 72158800.59,
+      "share": 0.0098
+    },
+    {
+      "agency": "Washington Headquarters Services",
+      "amount": 61571359.4,
+      "share": 0.0084
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 55991047.21,
+      "share": 0.0076
+    },
+    {
+      "agency": "Defense Advanced Research Projects Agency",
+      "amount": 15394685.0,
+      "share": 0.0021
+    },
+    {
+      "agency": "Defense Threat Reduction Agency",
+      "amount": 14139725.15,
+      "share": 0.0019
+    },
+    {
+      "agency": "Defense Health Agency",
+      "amount": 2573833.54,
+      "share": 0.0003
+    },
+    {
+      "agency": "Defense Human Resources Activity",
+      "amount": 2089300.44,
+      "share": 0.0003
+    },
+    {
+      "agency": "Missile Defense Agency",
+      "amount": 2034315.16,
+      "share": 0.0003
+    },
+    {
+      "agency": "Defense Contract Management Agency",
+      "amount": -10749367.31,
+      "share": -0.0015
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 6697806754.73,
+    "not_competed_amount": 675294843.58,
+    "competed_pct": 0.9084,
+    "not_competed_pct": 0.0916
+  }
+}

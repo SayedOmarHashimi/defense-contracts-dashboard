@@ -1,0 +1,54 @@
+{
+  "name": "Austal USA, LLC",
+  "slug": "austal-usa-llc",
+  "ueis": [
+    "RG6LJJM6JBS3"
+  ],
+  "total_awarded": 2598753108.56,
+  "contract_count": 455,
+  "top_agency": "Department of the Navy",
+  "yearly_totals": [
+    {
+      "fiscal_year": 2022,
+      "amount": 808007520.79
+    },
+    {
+      "fiscal_year": 2023,
+      "amount": 428318374.03
+    },
+    {
+      "fiscal_year": 2024,
+      "amount": 1059993155.2
+    },
+    {
+      "fiscal_year": 2025,
+      "amount": 99767963.73
+    },
+    {
+      "fiscal_year": 2026,
+      "amount": 202666094.81
+    },
+    {
+      "fiscal_year": 2027,
+      "amount": 0.0
+    }
+  ],
+  "agency_breakdown": [
+    {
+      "agency": "Department of the Navy",
+      "amount": 2596269265.01,
+      "share": 0.999
+    },
+    {
+      "agency": "Defense Logistics Agency",
+      "amount": 2483843.55,
+      "share": 0.001
+    }
+  ],
+  "competition_mix": {
+    "competed_amount": 1831912426.37,
+    "not_competed_amount": 766840682.19,
+    "competed_pct": 0.7049,
+    "not_competed_pct": 0.2951
+  }
+}
