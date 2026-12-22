@@ -4,8 +4,8 @@
   "ueis": [
     "GTJHZE4M7YK1"
   ],
-  "total_awarded": 2846729595.94,
-  "contract_count": 183,
+  "total_awarded": 2847222575.94,
+  "contract_count": 184,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 727628728.13
+      "amount": 728121708.13
     },
     {
       "fiscal_year": 2027,
@@ -37,7 +37,7 @@
     {
       "agency": "Department of the Navy",
       "amount": 2612030175.92,
-      "share": 0.9176
+      "share": 0.9174
     },
     {
       "agency": "Missile Defense Agency",
@@ -61,8 +61,8 @@
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 10395590.6,
-      "share": 0.0037
+      "amount": 10888570.6,
+      "share": 0.0038
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -82,7 +82,7 @@
   ],
   "competition_mix": {
     "competed_amount": 200998894.75,
-    "not_competed_amount": 2645730701.19,
+    "not_competed_amount": 2646223681.19,
     "competed_pct": 0.0706,
     "not_competed_pct": 0.9294
   }

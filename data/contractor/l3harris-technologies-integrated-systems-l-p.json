@@ -4,8 +4,8 @@
   "ueis": [
     "RDFKNPZNQ8E3"
   ],
-  "total_awarded": 7699814445.7,
-  "contract_count": 547,
+  "total_awarded": 7722553703.7,
+  "contract_count": 548,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1521508630.85
+      "amount": 1544247888.85
     },
     {
       "fiscal_year": 2027,
@@ -36,8 +36,8 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 7563576086.8,
-      "share": 0.9823
+      "amount": 7586315344.8,
+      "share": 0.9824
     },
     {
       "agency": "Defense Information Systems Agency",
@@ -72,8 +72,8 @@
   ],
   "competition_mix": {
     "competed_amount": 1412702765.07,
-    "not_competed_amount": 6287111680.63,
-    "competed_pct": 0.1835,
-    "not_competed_pct": 0.8165
+    "not_competed_amount": 6309850938.63,
+    "competed_pct": 0.1829,
+    "not_competed_pct": 0.8171
   }
 }

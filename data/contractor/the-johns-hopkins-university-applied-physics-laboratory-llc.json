@@ -4,8 +4,8 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 8187869659.2,
-  "contract_count": 2821,
+  "total_awarded": 8201791603.69,
+  "contract_count": 2824,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2079318571.0
+      "amount": 2093240515.49
     },
     {
       "fiscal_year": 2027,
@@ -36,48 +36,48 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3894086648.33,
-      "share": 0.4756
+      "amount": 3894071955.53,
+      "share": 0.4748
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1189760880.44,
-      "share": 0.1453
+      "amount": 1194347957.99,
+      "share": 0.1456
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 916040434.92,
-      "share": 0.1119
+      "amount": 916304234.97,
+      "share": 0.1117
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 818261221.79,
-      "share": 0.0999
+      "amount": 826218152.48,
+      "share": 0.1007
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 815610550.14,
-      "share": 0.0996
+      "share": 0.0994
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 184816251.21,
-      "share": 0.0226
+      "amount": 184916251.21,
+      "share": 0.0225
     },
     {
       "agency": "U.S. Cyber Command",
-      "amount": 157006200.63,
-      "share": 0.0192
+      "amount": 156418200.63,
+      "share": 0.0191
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
       "amount": 97134810.57,
-      "share": 0.0119
+      "share": 0.0118
     },
     {
       "agency": "Department of the Army",
-      "amount": 62837053.87,
-      "share": 0.0077
+      "amount": 64453882.87,
+      "share": 0.0079
     },
     {
       "agency": "Defense Information Systems Agency",
@@ -107,8 +107,8 @@
   ],
   "competition_mix": {
     "competed_amount": 155267772.5,
-    "not_competed_amount": 8032601886.7,
-    "competed_pct": 0.019,
-    "not_competed_pct": 0.981
+    "not_competed_amount": 8046523831.19,
+    "competed_pct": 0.0189,
+    "not_competed_pct": 0.9811
   }
 }
