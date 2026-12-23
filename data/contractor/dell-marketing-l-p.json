@@ -4,7 +4,7 @@
   "ueis": [
     "HJLSY7RZV8X6"
   ],
-  "total_awarded": 6239189285.82,
+  "total_awarded": 6238894949.33,
   "contract_count": 2235,
   "top_agency": "Defense Information Systems Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 818927655.29
+      "amount": 818633318.8
     },
     {
       "fiscal_year": 2027,
@@ -71,7 +71,7 @@
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 13891287.31,
+      "amount": 13596950.82,
       "share": 0.0022
     },
     {
@@ -106,7 +106,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6238962310.8,
+    "competed_amount": 6238667974.31,
     "not_competed_amount": 226975.02,
     "competed_pct": 1.0,
     "not_competed_pct": 0.0

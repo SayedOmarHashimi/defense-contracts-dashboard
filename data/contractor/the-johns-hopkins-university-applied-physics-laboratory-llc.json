@@ -4,7 +4,7 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 8201791603.69,
+  "total_awarded": 8208462668.38,
   "contract_count": 2825,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2093240515.49
+      "amount": 2099911580.18
     },
     {
       "fiscal_year": 2027,
@@ -36,28 +36,28 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3894071955.53,
-      "share": 0.4748
+      "amount": 3895758560.32,
+      "share": 0.4746
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1194347957.99,
-      "share": 0.1456
+      "amount": 1194597957.99,
+      "share": 0.1455
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 916304234.97,
+      "amount": 916514234.97,
       "share": 0.1117
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 826218152.48,
-      "share": 0.1007
+      "amount": 828268152.48,
+      "share": 0.1009
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 815610550.14,
-      "share": 0.0994
+      "amount": 817757494.79,
+      "share": 0.0996
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -66,7 +66,7 @@
     },
     {
       "agency": "U.S. Cyber Command",
-      "amount": 156418200.63,
+      "amount": 156755668.95,
       "share": 0.0191
     },
     {
@@ -86,7 +86,7 @@
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 27145085.32,
+      "amount": 27135132.25,
       "share": 0.0033
     },
     {
@@ -107,7 +107,7 @@
   ],
   "competition_mix": {
     "competed_amount": 155267772.5,
-    "not_competed_amount": 8046523831.19,
+    "not_competed_amount": 8053194895.88,
     "competed_pct": 0.0189,
     "not_competed_pct": 0.9811
   }

@@ -4,7 +4,7 @@
   "ueis": [
     "SMNWM6HN79X5"
   ],
-  "total_awarded": 6744476802.04,
+  "total_awarded": 6771489657.54,
   "contract_count": 2293,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1603364328.88
+      "amount": 1630377184.38
     },
     {
       "fiscal_year": 2027,
@@ -36,28 +36,28 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 1968424527.8,
-      "share": 0.2919
+      "amount": 1971607670.47,
+      "share": 0.2912
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1695524068.99,
-      "share": 0.2514
+      "amount": 1698585228.27,
+      "share": 0.2508
     },
     {
       "agency": "Department of the Army",
-      "amount": 1418205443.05,
-      "share": 0.2103
+      "amount": 1428299550.73,
+      "share": 0.2109
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 1048838717.62,
-      "share": 0.1555
+      "amount": 1055458810.54,
+      "share": 0.1559
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 316883796.86,
-      "share": 0.047
+      "amount": 320938149.81,
+      "share": 0.0474
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -72,7 +72,7 @@
     {
       "agency": "USTRANSCOM",
       "amount": 44237071.77,
-      "share": 0.0066
+      "share": 0.0065
     },
     {
       "agency": "Washington Headquarters Services",
@@ -101,9 +101,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6248365176.52,
-    "not_competed_amount": 496111625.52,
-    "competed_pct": 0.9264,
-    "not_competed_pct": 0.0736
+    "competed_amount": 6274393657.86,
+    "not_competed_amount": 497095999.68,
+    "competed_pct": 0.9266,
+    "not_competed_pct": 0.0734
   }
 }

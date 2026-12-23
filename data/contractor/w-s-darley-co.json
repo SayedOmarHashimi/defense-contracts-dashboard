@@ -4,7 +4,7 @@
   "ueis": [
     "TENRPZGMAGJ6"
   ],
-  "total_awarded": 7296712361.93,
+  "total_awarded": 7385224322.2,
   "contract_count": 20094,
   "top_agency": "Defense Logistics Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3049359391.31
+      "amount": 3137871351.58
     },
     {
       "fiscal_year": 2027,
@@ -36,8 +36,8 @@
   "agency_breakdown": [
     {
       "agency": "Defense Logistics Agency",
-      "amount": 7233107729.41,
-      "share": 0.9913
+      "amount": 7321619689.68,
+      "share": 0.9914
     },
     {
       "agency": "Department of the Navy",
@@ -47,7 +47,7 @@
     {
       "agency": "Department of the Air Force",
       "amount": 17896819.75,
-      "share": 0.0025
+      "share": 0.0024
     },
     {
       "agency": "Department of the Army",
@@ -57,7 +57,7 @@
     {
       "agency": "U.S. Special Operations Command",
       "amount": 3322830.2,
-      "share": 0.0005
+      "share": 0.0004
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -66,9 +66,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 7261991436.11,
+    "competed_amount": 7350503396.38,
     "not_competed_amount": 34720925.82,
-    "competed_pct": 0.9952,
-    "not_competed_pct": 0.0048
+    "competed_pct": 0.9953,
+    "not_competed_pct": 0.0047
   }
 }

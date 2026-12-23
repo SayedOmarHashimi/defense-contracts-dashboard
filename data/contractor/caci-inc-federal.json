@@ -4,7 +4,7 @@
   "ueis": [
     "N3PBJAVNKF61"
   ],
-  "total_awarded": 7375407208.1,
+  "total_awarded": 7395211758.33,
   "contract_count": 484,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2152400891.74
+      "amount": 2172205441.97
     },
     {
       "fiscal_year": 2027,
@@ -36,28 +36,28 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 2993047800.96,
-      "share": 0.4058
+      "amount": 3011904688.19,
+      "share": 0.4073
     },
     {
       "agency": "Department of the Navy",
-      "amount": 2401607093.04,
-      "share": 0.3256
+      "amount": 2402189756.04,
+      "share": 0.3248
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 861513190.44,
-      "share": 0.1168
+      "share": 0.1165
     },
     {
       "agency": "Department of the Army",
-      "amount": 276328922.94,
-      "share": 0.0375
+      "amount": 276628922.94,
+      "share": 0.0374
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 259303549.85,
-      "share": 0.0352
+      "share": 0.0351
     },
     {
       "agency": "USTRANSCOM",
@@ -67,7 +67,7 @@
     {
       "agency": "U.S. Special Operations Command",
       "amount": 183355878.6,
-      "share": 0.0249
+      "share": 0.0248
     },
     {
       "agency": "Defense Finance and Accounting Service",
@@ -91,7 +91,7 @@
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 14139725.15,
+      "amount": 14204725.15,
       "share": 0.0019
     },
     {
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6700112364.52,
-    "not_competed_amount": 675294843.58,
-    "competed_pct": 0.9084,
-    "not_competed_pct": 0.0916
+    "competed_amount": 6720485014.33,
+    "not_competed_amount": 674726744.0,
+    "competed_pct": 0.9088,
+    "not_competed_pct": 0.0912
   }
 }
