@@ -11,7 +11,7 @@
     "XSV6AZJ6SDJ7",
     "YD6LTFVUZNG1"
   ],
-  "total_awarded": 91594029359.57,
+  "total_awarded": 92189589601.95,
   "contract_count": 4361,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -33,7 +33,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 25332293221.99
+      "amount": 25927853464.37
     },
     {
       "fiscal_year": 2027,
@@ -43,33 +43,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 35687743455.83,
-      "share": 0.3896
+      "amount": 35710956786.06,
+      "share": 0.3874
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 19247444104.06,
-      "share": 0.2101
+      "amount": 19352273124.2,
+      "share": 0.2099
     },
     {
       "agency": "Department of the Army",
-      "amount": 17231491682.5,
-      "share": 0.1881
+      "amount": 17573683632.34,
+      "share": 0.1906
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 11329725133.89,
-      "share": 0.1237
+      "amount": 11329825133.89,
+      "share": 0.1229
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 4444331494.65,
-      "share": 0.0485
+      "amount": 4493804454.6,
+      "share": 0.0487
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 2894473188.48,
-      "share": 0.0316
+      "amount": 2967471045.48,
+      "share": 0.0322
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -88,14 +88,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -32787992.61,
-      "share": -0.0004
+      "amount": -30032867.39,
+      "share": -0.0003
     }
   ],
   "competition_mix": {
-    "competed_amount": 15204423769.55,
-    "not_competed_amount": 76389605590.02,
-    "competed_pct": 0.166,
-    "not_competed_pct": 0.834
+    "competed_amount": 15277521626.55,
+    "not_competed_amount": 76912067975.4,
+    "competed_pct": 0.1657,
+    "not_competed_pct": 0.8343
   }
 }

@@ -4,7 +4,7 @@
   "ueis": [
     "CKV2L9GZKJK3"
   ],
-  "total_awarded": 2987618057.24,
+  "total_awarded": 2987537474.3,
   "contract_count": 377,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 692046389.77
+      "amount": 691965806.83
     },
     {
       "fiscal_year": 2027,
@@ -61,8 +61,8 @@
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 97611833.96,
-      "share": 0.0327
+      "amount": 97531905.4,
+      "share": 0.0326
     },
     {
       "agency": "Defense Logistics Agency",
@@ -71,7 +71,7 @@
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
-      "amount": 13888492.73,
+      "amount": 13887838.35,
       "share": 0.0046
     },
     {
@@ -116,7 +116,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2733052720.0,
+    "competed_amount": 2732972137.06,
     "not_competed_amount": 254565337.24,
     "competed_pct": 0.9148,
     "not_competed_pct": 0.0852

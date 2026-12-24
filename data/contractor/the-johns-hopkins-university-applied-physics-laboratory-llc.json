@@ -4,7 +4,7 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 8208462668.38,
+  "total_awarded": 8226987649.09,
   "contract_count": 2828,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2099911580.18
+      "amount": 2118436560.89
     },
     {
       "fiscal_year": 2027,
@@ -36,28 +36,28 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3895758560.32,
-      "share": 0.4746
+      "amount": 3904952047.04,
+      "share": 0.4747
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1194597957.99,
-      "share": 0.1455
+      "amount": 1201849376.53,
+      "share": 0.1461
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 916514234.97,
-      "share": 0.1117
+      "share": 0.1114
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 828268152.48,
-      "share": 0.1009
+      "share": 0.1007
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 817757494.79,
-      "share": 0.0996
+      "share": 0.0994
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -76,13 +76,13 @@
     },
     {
       "agency": "Department of the Army",
-      "amount": 64453882.87,
-      "share": 0.0079
+      "amount": 65703882.87,
+      "share": 0.008
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 34930169.78,
-      "share": 0.0043
+      "amount": 35821295.7,
+      "share": 0.0044
     },
     {
       "agency": "Defense Health Agency",
@@ -101,13 +101,13 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -9986126.71,
+      "amount": -10047177.18,
       "share": -0.0012
     }
   ],
   "competition_mix": {
-    "competed_amount": 155267772.5,
-    "not_competed_amount": 8053194895.88,
+    "competed_amount": 155289383.5,
+    "not_competed_amount": 8071698265.59,
     "competed_pct": 0.0189,
     "not_competed_pct": 0.9811
   }

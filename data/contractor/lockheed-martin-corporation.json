@@ -17,7 +17,7 @@
     "SJDEB3MKJEW5",
     "XFJMYSYFJEK4"
   ],
-  "total_awarded": 266951971553.45,
+  "total_awarded": 270660128682.68,
   "contract_count": 16575,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -39,7 +39,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 56024499251.16
+      "amount": 59732656380.39
     },
     {
       "fiscal_year": 2027,
@@ -49,33 +49,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 135644062317.02,
-      "share": 0.5081
+      "amount": 135657266050.32,
+      "share": 0.5012
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 53481175035.53,
-      "share": 0.2003
+      "amount": 57169662764.75,
+      "share": 0.2112
     },
     {
       "agency": "Department of the Army",
-      "amount": 52775142749.71,
-      "share": 0.1977
+      "amount": 52772558798.14,
+      "share": 0.195
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 19573886802.68,
-      "share": 0.0733
+      "amount": 19576181035.09,
+      "share": 0.0723
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 4099364378.78,
-      "share": 0.0154
+      "amount": 4106042653.42,
+      "share": 0.0152
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 686426568.27,
-      "share": 0.0026
+      "amount": 686653986.83,
+      "share": 0.0025
     },
     {
       "agency": "Defense Microelectronics Activity",
@@ -94,14 +94,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -85467186.19,
+      "amount": -85617493.52,
       "share": -0.0003
     }
   ],
   "competition_mix": {
-    "competed_amount": 27466863617.29,
-    "not_competed_amount": 239485107936.16,
-    "competed_pct": 0.1029,
-    "not_competed_pct": 0.8971
+    "competed_amount": 27474938462.91,
+    "not_competed_amount": 243185190219.77,
+    "competed_pct": 0.1015,
+    "not_competed_pct": 0.8985
   }
 }
