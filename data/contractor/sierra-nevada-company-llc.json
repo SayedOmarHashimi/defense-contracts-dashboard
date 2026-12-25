@@ -5,7 +5,7 @@
     "DD2QET4D27T3",
     "N1PWVLN6F4U1"
   ],
-  "total_awarded": 11056498446.17,
+  "total_awarded": 11066433770.91,
   "contract_count": 774,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2942331276.67
+      "amount": 2952266601.41
     },
     {
       "fiscal_year": 2027,
@@ -37,17 +37,17 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 9234973417.73,
-      "share": 0.8353
+      "amount": 9244843845.65,
+      "share": 0.8354
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 947342452.35,
-      "share": 0.0857
+      "share": 0.0856
     },
     {
       "agency": "Department of the Navy",
-      "amount": 497905057.06,
+      "amount": 497969953.88,
       "share": 0.045
     },
     {
@@ -82,9 +82,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 4181966436.33,
-    "not_competed_amount": 6874532009.84,
-    "competed_pct": 0.3782,
-    "not_competed_pct": 0.6218
+    "competed_amount": 4181367919.33,
+    "not_competed_amount": 6885065851.58,
+    "competed_pct": 0.3778,
+    "not_competed_pct": 0.6222
   }
 }

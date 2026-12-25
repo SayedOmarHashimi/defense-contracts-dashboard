@@ -4,7 +4,7 @@
   "ueis": [
     "XHAMULHCL9N3"
   ],
-  "total_awarded": 4952714688.49,
+  "total_awarded": 4949517608.02,
   "contract_count": 93,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 696264575.92
+      "amount": 693067495.45
     },
     {
       "fiscal_year": 2027,
@@ -37,18 +37,18 @@
     {
       "agency": "Department of the Air Force",
       "amount": 4989965146.6,
-      "share": 1.0075
+      "share": 1.0082
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -37250458.11,
-      "share": -0.0075
+      "amount": -40447538.58,
+      "share": -0.0082
     }
   ],
   "competition_mix": {
     "competed_amount": 4341493620.78,
-    "not_competed_amount": 611221067.71,
-    "competed_pct": 0.8766,
-    "not_competed_pct": 0.1234
+    "not_competed_amount": 608023987.24,
+    "competed_pct": 0.8772,
+    "not_competed_pct": 0.1228
   }
 }

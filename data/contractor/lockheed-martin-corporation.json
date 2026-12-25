@@ -17,7 +17,7 @@
     "SJDEB3MKJEW5",
     "XFJMYSYFJEK4"
   ],
-  "total_awarded": 270660128682.68,
+  "total_awarded": 271763721019.43,
   "contract_count": 16592,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -39,7 +39,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 59732656380.39
+      "amount": 60836248717.14
     },
     {
       "fiscal_year": 2027,
@@ -49,37 +49,37 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 135657266050.32,
-      "share": 0.5012
+      "amount": 135827550365.95,
+      "share": 0.4998
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 57169662764.75,
-      "share": 0.2112
+      "amount": 58068542206.75,
+      "share": 0.2137
     },
     {
       "agency": "Department of the Army",
-      "amount": 52772558798.14,
-      "share": 0.195
+      "amount": 52796646489.29,
+      "share": 0.1943
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 19576181035.09,
-      "share": 0.0723
+      "amount": 19576191035.09,
+      "share": 0.072
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 4106042653.42,
-      "share": 0.0152
+      "amount": 4110062328.19,
+      "share": 0.0151
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 686653986.83,
+      "amount": 686649572.03,
       "share": 0.0025
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 557481222.47,
+      "amount": 563796850.47,
       "share": 0.0021
     },
     {
@@ -99,9 +99,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 27474938462.91,
-    "not_competed_amount": 243185190219.77,
-    "competed_pct": 0.1015,
-    "not_competed_pct": 0.8985
+    "competed_amount": 27642700546.83,
+    "not_competed_amount": 244121020472.6,
+    "competed_pct": 0.1017,
+    "not_competed_pct": 0.8983
   }
 }

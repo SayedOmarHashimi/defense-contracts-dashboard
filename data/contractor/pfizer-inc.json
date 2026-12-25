@@ -4,7 +4,7 @@
   "ueis": [
     "MHBQULRMEEJ5"
   ],
-  "total_awarded": 18534781632.08,
+  "total_awarded": 18534782040.68,
   "contract_count": 4198,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1248145.79
+      "amount": 1248554.39
     },
     {
       "fiscal_year": 2027,
@@ -41,12 +41,12 @@
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 1610455.93,
+      "amount": 1610864.53,
       "share": 0.0001
     }
   ],
   "competition_mix": {
-    "competed_amount": 12554520902.99,
+    "competed_amount": 12554521311.59,
     "not_competed_amount": 5980260729.09,
     "competed_pct": 0.6773,
     "not_competed_pct": 0.3227

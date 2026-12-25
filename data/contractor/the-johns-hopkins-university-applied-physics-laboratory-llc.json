@@ -4,7 +4,7 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 8226987649.09,
+  "total_awarded": 8273427519.65,
   "contract_count": 2834,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2118436560.89
+      "amount": 2164876431.45
     },
     {
       "fiscal_year": 2027,
@@ -36,53 +36,53 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3904952047.04,
-      "share": 0.4747
+      "amount": 3918712778.48,
+      "share": 0.4737
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1201849376.53,
-      "share": 0.1461
+      "amount": 1211510824.53,
+      "share": 0.1464
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 916514234.97,
-      "share": 0.1114
+      "amount": 916483677.03,
+      "share": 0.1108
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 828268152.48,
-      "share": 0.1007
+      "share": 0.1001
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 817757494.79,
-      "share": 0.0994
+      "amount": 818027953.92,
+      "share": 0.0989
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 184916251.21,
-      "share": 0.0225
+      "amount": 185554848.21,
+      "share": 0.0224
     },
     {
       "agency": "U.S. Cyber Command",
       "amount": 156755668.95,
-      "share": 0.0191
+      "share": 0.0189
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
-      "amount": 97134810.57,
-      "share": 0.0118
+      "amount": 119134810.57,
+      "share": 0.0144
     },
     {
       "agency": "Department of the Army",
       "amount": 65703882.87,
-      "share": 0.008
+      "share": 0.0079
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 35821295.7,
-      "share": 0.0044
+      "amount": 35960488.63,
+      "share": 0.0043
     },
     {
       "agency": "Defense Health Agency",
@@ -106,9 +106,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 155289383.5,
-    "not_competed_amount": 8071698265.59,
-    "competed_pct": 0.0189,
-    "not_competed_pct": 0.9811
+    "competed_amount": 155309681.5,
+    "not_competed_amount": 8118117838.15,
+    "competed_pct": 0.0188,
+    "not_competed_pct": 0.9812
   }
 }
