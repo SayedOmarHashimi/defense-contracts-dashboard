@@ -2,32 +2,31 @@
   "name": "Sierra Nevada Company, LLC",
   "slug": "sierra-nevada-company-llc",
   "ueis": [
-    "DD2QET4D27T3",
     "N1PWVLN6F4U1"
   ],
-  "total_awarded": 11066433770.91,
-  "contract_count": 774,
+  "total_awarded": 7086937642.72,
+  "contract_count": 130,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
-      "amount": 1474906365.73
+      "amount": 539494198.62
     },
     {
       "fiscal_year": 2023,
-      "amount": 1903783571.92
+      "amount": 671027541.3
     },
     {
       "fiscal_year": 2024,
-      "amount": 2006246227.36
+      "amount": 1260122194.85
     },
     {
       "fiscal_year": 2025,
-      "amount": 2729231004.49
+      "amount": 2222331086.83
     },
     {
       "fiscal_year": 2026,
-      "amount": 2952266601.41
+      "amount": 2393962621.12
     },
     {
       "fiscal_year": 2027,
@@ -37,54 +36,29 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 9244843845.65,
-      "share": 0.8354
+      "amount": 6671514091.36,
+      "share": 0.9414
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 947342452.35,
-      "share": 0.0856
+      "amount": 399174483.07,
+      "share": 0.0563
     },
     {
       "agency": "Department of the Navy",
-      "amount": 497969953.88,
-      "share": 0.045
-    },
-    {
-      "agency": "Department of the Army",
-      "amount": 357031600.59,
-      "share": 0.0323
-    },
-    {
-      "agency": "Defense Logistics Agency",
-      "amount": 21582094.06,
-      "share": 0.002
-    },
-    {
-      "agency": "U.S. Cyber Command",
-      "amount": 4776588.9,
-      "share": 0.0004
-    },
-    {
-      "agency": "Defense Threat Reduction Agency",
-      "amount": 912633.65,
-      "share": 0.0001
-    },
-    {
-      "agency": "Missile Defense Agency",
-      "amount": 500.0,
-      "share": 0.0
+      "amount": 16415073.0,
+      "share": 0.0023
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -8025898.17,
-      "share": -0.0007
+      "amount": -166004.71,
+      "share": -0.0
     }
   ],
   "competition_mix": {
-    "competed_amount": 4181367919.33,
-    "not_competed_amount": 6885065851.58,
-    "competed_pct": 0.3778,
-    "not_competed_pct": 0.6222
+    "competed_amount": 3916395893.79,
+    "not_competed_amount": 3170541748.93,
+    "competed_pct": 0.5526,
+    "not_competed_pct": 0.4474
   }
 }
