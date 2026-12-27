@@ -4,7 +4,7 @@
   "ueis": [
     "JCBMLGPE6Z71"
   ],
-  "total_awarded": 13252865144.34,
+  "total_awarded": 13256465144.34,
   "contract_count": 1458,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2548463985.32
+      "amount": 2552063985.32
     },
     {
       "fiscal_year": 2027,
@@ -37,12 +37,12 @@
     {
       "agency": "Department of the Air Force",
       "amount": 5284974438.5,
-      "share": 0.3988
+      "share": 0.3987
     },
     {
       "agency": "Department of the Navy",
-      "amount": 4664455615.03,
-      "share": 0.352
+      "amount": 4668055615.03,
+      "share": 0.3521
     },
     {
       "agency": "Department of the Army",
@@ -57,7 +57,7 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 494997952.84,
-      "share": 0.0374
+      "share": 0.0373
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -121,7 +121,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 12659548526.04,
+    "competed_amount": 12663148526.04,
     "not_competed_amount": 593316618.3,
     "competed_pct": 0.9552,
     "not_competed_pct": 0.0448
