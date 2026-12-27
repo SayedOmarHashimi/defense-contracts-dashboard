@@ -68,7 +68,7 @@
     "name": "AmerisourceBergen Drug Corp",
     "slug": "amerisourcebergen-drug-corp",
     "total_awarded": 28084099622.31,
-    "contract_count": 2401437,
+    "contract_count": 2401532,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -76,7 +76,7 @@
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
     "total_awarded": 25654228494.35,
-    "contract_count": 391285,
+    "contract_count": 391482,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -84,7 +84,7 @@
     "name": "Sikorsky Aircraft Corporation",
     "slug": "sikorsky-aircraft-corporation",
     "total_awarded": 21886393185.87,
-    "contract_count": 116981,
+    "contract_count": 116984,
     "top_agency": "Department of the Navy"
   },
   {
@@ -100,7 +100,7 @@
     "name": "Leidos, Inc.",
     "slug": "leidos-inc",
     "total_awarded": 15362824893.86,
-    "contract_count": 14511,
+    "contract_count": 14625,
     "top_agency": "Department of the Navy"
   },
   {
@@ -260,7 +260,7 @@
     "name": "W S Darley & Co",
     "slug": "w-s-darley-co",
     "total_awarded": 7451720438.05,
-    "contract_count": 20270,
+    "contract_count": 20271,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -292,7 +292,7 @@
     "name": "Okinawa Idemitsu K.K.",
     "slug": "okinawa-idemitsu-k-k",
     "total_awarded": 7171577638.3,
-    "contract_count": 1071,
+    "contract_count": 1074,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -420,7 +420,7 @@
     "name": "Carahsoft Technology Corp",
     "slug": "carahsoft-technology-corp",
     "total_awarded": 4580706705.99,
-    "contract_count": 5839,
+    "contract_count": 5840,
     "top_agency": "Department of the Air Force"
   },
   {
@@ -460,7 +460,7 @@
     "name": "Noble Supply & Logistics, LLC",
     "slug": "noble-supply-logistics-llc",
     "total_awarded": 4194730758.17,
-    "contract_count": 298077,
+    "contract_count": 298083,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -532,7 +532,7 @@
     "name": "ASRC Federal Facilities Logistics, LLC",
     "slug": "asrc-federal-facilities-logistics-llc",
     "total_awarded": 3515801352.07,
-    "contract_count": 1634433,
+    "contract_count": 1634953,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -564,7 +564,7 @@
     "name": "SupplyCore LLC",
     "slug": "supplycore-llc",
     "total_awarded": 3352679031.92,
-    "contract_count": 127369,
+    "contract_count": 127440,
     "top_agency": "Defense Logistics Agency"
   },
   {
@@ -692,7 +692,7 @@
     "name": "Dell Federal Systems L.P",
     "slug": "dell-federal-systems-l-p",
     "total_awarded": 2694580389.39,
-    "contract_count": 3941,
+    "contract_count": 3942,
     "top_agency": "Defense Information Systems Agency"
   },
   {
