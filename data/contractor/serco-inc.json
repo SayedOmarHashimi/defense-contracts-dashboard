@@ -4,7 +4,7 @@
   "ueis": [
     "DKJ1R5ABCN48"
   ],
-  "total_awarded": 4155280416.38,
+  "total_awarded": 4160957775.31,
   "contract_count": 1237,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 944160934.4
+      "amount": 949838293.33
     },
     {
       "fiscal_year": 2027,
@@ -36,18 +36,18 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3139958312.2,
-      "share": 0.7557
+      "amount": 3145202090.15,
+      "share": 0.7559
     },
     {
       "agency": "Department of the Army",
-      "amount": 619312287.55,
-      "share": 0.149
+      "amount": 619274136.53,
+      "share": 0.1488
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 376261500.46,
-      "share": 0.0906
+      "amount": 376733232.46,
+      "share": 0.0905
     },
     {
       "agency": "Washington Headquarters Services",
@@ -86,7 +86,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 4070784438.06,
+    "competed_amount": 4076461796.99,
     "not_competed_amount": 84495978.32,
     "competed_pct": 0.9797,
     "not_competed_pct": 0.0203

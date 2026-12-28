@@ -4,7 +4,7 @@
   "ueis": [
     "C47BNA8GM833"
   ],
-  "total_awarded": 3649721854.47,
+  "total_awarded": 3676349109.4,
   "contract_count": 322,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 797150909.92
+      "amount": 823778164.85
     },
     {
       "fiscal_year": 2027,
@@ -36,28 +36,28 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1270077441.2,
-      "share": 0.348
+      "amount": 1272288387.07,
+      "share": 0.3461
     },
     {
       "agency": "Department of the Army",
-      "amount": 1257772475.16,
-      "share": 0.3446
+      "amount": 1257907865.51,
+      "share": 0.3422
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 859894256.09,
-      "share": 0.2356
+      "amount": 870039473.82,
+      "share": 0.2367
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 127716296.95,
-      "share": 0.035
+      "amount": 133864522.93,
+      "share": 0.0364
     },
     {
       "agency": "Department of the Navy",
-      "amount": 100349935.16,
-      "share": 0.0275
+      "amount": 108337410.16,
+      "share": 0.0295
     },
     {
       "agency": "Washington Headquarters Services",
@@ -77,7 +77,7 @@
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 3108957.5,
-      "share": 0.0009
+      "share": 0.0008
     },
     {
       "agency": "Defense Human Resources Activity",
@@ -96,9 +96,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3322637845.07,
+    "competed_amount": 3349265100.0,
     "not_competed_amount": 327084009.4,
-    "competed_pct": 0.9104,
-    "not_competed_pct": 0.0896
+    "competed_pct": 0.911,
+    "not_competed_pct": 0.089
   }
 }

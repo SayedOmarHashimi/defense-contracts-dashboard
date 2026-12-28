@@ -4,7 +4,7 @@
   "ueis": [
     "DT8KJHZXVJH5"
   ],
-  "total_awarded": 4581187131.87,
+  "total_awarded": 4610629629.27,
   "contract_count": 5849,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1372231250.4
+      "amount": 1401673747.8
     },
     {
       "fiscal_year": 2027,
@@ -36,43 +36,43 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1109720580.14,
-      "share": 0.2422
+      "amount": 1137688276.39,
+      "share": 0.2468
     },
     {
       "agency": "Department of the Army",
-      "amount": 1037805513.26,
-      "share": 0.2265
+      "amount": 1038500077.75,
+      "share": 0.2252
     },
     {
       "agency": "Department of the Navy",
-      "amount": 850697094.35,
-      "share": 0.1857
+      "amount": 851057352.53,
+      "share": 0.1846
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 756847183.49,
-      "share": 0.1652
+      "share": 0.1642
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 321540715.79,
-      "share": 0.0702
+      "amount": 321960694.27,
+      "share": 0.0698
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 175089207.19,
-      "share": 0.0382
+      "share": 0.038
     },
     {
       "agency": "Defense Health Agency",
       "amount": 70251437.54,
-      "share": 0.0153
+      "share": 0.0152
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 50946522.16,
-      "share": 0.0111
+      "share": 0.011
     },
     {
       "agency": "Department of Defense Education Activity",
@@ -87,12 +87,12 @@
     {
       "agency": "USTRANSCOM",
       "amount": 34245414.57,
-      "share": 0.0075
+      "share": 0.0074
     },
     {
       "agency": "Defense Finance and Accounting Service",
       "amount": 23608362.37,
-      "share": 0.0052
+      "share": 0.0051
     },
     {
       "agency": "Defense Threat Reduction Agency",
@@ -141,9 +141,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3930097213.12,
+    "competed_amount": 3959539710.52,
     "not_competed_amount": 651089918.75,
-    "competed_pct": 0.8579,
-    "not_competed_pct": 0.1421
+    "competed_pct": 0.8588,
+    "not_competed_pct": 0.1412
   }
 }
