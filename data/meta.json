@@ -1,7 +1,7 @@
 {
   "source": "USASpending.gov API v2",
   "source_url": "https://api.usaspending.gov",
-  "generated_at": "2026-12-28T16:13:18+00:00",
+  "generated_at": "2026-12-29T02:11:32+00:00",
   "fiscal_years": {
     "start": 2022,
     "end": 2027
