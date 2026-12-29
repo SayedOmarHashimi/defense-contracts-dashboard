@@ -4,8 +4,8 @@
   "ueis": [
     "CKV2L9GZKJK3"
   ],
-  "total_awarded": 3001080147.8,
-  "contract_count": 378,
+  "total_awarded": 3010542977.52,
+  "contract_count": 380,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 705508480.33
+      "amount": 714971310.05
     },
     {
       "fiscal_year": 2027,
@@ -36,33 +36,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1071124630.6,
-      "share": 0.3569
+      "amount": 1075773061.55,
+      "share": 0.3573
     },
     {
       "agency": "Department of the Navy",
-      "amount": 737633447.62,
-      "share": 0.2458
+      "amount": 739287199.79,
+      "share": 0.2456
     },
     {
       "agency": "Department of the Army",
-      "amount": 539868860.19,
-      "share": 0.1799
+      "amount": 543029506.79,
+      "share": 0.1804
     },
     {
       "agency": "Defense Health Agency",
       "amount": 341137585.98,
-      "share": 0.1137
+      "share": 0.1133
     },
     {
       "agency": "Defense Information Systems Agency",
       "amount": 184608610.93,
-      "share": 0.0615
+      "share": 0.0613
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 97531905.4,
-      "share": 0.0325
+      "share": 0.0324
     },
     {
       "agency": "Defense Logistics Agency",
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2746514810.56,
+    "competed_amount": 2755977640.28,
     "not_competed_amount": 254565337.24,
-    "competed_pct": 0.9152,
-    "not_competed_pct": 0.0848
+    "competed_pct": 0.9154,
+    "not_competed_pct": 0.0846
   }
 }

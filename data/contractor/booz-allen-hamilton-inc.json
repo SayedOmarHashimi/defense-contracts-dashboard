@@ -4,7 +4,7 @@
   "ueis": [
     "JCBMLGPE6Z71"
   ],
-  "total_awarded": 13265549665.89,
+  "total_awarded": 13296947931.53,
   "contract_count": 1457,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2561148506.87
+      "amount": 2592546772.51
     },
     {
       "fiscal_year": 2027,
@@ -36,27 +36,27 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 5287724237.68,
-      "share": 0.3986
+      "amount": 5294204663.24,
+      "share": 0.3982
     },
     {
       "agency": "Department of the Navy",
-      "amount": 4671307163.28,
-      "share": 0.3521
+      "amount": 4688048203.99,
+      "share": 0.3526
     },
     {
       "agency": "Department of the Army",
-      "amount": 1271365400.53,
-      "share": 0.0958
+      "amount": 1279606757.47,
+      "share": 0.0962
     },
     {
       "agency": "Washington Headquarters Services",
       "amount": 567743164.08,
-      "share": 0.0428
+      "share": 0.0427
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 495432485.49,
+      "amount": 495367927.92,
       "share": 0.0373
     },
     {
@@ -72,7 +72,7 @@
     {
       "agency": "U.S. Cyber Command",
       "amount": 107002280.35,
-      "share": 0.0081
+      "share": 0.008
     },
     {
       "agency": "Defense Health Agency",
@@ -82,7 +82,7 @@
     {
       "agency": "Defense Finance and Accounting Service",
       "amount": 65730428.64,
-      "share": 0.005
+      "share": 0.0049
     },
     {
       "agency": "Defense Human Resources Activity",
@@ -121,9 +121,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 12671991582.65,
-    "not_competed_amount": 593558083.24,
-    "competed_pct": 0.9553,
-    "not_competed_pct": 0.0447
+    "competed_amount": 12703878243.83,
+    "not_competed_amount": 593069687.7,
+    "competed_pct": 0.9554,
+    "not_competed_pct": 0.0446
   }
 }

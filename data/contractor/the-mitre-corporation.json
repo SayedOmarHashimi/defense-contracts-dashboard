@@ -5,8 +5,8 @@
     "DMHDNDCPWUD1",
     "GAVABYGCURL7"
   ],
-  "total_awarded": 8086952241.36,
-  "contract_count": 219,
+  "total_awarded": 8109663841.32,
+  "contract_count": 220,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1296472248.28
+      "amount": 1319183848.24
     },
     {
       "fiscal_year": 2027,
@@ -37,17 +37,17 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 5485359588.6,
-      "share": 0.6783
+      "amount": 5487166164.6,
+      "share": 0.6766
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 2464196481.34,
-      "share": 0.3047
+      "amount": 2485086653.07,
+      "share": 0.3064
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 67716874.83,
+      "amount": 67733990.52,
       "share": 0.0084
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "agency": "Department of the Navy",
-      "amount": 8456740.09,
+      "amount": 8454476.63,
       "share": 0.001
     },
     {
@@ -67,9 +67,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 141975525.28,
-    "not_competed_amount": 7944976716.08,
-    "competed_pct": 0.0176,
-    "not_competed_pct": 0.9824
+    "competed_amount": 141973261.82,
+    "not_competed_amount": 7967690579.5,
+    "competed_pct": 0.0175,
+    "not_competed_pct": 0.9825
   }
 }

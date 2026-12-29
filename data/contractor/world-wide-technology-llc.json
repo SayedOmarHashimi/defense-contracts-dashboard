@@ -4,8 +4,8 @@
   "ueis": [
     "C8VFSNKTMQB6"
   ],
-  "total_awarded": 2311142546.15,
-  "contract_count": 2456,
+  "total_awarded": 2351002093.84,
+  "contract_count": 2466,
   "top_agency": "Defense Information Systems Agency",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 697086812.71
+      "amount": 736946360.4
     },
     {
       "fiscal_year": 2027,
@@ -37,42 +37,42 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 1084205419.53,
-      "share": 0.4691
+      "share": 0.4612
     },
     {
       "agency": "Department of the Army",
-      "amount": 589825593.36,
-      "share": 0.2552
+      "amount": 626415992.57,
+      "share": 0.2664
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 398465476.17,
-      "share": 0.1724
+      "amount": 401189281.88,
+      "share": 0.1706
     },
     {
       "agency": "Department of the Navy",
-      "amount": 134079155.7,
-      "share": 0.058
+      "amount": 134078932.2,
+      "share": 0.057
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 37499580.1,
-      "share": 0.0162
+      "amount": 37930006.48,
+      "share": 0.0161
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 27236863.99,
-      "share": 0.0118
+      "share": 0.0116
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 16953243.67,
+      "amount": 17068383.56,
       "share": 0.0073
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 12230629.62,
-      "share": 0.0053
+      "share": 0.0052
     },
     {
       "agency": "Washington Headquarters Services",
@@ -82,7 +82,7 @@
     {
       "agency": "U.S. Cyber Command",
       "amount": 2692041.1,
-      "share": 0.0012
+      "share": 0.0011
     },
     {
       "agency": "Uniformed Services University of the Health Sciences",
@@ -121,9 +121,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2278075894.5,
+    "competed_amount": 2317935442.19,
     "not_competed_amount": 33066651.65,
-    "competed_pct": 0.9857,
-    "not_competed_pct": 0.0143
+    "competed_pct": 0.9859,
+    "not_competed_pct": 0.0141
   }
 }

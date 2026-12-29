@@ -4,8 +4,8 @@
   "ueis": [
     "SMNWM6HN79X5"
   ],
-  "total_awarded": 6802096485.85,
-  "contract_count": 2298,
+  "total_awarded": 6814034744.06,
+  "contract_count": 2299,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -22,11 +22,11 @@
     },
     {
       "fiscal_year": 2025,
-      "amount": 1326036241.36
+      "amount": 1326851631.77
     },
     {
       "fiscal_year": 2026,
-      "amount": 1660984012.69
+      "amount": 1672106880.49
     },
     {
       "fiscal_year": 2027,
@@ -36,32 +36,32 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 1971607670.47,
-      "share": 0.2899
+      "amount": 1973874957.29,
+      "share": 0.2897
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1700308804.27,
-      "share": 0.25
+      "amount": 1700491934.27,
+      "share": 0.2496
     },
     {
       "agency": "Department of the Army",
-      "amount": 1445772860.67,
-      "share": 0.2125
+      "amount": 1454372860.67,
+      "share": 0.2134
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 1057153131.74,
-      "share": 0.1554
+      "amount": 1057987160.63,
+      "share": 0.1553
     },
     {
       "agency": "Defense Health Agency",
       "amount": 323947879.89,
-      "share": 0.0476
+      "share": 0.0475
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 99914009.16,
+      "amount": 99967821.66,
       "share": 0.0147
     },
     {
@@ -101,9 +101,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6295284865.0,
-    "not_competed_amount": 506811620.85,
-    "competed_pct": 0.9255,
-    "not_competed_pct": 0.0745
+    "competed_amount": 6307169310.71,
+    "not_competed_amount": 506865433.35,
+    "competed_pct": 0.9256,
+    "not_competed_pct": 0.0744
   }
 }

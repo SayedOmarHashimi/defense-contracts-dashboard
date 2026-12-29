@@ -4,8 +4,8 @@
   "ueis": [
     "C1HBCJ9RMBV3"
   ],
-  "total_awarded": 8284235866.18,
-  "contract_count": 2838,
+  "total_awarded": 8296075670.24,
+  "contract_count": 2839,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2175684777.98
+      "amount": 2187524582.04
     },
     {
       "fiscal_year": 2027,
@@ -36,38 +36,38 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 3918749360.39,
-      "share": 0.473
+      "amount": 3928406637.27,
+      "share": 0.4735
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1211510824.53,
-      "share": 0.1462
+      "amount": 1211700273.09,
+      "share": 0.1461
     },
     {
       "agency": "Missile Defense Agency",
-      "amount": 916483677.03,
-      "share": 0.1106
+      "amount": 916983677.03,
+      "share": 0.1105
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 828268152.48,
-      "share": 0.1
+      "amount": 828674706.9,
+      "share": 0.0999
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 818027953.92,
-      "share": 0.0987
+      "amount": 818327953.92,
+      "share": 0.0986
     },
     {
       "agency": "U.S. Special Operations Command",
-      "amount": 186145882.57,
+      "amount": 186432406.77,
       "share": 0.0225
     },
     {
       "agency": "U.S. Cyber Command",
-      "amount": 156755668.95,
-      "share": 0.0189
+      "amount": 157255668.95,
+      "share": 0.019
     },
     {
       "agency": "Immediate Office of the Secretary of Defense",
@@ -107,7 +107,7 @@
   ],
   "competition_mix": {
     "competed_amount": 155309681.5,
-    "not_competed_amount": 8128926184.68,
+    "not_competed_amount": 8140765988.74,
     "competed_pct": 0.0187,
     "not_competed_pct": 0.9813
   }

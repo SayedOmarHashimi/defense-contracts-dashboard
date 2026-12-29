@@ -4,8 +4,8 @@
   "ueis": [
     "V1TVADBWD4E9"
   ],
-  "total_awarded": 2842685642.02,
-  "contract_count": 86,
+  "total_awarded": 2843863617.02,
+  "contract_count": 87,
   "top_agency": "Department of the Army",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 612760260.99
+      "amount": 613938235.99
     },
     {
       "fiscal_year": 2027,
@@ -36,14 +36,14 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 2842685642.02,
+      "amount": 2843863617.02,
       "share": 1.0
     }
   ],
   "competition_mix": {
-    "competed_amount": 1721072994.24,
+    "competed_amount": 1722250969.24,
     "not_competed_amount": 1121612647.78,
-    "competed_pct": 0.6054,
-    "not_competed_pct": 0.3946
+    "competed_pct": 0.6056,
+    "not_competed_pct": 0.3944
   }
 }

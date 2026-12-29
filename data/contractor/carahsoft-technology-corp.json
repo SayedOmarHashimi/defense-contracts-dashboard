@@ -4,8 +4,8 @@
   "ueis": [
     "DT8KJHZXVJH5"
   ],
-  "total_awarded": 4610629629.27,
-  "contract_count": 5849,
+  "total_awarded": 4619170540.86,
+  "contract_count": 5860,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1401673747.8
+      "amount": 1410214659.39
     },
     {
       "fiscal_year": 2027,
@@ -36,33 +36,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1137688276.39,
-      "share": 0.2468
+      "amount": 1137815463.67,
+      "share": 0.2463
     },
     {
       "agency": "Department of the Army",
-      "amount": 1038500077.75,
-      "share": 0.2252
+      "amount": 1041530425.35,
+      "share": 0.2255
     },
     {
       "agency": "Department of the Navy",
-      "amount": 851057352.53,
-      "share": 0.1846
+      "amount": 854185934.65,
+      "share": 0.1849
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 756847183.49,
-      "share": 0.1642
+      "amount": 757602082.55,
+      "share": 0.164
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 321960694.27,
-      "share": 0.0698
+      "share": 0.0697
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 175089207.19,
-      "share": 0.038
+      "share": 0.0379
     },
     {
       "agency": "Defense Health Agency",
@@ -77,7 +77,7 @@
     {
       "agency": "Department of Defense Education Activity",
       "amount": 41731816.06,
-      "share": 0.0091
+      "share": 0.009
     },
     {
       "agency": "Washington Headquarters Services",
@@ -101,8 +101,8 @@
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 16973735.68,
-      "share": 0.0037
+      "amount": 18473631.21,
+      "share": 0.004
     },
     {
       "agency": "Defense Human Resources Activity",
@@ -141,9 +141,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3959539710.52,
-    "not_competed_amount": 651089918.75,
-    "competed_pct": 0.8588,
-    "not_competed_pct": 0.1412
+    "competed_amount": 3968025335.03,
+    "not_competed_amount": 651145205.83,
+    "competed_pct": 0.859,
+    "not_competed_pct": 0.141
   }
 }

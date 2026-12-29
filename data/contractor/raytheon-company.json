@@ -11,8 +11,8 @@
     "XSV6AZJ6SDJ7",
     "YD6LTFVUZNG1"
   ],
-  "total_awarded": 93703526914.01,
-  "contract_count": 4381,
+  "total_awarded": 93837951267.48,
+  "contract_count": 4388,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 27441790776.43
+      "amount": 27576215129.9
     },
     {
       "fiscal_year": 2027,
@@ -43,33 +43,33 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 36741390477.34,
-      "share": 0.3921
+      "amount": 36833795918.9,
+      "share": 0.3925
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 19742349439.76,
-      "share": 0.2107
+      "amount": 19745603434.1,
+      "share": 0.2104
     },
     {
       "agency": "Department of the Army",
-      "amount": 17577993089.22,
-      "share": 0.1876
+      "amount": 17593891095.98,
+      "share": 0.1875
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 11332767991.55,
-      "share": 0.1209
+      "share": 0.1208
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 4544973694.98,
-      "share": 0.0485
+      "share": 0.0484
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 3002228746.06,
-      "share": 0.032
+      "amount": 3025558285.06,
+      "share": 0.0322
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -88,13 +88,13 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -30173857.15,
+      "amount": -30636485.34,
       "share": -0.0003
     }
   ],
   "competition_mix": {
-    "competed_amount": 15824309999.61,
-    "not_competed_amount": 77879216914.4,
+    "competed_amount": 15847631063.64,
+    "not_competed_amount": 77990320203.84,
     "competed_pct": 0.1689,
     "not_competed_pct": 0.8311
   }

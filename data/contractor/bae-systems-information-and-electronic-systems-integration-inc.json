@@ -4,7 +4,7 @@
   "ueis": [
     "F9AVUZ8YBGQ6"
   ],
-  "total_awarded": 4508525697.06,
+  "total_awarded": 4528071089.06,
   "contract_count": 632,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1197815729.83
+      "amount": 1217361121.83
     },
     {
       "fiscal_year": 2027,
@@ -36,22 +36,22 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 2486352151.75,
-      "share": 0.5515
+      "amount": 2504938804.75,
+      "share": 0.5532
     },
     {
       "agency": "Department of the Navy",
       "amount": 1192194833.78,
-      "share": 0.2644
+      "share": 0.2633
     },
     {
       "agency": "Department of the Army",
       "amount": 594262047.59,
-      "share": 0.1318
+      "share": 0.1312
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 227243407.77,
+      "amount": 228202146.77,
       "share": 0.0504
     },
     {
@@ -71,9 +71,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 533645707.71,
-    "not_competed_amount": 3974879989.35,
-    "competed_pct": 0.1184,
-    "not_competed_pct": 0.8816
+    "competed_amount": 534604446.71,
+    "not_competed_amount": 3993466642.35,
+    "competed_pct": 0.1181,
+    "not_competed_pct": 0.8819
   }
 }

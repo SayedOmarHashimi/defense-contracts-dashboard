@@ -5,8 +5,8 @@
     "KTMAJCY6JXM3",
     "UE9QJD4KK1L6"
   ],
-  "total_awarded": 15390434338.74,
-  "contract_count": 14736,
+  "total_awarded": 15432448916.45,
+  "contract_count": 14917,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
     {
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3261788930.16
+      "amount": 3303803507.87
     },
     {
       "fiscal_year": 2027,
@@ -37,32 +37,32 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 5831496157.53,
-      "share": 0.3789
+      "amount": 5871535992.18,
+      "share": 0.3805
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 2934505443.47,
-      "share": 0.1907
+      "amount": 2934873466.71,
+      "share": 0.1902
     },
     {
       "agency": "Department of the Army",
-      "amount": 2445500196.63,
-      "share": 0.1589
+      "amount": 2444834365.95,
+      "share": 0.1584
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1940997193.09,
-      "share": 0.1261
+      "amount": 1941642902.7,
+      "share": 0.1258
     },
     {
       "agency": "Defense Health Agency",
       "amount": 1836363395.14,
-      "share": 0.1193
+      "share": 0.119
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 294703203.28,
+      "amount": 294903717.17,
       "share": 0.0191
     },
     {
@@ -77,8 +77,8 @@
     },
     {
       "agency": "Defense Microelectronics Activity",
-      "amount": 5798416.0,
-      "share": 0.0004
+      "amount": 7224743.0,
+      "share": 0.0005
     },
     {
       "agency": "Washington Headquarters Services",
@@ -102,9 +102,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 14902962187.78,
-    "not_competed_amount": 487472150.96,
-    "competed_pct": 0.9683,
-    "not_competed_pct": 0.0317
+    "competed_amount": 14945077328.91,
+    "not_competed_amount": 487371587.54,
+    "competed_pct": 0.9684,
+    "not_competed_pct": 0.0316
   }
 }

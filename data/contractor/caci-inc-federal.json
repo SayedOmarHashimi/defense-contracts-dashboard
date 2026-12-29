@@ -4,8 +4,8 @@
   "ueis": [
     "N3PBJAVNKF61"
   ],
-  "total_awarded": 7431942853.07,
-  "contract_count": 487,
+  "total_awarded": 7445268055.14,
+  "contract_count": 488,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 2208936536.71
+      "amount": 2222261738.78
     },
     {
       "fiscal_year": 2027,
@@ -36,18 +36,18 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 3025698663.99,
-      "share": 0.4071
+      "amount": 3034646103.15,
+      "share": 0.4076
     },
     {
       "agency": "Department of the Navy",
-      "amount": 2403836072.07,
-      "share": 0.3234
+      "amount": 2403946072.07,
+      "share": 0.3229
     },
     {
       "agency": "Defense Counterintelligence and Security Agency",
       "amount": 861513190.44,
-      "share": 0.1159
+      "share": 0.1157
     },
     {
       "agency": "Department of the Army",
@@ -57,7 +57,7 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 259303549.85,
-      "share": 0.0349
+      "share": 0.0348
     },
     {
       "agency": "USTRANSCOM",
@@ -67,7 +67,7 @@
     {
       "agency": "U.S. Special Operations Command",
       "amount": 183355878.6,
-      "share": 0.0247
+      "share": 0.0246
     },
     {
       "agency": "Defense Finance and Accounting Service",
@@ -76,8 +76,8 @@
     },
     {
       "agency": "Washington Headquarters Services",
-      "amount": 62635329.4,
-      "share": 0.0084
+      "amount": 66903092.31,
+      "share": 0.009
     },
     {
       "agency": "Defense Logistics Agency",
@@ -116,9 +116,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 6755244064.27,
+    "competed_amount": 6768569266.34,
     "not_competed_amount": 676698788.8,
-    "competed_pct": 0.9089,
-    "not_competed_pct": 0.0911
+    "competed_pct": 0.9091,
+    "not_competed_pct": 0.0909
   }
 }
