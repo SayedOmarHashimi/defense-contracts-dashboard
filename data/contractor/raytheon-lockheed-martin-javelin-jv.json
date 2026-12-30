@@ -4,7 +4,7 @@
   "ueis": [
     "WGB7GAKM7A68"
   ],
-  "total_awarded": 5250674031.88,
+  "total_awarded": 5256674031.88,
   "contract_count": 41,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 830226124.78
+      "amount": 836226124.78
     },
     {
       "fiscal_year": 2027,
@@ -36,14 +36,14 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 5250674031.88,
+      "amount": 5256674031.88,
       "share": 1.0
     }
   ],
   "competition_mix": {
     "competed_amount": 142564329.17,
-    "not_competed_amount": 5108109702.71,
-    "competed_pct": 0.0272,
-    "not_competed_pct": 0.9728
+    "not_competed_amount": 5114109702.71,
+    "competed_pct": 0.0271,
+    "not_competed_pct": 0.9729
   }
 }

@@ -4,7 +4,7 @@
   "ueis": [
     "L693MQDFLKD1"
   ],
-  "total_awarded": 3842524590.41,
+  "total_awarded": 3843093230.44,
   "contract_count": 254,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 807615333.99
+      "amount": 808183974.02
     },
     {
       "fiscal_year": 2027,
@@ -36,13 +36,13 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 2980351259.8,
-      "share": 0.7756
+      "amount": 2980919899.83,
+      "share": 0.7757
     },
     {
       "agency": "Department of the Navy",
       "amount": 720298199.92,
-      "share": 0.1875
+      "share": 0.1874
     },
     {
       "agency": "Department of the Army",
@@ -71,8 +71,8 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3724802057.96,
-    "not_competed_amount": 117722532.45,
+    "competed_amount": 3725340297.99,
+    "not_competed_amount": 117752932.45,
     "competed_pct": 0.9694,
     "not_competed_pct": 0.0306
   }

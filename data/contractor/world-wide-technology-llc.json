@@ -4,7 +4,7 @@
   "ueis": [
     "C8VFSNKTMQB6"
   ],
-  "total_awarded": 2351002093.84,
+  "total_awarded": 2352094109.04,
   "contract_count": 2469,
   "top_agency": "Defense Information Systems Agency",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 736946360.4
+      "amount": 738038375.6
     },
     {
       "fiscal_year": 2027,
@@ -37,16 +37,16 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 1084205419.53,
-      "share": 0.4612
+      "share": 0.461
     },
     {
       "agency": "Department of the Army",
-      "amount": 626415992.57,
+      "amount": 626509918.99,
       "share": 0.2664
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 401189281.88,
+      "amount": 401345808.33,
       "share": 0.1706
     },
     {
@@ -71,8 +71,8 @@
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 12230629.62,
-      "share": 0.0052
+      "amount": 13072191.95,
+      "share": 0.0056
     },
     {
       "agency": "Washington Headquarters Services",
@@ -121,7 +121,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2317935442.19,
+    "competed_amount": 2319027457.39,
     "not_competed_amount": 33066651.65,
     "competed_pct": 0.9859,
     "not_competed_pct": 0.0141

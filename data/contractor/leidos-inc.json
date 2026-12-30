@@ -5,7 +5,7 @@
     "KTMAJCY6JXM3",
     "UE9QJD4KK1L6"
   ],
-  "total_awarded": 15432448916.45,
+  "total_awarded": 15700986061.21,
   "contract_count": 15049,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -27,7 +27,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 3303803507.87
+      "amount": 3572340652.63
     },
     {
       "fiscal_year": 2027,
@@ -37,43 +37,43 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 5871535992.18,
-      "share": 0.3805
+      "amount": 5941604452.14,
+      "share": 0.3784
     },
     {
       "agency": "Defense Information Systems Agency",
-      "amount": 2934873466.71,
-      "share": 0.1902
+      "amount": 2939190669.53,
+      "share": 0.1872
     },
     {
       "agency": "Department of the Army",
-      "amount": 2444834365.95,
-      "share": 0.1584
-    },
-    {
-      "agency": "Department of the Air Force",
-      "amount": 1941642902.7,
-      "share": 0.1258
+      "amount": 2448272735.95,
+      "share": 0.1559
     },
     {
       "agency": "Defense Health Agency",
-      "amount": 1836363395.14,
-      "share": 0.119
+      "amount": 2004935714.95,
+      "share": 0.1277
+    },
+    {
+      "agency": "Department of the Air Force",
+      "amount": 1963646349.45,
+      "share": 0.1251
     },
     {
       "agency": "Defense Threat Reduction Agency",
-      "amount": 294903717.17,
-      "share": 0.0191
+      "amount": 295041062.59,
+      "share": 0.0188
     },
     {
       "agency": "U.S. Special Operations Command",
       "amount": 68906675.77,
-      "share": 0.0045
+      "share": 0.0044
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
       "amount": 51767237.15,
-      "share": 0.0034
+      "share": 0.0033
     },
     {
       "agency": "Defense Microelectronics Activity",
@@ -98,13 +98,13 @@
     {
       "agency": "Defense Contract Management Agency",
       "amount": -19621944.63,
-      "share": -0.0013
+      "share": -0.0012
     }
   ],
   "competition_mix": {
-    "competed_amount": 14945077328.91,
-    "not_competed_amount": 487371587.54,
-    "competed_pct": 0.9684,
-    "not_competed_pct": 0.0316
+    "competed_amount": 15044296902.86,
+    "not_competed_amount": 656689158.35,
+    "competed_pct": 0.9582,
+    "not_competed_pct": 0.0418
   }
 }

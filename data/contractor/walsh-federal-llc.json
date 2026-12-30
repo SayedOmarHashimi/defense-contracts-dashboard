@@ -4,7 +4,7 @@
   "ueis": [
     "DMFWBVTL9324"
   ],
-  "total_awarded": 2446850165.35,
+  "total_awarded": 2524936521.35,
   "contract_count": 45,
   "top_agency": "Department of the Navy",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1094975939.25
+      "amount": 1173062295.25
     },
     {
       "fiscal_year": 2027,
@@ -36,17 +36,17 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Navy",
-      "amount": 1555310537.35,
-      "share": 0.6356
+      "amount": 1633396893.35,
+      "share": 0.6469
     },
     {
       "agency": "Department of the Army",
       "amount": 891539628.0,
-      "share": 0.3644
+      "share": 0.3531
     }
   ],
   "competition_mix": {
-    "competed_amount": 2446850165.35,
+    "competed_amount": 2524936521.35,
     "not_competed_amount": 0.0,
     "competed_pct": 1.0,
     "not_competed_pct": 0.0

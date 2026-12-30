@@ -14,7 +14,7 @@
     "ULU9F3WMEH66",
     "VSBAFMDKTWL4"
   ],
-  "total_awarded": 54457219526.19,
+  "total_awarded": 54620615153.77,
   "contract_count": 3501,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -36,7 +36,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 12100276279.42
+      "amount": 12263671907.0
     },
     {
       "fiscal_year": 2027,
@@ -46,32 +46,32 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 27882667885.66,
-      "share": 0.512
+      "amount": 28012312329.43,
+      "share": 0.5129
     },
     {
       "agency": "Department of the Navy",
-      "amount": 14964067103.32,
-      "share": 0.2748
+      "amount": 14966945385.09,
+      "share": 0.274
     },
     {
       "agency": "Department of the Army",
-      "amount": 7302605754.71,
-      "share": 0.1341
+      "amount": 7331633101.75,
+      "share": 0.1342
     },
     {
       "agency": "Missile Defense Agency",
       "amount": 3033331640.35,
-      "share": 0.0557
+      "share": 0.0555
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 928501445.15,
-      "share": 0.0171
+      "share": 0.017
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
-      "amount": 255678751.28,
+      "amount": 257524306.28,
       "share": 0.0047
     },
     {
@@ -87,7 +87,7 @@
     {
       "agency": "USTRANSCOM",
       "amount": 68186922.8,
-      "share": 0.0013
+      "share": 0.0012
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -106,9 +106,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 13177498945.89,
-    "not_competed_amount": 41279720580.3,
-    "competed_pct": 0.242,
-    "not_competed_pct": 0.758
+    "competed_amount": 13209109606.2,
+    "not_competed_amount": 41411505547.57,
+    "competed_pct": 0.2418,
+    "not_competed_pct": 0.7582
   }
 }

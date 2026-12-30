@@ -4,7 +4,7 @@
   "ueis": [
     "FA38CTVQM319"
   ],
-  "total_awarded": 5030077224.26,
+  "total_awarded": 5039676922.66,
   "contract_count": 6465,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 1032817297.1
+      "amount": 1042416995.5
     },
     {
       "fiscal_year": 2027,
@@ -36,23 +36,23 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 3280247026.2,
-      "share": 0.6521
+      "amount": 3287651350.2,
+      "share": 0.6524
     },
     {
       "agency": "Department of the Navy",
-      "amount": 781897147.93,
-      "share": 0.1554
+      "amount": 781908390.48,
+      "share": 0.1552
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 619621614.66,
-      "share": 0.1232
+      "amount": 621822745.51,
+      "share": 0.1234
     },
     {
       "agency": "Department of the Air Force",
       "amount": 348572627.03,
-      "share": 0.0693
+      "share": 0.0692
     },
     {
       "agency": "Defense Advanced Research Projects Agency",
@@ -76,9 +76,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 1258662121.2,
-    "not_competed_amount": 3771415103.06,
-    "competed_pct": 0.2502,
-    "not_competed_pct": 0.7498
+    "competed_amount": 1260552521.2,
+    "not_competed_amount": 3779124401.46,
+    "competed_pct": 0.2501,
+    "not_competed_pct": 0.7499
   }
 }

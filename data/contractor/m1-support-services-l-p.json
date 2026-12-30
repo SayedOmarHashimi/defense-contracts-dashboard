@@ -4,7 +4,7 @@
   "ueis": [
     "PNAFHATW8BD7"
   ],
-  "total_awarded": 4526092535.67,
+  "total_awarded": 4527130336.88,
   "contract_count": 27,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 982439459.91
+      "amount": 983477261.12
     },
     {
       "fiscal_year": 2027,
@@ -36,17 +36,17 @@
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 2841453141.84,
+      "amount": 2842229574.42,
       "share": 0.6278
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1684639393.83,
+      "amount": 1684900762.46,
       "share": 0.3722
     }
   ],
   "competition_mix": {
-    "competed_amount": 4526122277.53,
+    "competed_amount": 4527160078.74,
     "not_competed_amount": -29741.86,
     "competed_pct": 1.0,
     "not_competed_pct": -0.0

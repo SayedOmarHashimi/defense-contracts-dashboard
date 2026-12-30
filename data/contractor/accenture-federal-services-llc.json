@@ -4,9 +4,9 @@
   "ueis": [
     "C47BNA8GM833"
   ],
-  "total_awarded": 3688900290.29,
+  "total_awarded": 3703163578.99,
   "contract_count": 324,
-  "top_agency": "Department of the Air Force",
+  "top_agency": "Department of the Army",
   "yearly_totals": [
     {
       "fiscal_year": 2022,
@@ -26,7 +26,7 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 836329345.74
+      "amount": 850592634.44
     },
     {
       "fiscal_year": 2027,
@@ -35,29 +35,29 @@
   ],
   "agency_breakdown": [
     {
-      "agency": "Department of the Air Force",
-      "amount": 1274323387.07,
-      "share": 0.3454
+      "agency": "Department of the Army",
+      "amount": 1276457030.45,
+      "share": 0.3447
     },
     {
-      "agency": "Department of the Army",
-      "amount": 1262534046.81,
-      "share": 0.3423
+      "agency": "Department of the Air Force",
+      "amount": 1274570692.46,
+      "share": 0.3442
     },
     {
       "agency": "Defense Logistics Agency",
       "amount": 875078341.1,
-      "share": 0.2372
+      "share": 0.2363
     },
     {
       "agency": "Defense Health Agency",
       "amount": 133864522.93,
-      "share": 0.0363
+      "share": 0.0361
     },
     {
       "agency": "Department of the Navy",
-      "amount": 109188542.47,
-      "share": 0.0296
+      "amount": 109281542.14,
+      "share": 0.0295
     },
     {
       "agency": "Washington Headquarters Services",
@@ -67,7 +67,7 @@
     {
       "agency": "Defense Information Systems Agency",
       "amount": 11634074.86,
-      "share": 0.0032
+      "share": 0.0031
     },
     {
       "agency": "U.S. Cyber Command",
@@ -96,9 +96,9 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3358616280.89,
+    "competed_amount": 3372879569.59,
     "not_competed_amount": 330284009.4,
-    "competed_pct": 0.9105,
-    "not_competed_pct": 0.0895
+    "competed_pct": 0.9108,
+    "not_competed_pct": 0.0892
   }
 }
