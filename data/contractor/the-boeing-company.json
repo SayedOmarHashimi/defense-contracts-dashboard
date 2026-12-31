@@ -11,7 +11,7 @@
     "UEGFHX6R6KJ1",
     "WZWRLY4G3PL8"
   ],
-  "total_awarded": 103820037698.97,
+  "total_awarded": 103911208763.81,
   "contract_count": 21196,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -37,19 +37,19 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 0.0
+      "amount": 91171064.84
     }
   ],
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 67546082646.04,
-      "share": 0.6506
+      "amount": 67637574935.31,
+      "share": 0.6509
     },
     {
       "agency": "Department of the Navy",
-      "amount": 20549127026.44,
-      "share": 0.1979
+      "amount": 20549111456.44,
+      "share": 0.1978
     },
     {
       "agency": "Department of the Army",
@@ -58,8 +58,8 @@
     },
     {
       "agency": "Defense Logistics Agency",
-      "amount": 3515992573.33,
-      "share": 0.0339
+      "amount": 3515868396.38,
+      "share": 0.0338
     },
     {
       "agency": "U.S. Special Operations Command",
@@ -73,14 +73,14 @@
     },
     {
       "agency": "Defense Contract Management Agency",
-      "amount": -358978016.75,
+      "amount": -359159494.23,
       "share": -0.0035
     }
   ],
   "competition_mix": {
-    "competed_amount": 17899506834.3,
-    "not_competed_amount": 85920530864.67,
-    "competed_pct": 0.1724,
-    "not_competed_pct": 0.8276
+    "competed_amount": 17899497728.3,
+    "not_competed_amount": 86011711035.51,
+    "competed_pct": 0.1723,
+    "not_competed_pct": 0.8277
   }
 }

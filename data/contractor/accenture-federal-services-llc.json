@@ -4,7 +4,7 @@
   "ueis": [
     "C47BNA8GM833"
   ],
-  "total_awarded": 3703163578.99,
+  "total_awarded": 3703294604.27,
   "contract_count": 324,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -30,7 +30,7 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 0.0
+      "amount": 131025.28
     }
   ],
   "agency_breakdown": [
@@ -41,7 +41,7 @@
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 1274570692.46,
+      "amount": 1274701717.74,
       "share": 0.3442
     },
     {
@@ -96,7 +96,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3372879569.59,
+    "competed_amount": 3373010594.87,
     "not_competed_amount": 330284009.4,
     "competed_pct": 0.9108,
     "not_competed_pct": 0.0892

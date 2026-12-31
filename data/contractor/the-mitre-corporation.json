@@ -5,7 +5,7 @@
     "DMHDNDCPWUD1",
     "GAVABYGCURL7"
   ],
-  "total_awarded": 8123900756.28,
+  "total_awarded": 8127301117.28,
   "contract_count": 219,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -31,19 +31,19 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 0.0
+      "amount": 3400361.0
     }
   ],
   "agency_breakdown": [
     {
       "agency": "Department of the Army",
-      "amount": 5495190613.1,
-      "share": 0.6764
+      "amount": 5498590974.1,
+      "share": 0.6766
     },
     {
       "agency": "Department of the Air Force",
       "amount": 2491308550.52,
-      "share": 0.3067
+      "share": 0.3065
     },
     {
       "agency": "Defense Health Agency",
@@ -68,7 +68,7 @@
   ],
   "competition_mix": {
     "competed_amount": 141963830.83,
-    "not_competed_amount": 7981936925.45,
+    "not_competed_amount": 7985337286.45,
     "competed_pct": 0.0175,
     "not_competed_pct": 0.9825
   }

@@ -14,7 +14,7 @@
     "ULU9F3WMEH66",
     "VSBAFMDKTWL4"
   ],
-  "total_awarded": 54620615153.77,
+  "total_awarded": 54619687261.77,
   "contract_count": 3501,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -36,22 +36,22 @@
     },
     {
       "fiscal_year": 2026,
-      "amount": 12263671907.0
+      "amount": 12263681307.0
     },
     {
       "fiscal_year": 2027,
-      "amount": 0.0
+      "amount": -937292.0
     }
   ],
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 28012312329.43,
-      "share": 0.5129
+      "amount": 28011375037.43,
+      "share": 0.5128
     },
     {
       "agency": "Department of the Navy",
-      "amount": 14966945385.09,
+      "amount": 14966954785.09,
       "share": 0.274
     },
     {
@@ -107,7 +107,7 @@
   ],
   "competition_mix": {
     "competed_amount": 13209109606.2,
-    "not_competed_amount": 41411505547.57,
+    "not_competed_amount": 41410577655.57,
     "competed_pct": 0.2418,
     "not_competed_pct": 0.7582
   }
