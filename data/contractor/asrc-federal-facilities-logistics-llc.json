@@ -4,7 +4,7 @@
   "ueis": [
     "MA1VZ6667CB1"
   ],
-  "total_awarded": 3536796487.15,
+  "total_awarded": 3537180496.71,
   "contract_count": 1641895,
   "top_agency": "Defense Logistics Agency",
   "yearly_totals": [
@@ -30,13 +30,13 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 4639939.0
+      "amount": 5023948.56
     }
   ],
   "agency_breakdown": [
     {
       "agency": "Defense Logistics Agency",
-      "amount": 3532801203.59,
+      "amount": 3533185213.15,
       "share": 0.9989
     },
     {
@@ -56,7 +56,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 2742325607.95,
+    "competed_amount": 2742709617.51,
     "not_competed_amount": 794470879.2,
     "competed_pct": 0.7754,
     "not_competed_pct": 0.2246

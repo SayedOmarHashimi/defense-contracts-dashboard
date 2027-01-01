@@ -4,7 +4,7 @@
   "ueis": [
     "DT8KJHZXVJH5"
   ],
-  "total_awarded": 4643141895.58,
+  "total_awarded": 4643309623.57,
   "contract_count": 5873,
   "top_agency": "Department of the Air Force",
   "yearly_totals": [
@@ -30,19 +30,19 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 1980279.21
+      "amount": 2148007.2
     }
   ],
   "agency_breakdown": [
     {
       "agency": "Department of the Air Force",
-      "amount": 1138775289.73,
+      "amount": 1138943017.72,
       "share": 0.2453
     },
     {
       "agency": "Department of the Army",
       "amount": 1041720282.57,
-      "share": 0.2244
+      "share": 0.2243
     },
     {
       "agency": "Department of the Navy",
@@ -141,7 +141,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 3991996689.75,
+    "competed_amount": 3992164417.74,
     "not_competed_amount": 651145205.83,
     "competed_pct": 0.8598,
     "not_competed_pct": 0.1402

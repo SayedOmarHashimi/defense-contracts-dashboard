@@ -4,7 +4,7 @@
   "ueis": [
     "FA38CTVQM319"
   ],
-  "total_awarded": 5042201196.38,
+  "total_awarded": 5042176087.38,
   "contract_count": 6467,
   "top_agency": "Department of the Army",
   "yearly_totals": [
@@ -30,7 +30,7 @@
     },
     {
       "fiscal_year": 2027,
-      "amount": 2524273.72
+      "amount": 2499164.72
     }
   ],
   "agency_breakdown": [
@@ -51,7 +51,7 @@
     },
     {
       "agency": "Department of the Air Force",
-      "amount": 351072988.81,
+      "amount": 351047879.81,
       "share": 0.0696
     },
     {
@@ -76,7 +76,7 @@
     }
   ],
   "competition_mix": {
-    "competed_amount": 1263052882.98,
+    "competed_amount": 1263027773.98,
     "not_competed_amount": 3779148313.4,
     "competed_pct": 0.2505,
     "not_competed_pct": 0.7495
