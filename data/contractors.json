@@ -67,7 +67,7 @@
     "id": 9,
     "name": "AmerisourceBergen Drug Corp",
     "slug": "amerisourcebergen-drug-corp",
-    "total_awarded": 28215478067.18,
+    "total_awarded": 28226049663.06,
     "contract_count": 2406894,
     "top_agency": "Defense Logistics Agency"
   },
@@ -75,7 +75,7 @@
     "id": 10,
     "name": "Atlantic Diving Supply, Inc.",
     "slug": "atlantic-diving-supply-inc",
-    "total_awarded": 25819480199.08,
+    "total_awarded": 25819484540.38,
     "contract_count": 393940,
     "top_agency": "Defense Logistics Agency"
   },
@@ -83,7 +83,7 @@
     "id": 11,
     "name": "Sikorsky Aircraft Corporation",
     "slug": "sikorsky-aircraft-corporation",
-    "total_awarded": 21903020953.43,
+    "total_awarded": 21903033051.2,
     "contract_count": 117157,
     "top_agency": "Department of the Navy"
   },
@@ -99,7 +99,7 @@
     "id": 13,
     "name": "Leidos, Inc.",
     "slug": "leidos-inc",
-    "total_awarded": 15712092175.94,
+    "total_awarded": 15705843399.04,
     "contract_count": 15091,
     "top_agency": "Department of the Navy"
   },
@@ -259,7 +259,7 @@
     "id": 33,
     "name": "W S Darley & Co",
     "slug": "w-s-darley-co",
-    "total_awarded": 7479635716.08,
+    "total_awarded": 7479635738.86,
     "contract_count": 20339,
     "top_agency": "Defense Logistics Agency"
   },
@@ -531,7 +531,7 @@
     "id": 67,
     "name": "ASRC Federal Facilities Logistics, LLC",
     "slug": "asrc-federal-facilities-logistics-llc",
-    "total_awarded": 3537180496.71,
+    "total_awarded": 3537231604.72,
     "contract_count": 1641979,
     "top_agency": "Defense Logistics Agency"
   },
@@ -683,7 +683,7 @@
     "id": 86,
     "name": "Phillips 66 Company",
     "slug": "phillips-66-company",
-    "total_awarded": 2734892629.61,
+    "total_awarded": 2734924942.76,
     "contract_count": 3946,
     "top_agency": "Defense Logistics Agency"
   },
